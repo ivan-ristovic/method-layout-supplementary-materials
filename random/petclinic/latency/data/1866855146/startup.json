@@ -1,0 +1,51 @@
+{
+  "startup": {
+    "id": "dc6901ff",
+    "measurements": [
+      {
+        "response_time": 270.5755184870213,
+        "iteration": 0
+      },
+      {
+        "response_time": 0.6089085363782942,
+        "iteration": 1
+      },
+      {
+        "response_time": 0.5464870191644877,
+        "iteration": 2
+      },
+      {
+        "response_time": 0.5428815202321857,
+        "iteration": 3
+      },
+      {
+        "response_time": 0.51635701674968,
+        "iteration": 4
+      },
+      {
+        "response_time": 0.49141349154524505,
+        "iteration": 5
+      },
+      {
+        "response_time": 0.4798180016223341,
+        "iteration": 6
+      },
+      {
+        "response_time": 0.47819199971854687,
+        "iteration": 7
+      },
+      {
+        "response_time": 0.4803314805030823,
+        "iteration": 8
+      },
+      {
+        "response_time": 0.46869603102095425,
+        "iteration": 9
+      }
+    ],
+    "self_reported": {
+      "framework-startup": 240.0,
+      "process-startup": 245.0
+    }
+  }
+}

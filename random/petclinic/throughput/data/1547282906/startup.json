@@ -1,0 +1,51 @@
+{
+  "startup": {
+    "id": "cbdd2458",
+    "measurements": [
+      {
+        "response_time": 275.1126664225012,
+        "iteration": 0
+      },
+      {
+        "response_time": 0.581100583076477,
+        "iteration": 1
+      },
+      {
+        "response_time": 0.5494605284184217,
+        "iteration": 2
+      },
+      {
+        "response_time": 0.5293355789035559,
+        "iteration": 3
+      },
+      {
+        "response_time": 0.5016264040023088,
+        "iteration": 4
+      },
+      {
+        "response_time": 0.48016710206866264,
+        "iteration": 5
+      },
+      {
+        "response_time": 0.46401191502809525,
+        "iteration": 6
+      },
+      {
+        "response_time": 0.4757985007017851,
+        "iteration": 7
+      },
+      {
+        "response_time": 0.46774139627814293,
+        "iteration": 8
+      },
+      {
+        "response_time": 0.46325987204909325,
+        "iteration": 9
+      }
+    ],
+    "self_reported": {
+      "framework-startup": 248.0,
+      "process-startup": 253.0
+    }
+  }
+}

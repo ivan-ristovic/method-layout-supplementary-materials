@@ -1,0 +1,241 @@
+program,layout,metric,value,unit,baseline_percent,observations,run_gsd
+fop,BaselineOrder,Code-section Resident Set Size,29788,KB,100.0,1,
+fop,OrderByName,Code-section Resident Set Size,23572,KB,79.1,1,
+fop,OrderByNameAndReachability,Code-section Resident Set Size,23200,KB,77.9,1,
+fop,OrderByHotness,Code-section Resident Set Size,13904,KB,46.7,1,
+fop,OrderByCallGraph,Code-section Resident Set Size,13908,KB,46.7,1,
+fop,OrderByEdges,Code-section Resident Set Size,13844,KB,46.5,1,
+fop,OrderByFirstCall,Code-section Resident Set Size,13840,KB,46.5,1,
+fop,WorstCaseOrder,Code-section Resident Set Size,37008,KB,124.2,1,
+luindex,BaselineOrder,Code-section Resident Set Size,9948,KB,100.0,1,
+luindex,OrderByName,Code-section Resident Set Size,8840,KB,88.9,1,
+luindex,OrderByNameAndReachability,Code-section Resident Set Size,8612,KB,86.6,1,
+luindex,OrderByHotness,Code-section Resident Set Size,5532,KB,55.6,1,
+luindex,OrderByCallGraph,Code-section Resident Set Size,5592,KB,56.2,1,
+luindex,OrderByEdges,Code-section Resident Set Size,5528,KB,55.6,1,
+luindex,OrderByFirstCall,Code-section Resident Set Size,5524,KB,55.5,1,
+luindex,WorstCaseOrder,Code-section Resident Set Size,11196,KB,112.5,1,
+lusearch,BaselineOrder,Code-section Resident Set Size,9124,KB,100.0,1,
+lusearch,OrderByName,Code-section Resident Set Size,7964,KB,87.3,1,
+lusearch,OrderByNameAndReachability,Code-section Resident Set Size,7768,KB,85.1,1,
+lusearch,OrderByHotness,Code-section Resident Set Size,4940,KB,54.1,1,
+lusearch,OrderByCallGraph,Code-section Resident Set Size,4884,KB,53.5,1,
+lusearch,OrderByEdges,Code-section Resident Set Size,4888,KB,53.6,1,
+lusearch,OrderByFirstCall,Code-section Resident Set Size,4876,KB,53.4,1,
+lusearch,WorstCaseOrder,Code-section Resident Set Size,10488,KB,114.9,1,
+pmd,BaselineOrder,Code-section Resident Set Size,18180,KB,100.0,1,
+pmd,OrderByName,Code-section Resident Set Size,14696,KB,80.8,1,
+pmd,OrderByNameAndReachability,Code-section Resident Set Size,14240,KB,78.3,1,
+pmd,OrderByHotness,Code-section Resident Set Size,10744,KB,59.1,1,
+pmd,OrderByCallGraph,Code-section Resident Set Size,10764,KB,59.2,1,
+pmd,OrderByEdges,Code-section Resident Set Size,10740,KB,59.1,1,
+pmd,OrderByFirstCall,Code-section Resident Set Size,10592,KB,58.3,1,
+pmd,WorstCaseOrder,Code-section Resident Set Size,24500,KB,134.8,1,
+sunflow,BaselineOrder,Code-section Resident Set Size,9844,KB,100.0,1,
+sunflow,OrderByName,Code-section Resident Set Size,8368,KB,85.0,1,
+sunflow,OrderByNameAndReachability,Code-section Resident Set Size,8236,KB,83.7,1,
+sunflow,OrderByHotness,Code-section Resident Set Size,4976,KB,50.5,1,
+sunflow,OrderByCallGraph,Code-section Resident Set Size,5036,KB,51.2,1,
+sunflow,OrderByEdges,Code-section Resident Set Size,4976,KB,50.5,1,
+sunflow,OrderByFirstCall,Code-section Resident Set Size,4972,KB,50.5,1,
+sunflow,WorstCaseOrder,Code-section Resident Set Size,10132,KB,102.9,1,
+xalan,BaselineOrder,Code-section Resident Set Size,11120,KB,100.0,1,
+xalan,OrderByName,Code-section Resident Set Size,8544,KB,76.8,1,
+xalan,OrderByNameAndReachability,Code-section Resident Set Size,8168,KB,73.5,1,
+xalan,OrderByHotness,Code-section Resident Set Size,5284,KB,47.5,1,
+xalan,OrderByCallGraph,Code-section Resident Set Size,5284,KB,47.5,1,
+xalan,OrderByEdges,Code-section Resident Set Size,5284,KB,47.5,1,
+xalan,OrderByFirstCall,Code-section Resident Set Size,5220,KB,46.9,1,
+xalan,WorstCaseOrder,Code-section Resident Set Size,13384,KB,120.4,1,
+fop,BaselineOrder,Total Resident Set Size,110101,KB,100.0,1,
+fop,OrderByName,Total Resident Set Size,101386,KB,92.1,1,
+fop,OrderByNameAndReachability,Total Resident Set Size,101207,KB,91.9,1,
+fop,OrderByHotness,Total Resident Set Size,89139,KB,81.0,1,
+fop,OrderByCallGraph,Total Resident Set Size,89099,KB,80.9,1,
+fop,OrderByEdges,Total Resident Set Size,88968,KB,80.8,1,
+fop,OrderByFirstCall,Total Resident Set Size,88892,KB,80.7,1,
+fop,WorstCaseOrder,Total Resident Set Size,117224,KB,106.5,1,
+luindex,BaselineOrder,Total Resident Set Size,103336,KB,100.0,1,
+luindex,OrderByName,Total Resident Set Size,101270,KB,98.0,1,
+luindex,OrderByNameAndReachability,Total Resident Set Size,102073,KB,98.8,1,
+luindex,OrderByHotness,Total Resident Set Size,97276,KB,94.1,1,
+luindex,OrderByCallGraph,Total Resident Set Size,97625,KB,94.5,1,
+luindex,OrderByEdges,Total Resident Set Size,97012,KB,93.9,1,
+luindex,OrderByFirstCall,Total Resident Set Size,97612,KB,94.5,1,
+luindex,WorstCaseOrder,Total Resident Set Size,103324,KB,100.0,1,
+lusearch,BaselineOrder,Total Resident Set Size,137100,KB,100.0,1,
+lusearch,OrderByName,Total Resident Set Size,135160,KB,98.6,1,
+lusearch,OrderByNameAndReachability,Total Resident Set Size,135516,KB,98.8,1,
+lusearch,OrderByHotness,Total Resident Set Size,131924,KB,96.2,1,
+lusearch,OrderByCallGraph,Total Resident Set Size,131892,KB,96.2,1,
+lusearch,OrderByEdges,Total Resident Set Size,131863,KB,96.2,1,
+lusearch,OrderByFirstCall,Total Resident Set Size,131640,KB,96.0,1,
+lusearch,WorstCaseOrder,Total Resident Set Size,134995,KB,98.5,1,
+pmd,BaselineOrder,Total Resident Set Size,1010218,KB,100.0,1,
+pmd,OrderByName,Total Resident Set Size,1003338,KB,99.3,1,
+pmd,OrderByNameAndReachability,Total Resident Set Size,1004465,KB,99.4,1,
+pmd,OrderByHotness,Total Resident Set Size,996920,KB,98.7,1,
+pmd,OrderByCallGraph,Total Resident Set Size,1002288,KB,99.2,1,
+pmd,OrderByEdges,Total Resident Set Size,854879,KB,84.6,1,
+pmd,OrderByFirstCall,Total Resident Set Size,995528,KB,98.5,1,
+pmd,WorstCaseOrder,Total Resident Set Size,1073101,KB,106.2,1,
+sunflow,BaselineOrder,Total Resident Set Size,111548,KB,100.0,1,
+sunflow,OrderByName,Total Resident Set Size,108976,KB,97.7,1,
+sunflow,OrderByNameAndReachability,Total Resident Set Size,111484,KB,99.9,1,
+sunflow,OrderByHotness,Total Resident Set Size,104184,KB,93.4,1,
+sunflow,OrderByCallGraph,Total Resident Set Size,105468,KB,94.5,1,
+sunflow,OrderByEdges,Total Resident Set Size,105084,KB,94.2,1,
+sunflow,OrderByFirstCall,Total Resident Set Size,107122,KB,96.0,1,
+sunflow,WorstCaseOrder,Total Resident Set Size,112036,KB,100.4,1,
+xalan,BaselineOrder,Total Resident Set Size,128005,KB,100.0,1,
+xalan,OrderByName,Total Resident Set Size,127824,KB,99.9,1,
+xalan,OrderByNameAndReachability,Total Resident Set Size,127684,KB,99.7,1,
+xalan,OrderByHotness,Total Resident Set Size,125344,KB,97.9,1,
+xalan,OrderByCallGraph,Total Resident Set Size,124736,KB,97.4,1,
+xalan,OrderByEdges,Total Resident Set Size,123804,KB,96.7,1,
+xalan,OrderByFirstCall,Total Resident Set Size,124668,KB,97.4,1,
+xalan,WorstCaseOrder,Total Resident Set Size,122596,KB,95.8,1,
+fop,BaselineOrder,Execution Time,707.4,ms,100.0,100,1.0105
+fop,OrderByName,Execution Time,686.8,ms,97.1,100,1.0107
+fop,OrderByNameAndReachability,Execution Time,688.2,ms,97.3,100,1.0110
+fop,OrderByHotness,Execution Time,685.8,ms,97.0,100,1.0103
+fop,OrderByCallGraph,Execution Time,681.0,ms,96.3,100,1.0111
+fop,OrderByEdges,Execution Time,683.4,ms,96.6,100,1.0114
+fop,OrderByFirstCall,Execution Time,706.5,ms,99.9,100,1.1506
+fop,WorstCaseOrder,Execution Time,778.4,ms,110.0,100,1.0104
+luindex,BaselineOrder,Execution Time,5569.3,ms,100.0,100,1.0141
+luindex,OrderByName,Execution Time,5590.6,ms,100.4,100,1.0031
+luindex,OrderByNameAndReachability,Execution Time,5573.7,ms,100.1,100,1.0033
+luindex,OrderByHotness,Execution Time,5544.8,ms,99.6,100,1.0199
+luindex,OrderByCallGraph,Execution Time,5586.8,ms,100.3,100,1.0023
+luindex,OrderByEdges,Execution Time,5515.8,ms,99.0,100,1.0029
+luindex,OrderByFirstCall,Execution Time,5561.9,ms,99.9,100,1.0230
+luindex,WorstCaseOrder,Execution Time,5674.1,ms,101.9,100,1.0147
+lusearch,BaselineOrder,Execution Time,6469.3,ms,100.0,100,1.2475
+lusearch,OrderByName,Execution Time,6389.9,ms,98.8,100,1.2399
+lusearch,OrderByNameAndReachability,Execution Time,6335.9,ms,97.9,100,1.2433
+lusearch,OrderByHotness,Execution Time,6446.3,ms,99.6,100,1.2478
+lusearch,OrderByCallGraph,Execution Time,6329.6,ms,97.8,100,1.2451
+lusearch,OrderByEdges,Execution Time,6517.8,ms,100.7,100,1.2573
+lusearch,OrderByFirstCall,Execution Time,6256.0,ms,96.7,100,1.2379
+lusearch,WorstCaseOrder,Execution Time,6213.3,ms,96.0,100,1.1986
+pmd,BaselineOrder,Execution Time,2653.9,ms,100.0,100,1.0178
+pmd,OrderByName,Execution Time,2609.3,ms,98.3,100,1.0212
+pmd,OrderByNameAndReachability,Execution Time,2627.7,ms,99.0,100,1.0188
+pmd,OrderByHotness,Execution Time,2620.2,ms,98.7,100,1.0225
+pmd,OrderByCallGraph,Execution Time,2617.7,ms,98.6,100,1.0190
+pmd,OrderByEdges,Execution Time,2724.1,ms,102.6,100,1.0303
+pmd,OrderByFirstCall,Execution Time,2595.3,ms,97.8,100,1.0226
+pmd,WorstCaseOrder,Execution Time,2640.8,ms,99.5,100,1.0178
+sunflow,BaselineOrder,Execution Time,8399.2,ms,100.0,100,1.0396
+sunflow,OrderByName,Execution Time,8391.3,ms,99.9,100,1.0374
+sunflow,OrderByNameAndReachability,Execution Time,8180.2,ms,97.4,100,1.0376
+sunflow,OrderByHotness,Execution Time,8447.5,ms,100.6,100,1.0404
+sunflow,OrderByCallGraph,Execution Time,8349.7,ms,99.4,100,1.0289
+sunflow,OrderByEdges,Execution Time,8412.2,ms,100.2,100,1.0379
+sunflow,OrderByFirstCall,Execution Time,8202.5,ms,97.7,100,1.0346
+sunflow,WorstCaseOrder,Execution Time,8330.2,ms,99.2,100,1.0374
+xalan,BaselineOrder,Execution Time,1268.0,ms,100.0,100,1.0060
+xalan,OrderByName,Execution Time,1226.1,ms,96.7,100,1.0063
+xalan,OrderByNameAndReachability,Execution Time,1234.8,ms,97.4,100,1.0056
+xalan,OrderByHotness,Execution Time,1214.0,ms,95.7,100,1.0070
+xalan,OrderByCallGraph,Execution Time,1213.0,ms,95.7,100,1.0063
+xalan,OrderByEdges,Execution Time,1226.0,ms,96.7,100,1.0053
+xalan,OrderByFirstCall,Execution Time,1221.1,ms,96.3,100,1.0077
+xalan,WorstCaseOrder,Execution Time,1413.7,ms,111.5,100,1.0064
+fop,BaselineOrder,Total Image Build Time,138.0,s,100.0,1,
+fop,OrderByName,Total Image Build Time,137.0,s,99.3,1,
+fop,OrderByNameAndReachability,Total Image Build Time,137.0,s,99.3,1,
+fop,OrderByHotness,Total Image Build Time,136.0,s,98.6,1,
+fop,OrderByCallGraph,Total Image Build Time,137.0,s,99.3,1,
+fop,OrderByEdges,Total Image Build Time,137.0,s,99.3,1,
+fop,OrderByFirstCall,Total Image Build Time,135.0,s,97.8,1,
+fop,WorstCaseOrder,Total Image Build Time,143.0,s,103.6,1,
+luindex,BaselineOrder,Total Image Build Time,72.0,s,100.0,1,
+luindex,OrderByName,Total Image Build Time,69.0,s,95.8,1,
+luindex,OrderByNameAndReachability,Total Image Build Time,69.0,s,95.8,1,
+luindex,OrderByHotness,Total Image Build Time,71.0,s,98.6,1,
+luindex,OrderByCallGraph,Total Image Build Time,74.0,s,102.8,1,
+luindex,OrderByEdges,Total Image Build Time,72.0,s,100.0,1,
+luindex,OrderByFirstCall,Total Image Build Time,71.0,s,98.6,1,
+luindex,WorstCaseOrder,Total Image Build Time,72.0,s,100.0,1,
+lusearch,BaselineOrder,Total Image Build Time,55.9,s,100.0,1,
+lusearch,OrderByName,Total Image Build Time,55.6,s,99.5,1,
+lusearch,OrderByNameAndReachability,Total Image Build Time,55.5,s,99.3,1,
+lusearch,OrderByHotness,Total Image Build Time,55.6,s,99.5,1,
+lusearch,OrderByCallGraph,Total Image Build Time,59.1,s,105.7,1,
+lusearch,OrderByEdges,Total Image Build Time,55.2,s,98.7,1,
+lusearch,OrderByFirstCall,Total Image Build Time,56.8,s,101.6,1,
+lusearch,WorstCaseOrder,Total Image Build Time,57.2,s,102.3,1,
+pmd,BaselineOrder,Total Image Build Time,85.0,s,100.0,1,
+pmd,OrderByName,Total Image Build Time,84.0,s,98.8,1,
+pmd,OrderByNameAndReachability,Total Image Build Time,84.0,s,98.8,1,
+pmd,OrderByHotness,Total Image Build Time,83.0,s,97.6,1,
+pmd,OrderByCallGraph,Total Image Build Time,88.0,s,103.5,1,
+pmd,OrderByEdges,Total Image Build Time,85.0,s,100.0,1,
+pmd,OrderByFirstCall,Total Image Build Time,83.0,s,97.6,1,
+pmd,WorstCaseOrder,Total Image Build Time,85.0,s,100.0,1,
+sunflow,BaselineOrder,Total Image Build Time,58.5,s,100.0,1,
+sunflow,OrderByName,Total Image Build Time,57.9,s,99.0,1,
+sunflow,OrderByNameAndReachability,Total Image Build Time,57.6,s,98.5,1,
+sunflow,OrderByHotness,Total Image Build Time,57.9,s,99.0,1,
+sunflow,OrderByCallGraph,Total Image Build Time,60.0,s,102.6,1,
+sunflow,OrderByEdges,Total Image Build Time,57.6,s,98.5,1,
+sunflow,OrderByFirstCall,Total Image Build Time,58.2,s,99.5,1,
+sunflow,WorstCaseOrder,Total Image Build Time,59.1,s,101.0,1,
+xalan,BaselineOrder,Total Image Build Time,58.5,s,100.0,1,
+xalan,OrderByName,Total Image Build Time,58.3,s,99.7,1,
+xalan,OrderByNameAndReachability,Total Image Build Time,58.2,s,99.5,1,
+xalan,OrderByHotness,Total Image Build Time,59.8,s,102.2,1,
+xalan,OrderByCallGraph,Total Image Build Time,62.0,s,106.0,1,
+xalan,OrderByEdges,Total Image Build Time,58.8,s,100.5,1,
+xalan,OrderByFirstCall,Total Image Build Time,59.5,s,101.7,1,
+xalan,WorstCaseOrder,Total Image Build Time,60.0,s,102.6,1,
+fop,BaselineOrder,Method laying-out time,6.700,s,100.0,1,
+fop,OrderByName,Method laying-out time,6.000,s,89.6,1,
+fop,OrderByNameAndReachability,Method laying-out time,6.400,s,95.5,1,
+fop,OrderByHotness,Method laying-out time,6.200,s,92.5,1,
+fop,OrderByCallGraph,Method laying-out time,8.800,s,131.3,1,
+fop,OrderByEdges,Method laying-out time,6.700,s,100.0,1,
+fop,OrderByFirstCall,Method laying-out time,7.500,s,111.9,1,
+fop,WorstCaseOrder,Method laying-out time,6.800,s,101.5,1,
+luindex,BaselineOrder,Method laying-out time,2.600,s,100.0,1,
+luindex,OrderByName,Method laying-out time,2.500,s,96.2,1,
+luindex,OrderByNameAndReachability,Method laying-out time,2.500,s,96.2,1,
+luindex,OrderByHotness,Method laying-out time,2.500,s,96.2,1,
+luindex,OrderByCallGraph,Method laying-out time,5.700,s,219.2,1,
+luindex,OrderByEdges,Method laying-out time,2.600,s,100.0,1,
+luindex,OrderByFirstCall,Method laying-out time,2.500,s,96.2,1,
+luindex,WorstCaseOrder,Method laying-out time,2.600,s,100.0,1,
+lusearch,BaselineOrder,Method laying-out time,2.300,s,100.0,1,
+lusearch,OrderByName,Method laying-out time,2.100,s,91.3,1,
+lusearch,OrderByNameAndReachability,Method laying-out time,2.400,s,104.3,1,
+lusearch,OrderByHotness,Method laying-out time,2.300,s,100.0,1,
+lusearch,OrderByCallGraph,Method laying-out time,5.400,s,234.8,1,
+lusearch,OrderByEdges,Method laying-out time,2.300,s,100.0,1,
+lusearch,OrderByFirstCall,Method laying-out time,2.300,s,100.0,1,
+lusearch,WorstCaseOrder,Method laying-out time,2.300,s,100.0,1,
+pmd,BaselineOrder,Method laying-out time,4.500,s,100.0,1,
+pmd,OrderByName,Method laying-out time,4.100,s,91.1,1,
+pmd,OrderByNameAndReachability,Method laying-out time,4.100,s,91.1,1,
+pmd,OrderByHotness,Method laying-out time,4.100,s,91.1,1,
+pmd,OrderByCallGraph,Method laying-out time,7.200,s,160.0,1,
+pmd,OrderByEdges,Method laying-out time,4.500,s,100.0,1,
+pmd,OrderByFirstCall,Method laying-out time,4.200,s,93.3,1,
+pmd,WorstCaseOrder,Method laying-out time,4.400,s,97.8,1,
+sunflow,BaselineOrder,Method laying-out time,2.200,s,100.0,1,
+sunflow,OrderByName,Method laying-out time,2.100,s,95.5,1,
+sunflow,OrderByNameAndReachability,Method laying-out time,2.200,s,100.0,1,
+sunflow,OrderByHotness,Method laying-out time,2.100,s,95.5,1,
+sunflow,OrderByCallGraph,Method laying-out time,4.200,s,190.9,1,
+sunflow,OrderByEdges,Method laying-out time,2.200,s,100.0,1,
+sunflow,OrderByFirstCall,Method laying-out time,2.100,s,95.5,1,
+sunflow,WorstCaseOrder,Method laying-out time,2.100,s,95.5,1,
+xalan,BaselineOrder,Method laying-out time,2.500,s,100.0,1,
+xalan,OrderByName,Method laying-out time,2.300,s,92.0,1,
+xalan,OrderByNameAndReachability,Method laying-out time,2.400,s,96.0,1,
+xalan,OrderByHotness,Method laying-out time,2.500,s,100.0,1,
+xalan,OrderByCallGraph,Method laying-out time,5.200,s,208.0,1,
+xalan,OrderByEdges,Method laying-out time,2.500,s,100.0,1,
+xalan,OrderByFirstCall,Method laying-out time,2.400,s,96.0,1,
+xalan,WorstCaseOrder,Method laying-out time,2.500,s,100.0,1,

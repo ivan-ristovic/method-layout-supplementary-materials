@@ -1,0 +1,51 @@
+{
+  "startup": {
+    "id": "fcad375b",
+    "measurements": [
+      {
+        "response_time": 275.60388250276446,
+        "iteration": 0
+      },
+      {
+        "response_time": 0.5709416000172496,
+        "iteration": 1
+      },
+      {
+        "response_time": 0.5290620028972626,
+        "iteration": 2
+      },
+      {
+        "response_time": 0.5198364378884435,
+        "iteration": 3
+      },
+      {
+        "response_time": 0.4847270902246237,
+        "iteration": 4
+      },
+      {
+        "response_time": 0.4725914914160967,
+        "iteration": 5
+      },
+      {
+        "response_time": 0.4531251033768058,
+        "iteration": 6
+      },
+      {
+        "response_time": 0.45682000927627087,
+        "iteration": 7
+      },
+      {
+        "response_time": 0.45782746747136116,
+        "iteration": 8
+      },
+      {
+        "response_time": 0.44796743895858526,
+        "iteration": 9
+      }
+    ],
+    "self_reported": {
+      "framework-startup": 240.0,
+      "process-startup": 245.0
+    }
+  }
+}

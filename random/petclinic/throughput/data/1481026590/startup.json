@@ -1,0 +1,51 @@
+{
+  "startup": {
+    "id": "da828cfa",
+    "measurements": [
+      {
+        "response_time": 273.9950427785516,
+        "iteration": 0
+      },
+      {
+        "response_time": 0.5877085495740175,
+        "iteration": 1
+      },
+      {
+        "response_time": 0.5359789356589317,
+        "iteration": 2
+      },
+      {
+        "response_time": 0.5207841750234365,
+        "iteration": 3
+      },
+      {
+        "response_time": 0.5093757063150406,
+        "iteration": 4
+      },
+      {
+        "response_time": 0.4757344722747803,
+        "iteration": 5
+      },
+      {
+        "response_time": 0.46458421275019646,
+        "iteration": 6
+      },
+      {
+        "response_time": 0.462773023173213,
+        "iteration": 7
+      },
+      {
+        "response_time": 0.4623502027243376,
+        "iteration": 8
+      },
+      {
+        "response_time": 0.46322657726705074,
+        "iteration": 9
+      }
+    ],
+    "self_reported": {
+      "framework-startup": 245.0,
+      "process-startup": 250.0
+    }
+  }
+}

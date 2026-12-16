@@ -1,0 +1,321 @@
+program,layout,metric,value,unit,baseline_percent,observations,run_gsd
+finagle-http,BaselineOrder,Code-section Resident Set Size,17068,KB,100.0,1,
+finagle-http,OrderByName,Code-section Resident Set Size,15816,KB,92.7,1,
+finagle-http,OrderByNameAndReachability,Code-section Resident Set Size,15792,KB,92.5,1,
+finagle-http,OrderByHotness,Code-section Resident Set Size,10392,KB,60.9,1,
+finagle-http,OrderByCallGraph,Code-section Resident Set Size,10492,KB,61.5,1,
+finagle-http,OrderByEdges,Code-section Resident Set Size,10276,KB,60.2,1,
+finagle-http,OrderByFirstCall,Code-section Resident Set Size,10256,KB,60.1,1,
+finagle-http,WorstCaseOrder,Code-section Resident Set Size,22664,KB,132.8,1,
+fj-kmeans,BaselineOrder,Code-section Resident Set Size,6512,KB,100.0,1,
+fj-kmeans,OrderByName,Code-section Resident Set Size,6320,KB,97.1,1,
+fj-kmeans,OrderByNameAndReachability,Code-section Resident Set Size,6192,KB,95.1,1,
+fj-kmeans,OrderByHotness,Code-section Resident Set Size,3564,KB,54.7,1,
+fj-kmeans,OrderByCallGraph,Code-section Resident Set Size,3564,KB,54.7,1,
+fj-kmeans,OrderByEdges,Code-section Resident Set Size,3692,KB,56.7,1,
+fj-kmeans,OrderByFirstCall,Code-section Resident Set Size,3688,KB,56.6,1,
+fj-kmeans,WorstCaseOrder,Code-section Resident Set Size,7004,KB,107.6,1,
+mnemonics,BaselineOrder,Code-section Resident Set Size,6504,KB,100.0,1,
+mnemonics,OrderByName,Code-section Resident Set Size,6248,KB,96.1,1,
+mnemonics,OrderByNameAndReachability,Code-section Resident Set Size,6184,KB,95.1,1,
+mnemonics,OrderByHotness,Code-section Resident Set Size,3620,KB,55.7,1,
+mnemonics,OrderByCallGraph,Code-section Resident Set Size,3620,KB,55.7,1,
+mnemonics,OrderByEdges,Code-section Resident Set Size,3620,KB,55.7,1,
+mnemonics,OrderByFirstCall,Code-section Resident Set Size,3620,KB,55.7,1,
+mnemonics,WorstCaseOrder,Code-section Resident Set Size,7076,KB,108.8,1,
+par-mnemonics,BaselineOrder,Code-section Resident Set Size,6708,KB,100.0,1,
+par-mnemonics,OrderByName,Code-section Resident Set Size,6388,KB,95.2,1,
+par-mnemonics,OrderByNameAndReachability,Code-section Resident Set Size,6388,KB,95.2,1,
+par-mnemonics,OrderByHotness,Code-section Resident Set Size,3828,KB,57.1,1,
+par-mnemonics,OrderByCallGraph,Code-section Resident Set Size,3828,KB,57.1,1,
+par-mnemonics,OrderByEdges,Code-section Resident Set Size,3828,KB,57.1,1,
+par-mnemonics,OrderByFirstCall,Code-section Resident Set Size,3824,KB,57.0,1,
+par-mnemonics,WorstCaseOrder,Code-section Resident Set Size,7344,KB,109.5,1,
+rx-scrabble,BaselineOrder,Code-section Resident Set Size,6820,KB,100.0,1,
+rx-scrabble,OrderByName,Code-section Resident Set Size,6612,KB,97.0,1,
+rx-scrabble,OrderByNameAndReachability,Code-section Resident Set Size,6436,KB,94.4,1,
+rx-scrabble,OrderByHotness,Code-section Resident Set Size,3876,KB,56.8,1,
+rx-scrabble,OrderByCallGraph,Code-section Resident Set Size,4060,KB,59.5,1,
+rx-scrabble,OrderByEdges,Code-section Resident Set Size,4064,KB,59.6,1,
+rx-scrabble,OrderByFirstCall,Code-section Resident Set Size,4116,KB,60.4,1,
+rx-scrabble,WorstCaseOrder,Code-section Resident Set Size,7832,KB,114.8,1,
+scala-doku,BaselineOrder,Code-section Resident Set Size,6772,KB,100.0,1,
+scala-doku,OrderByName,Code-section Resident Set Size,6644,KB,98.1,1,
+scala-doku,OrderByNameAndReachability,Code-section Resident Set Size,6452,KB,95.3,1,
+scala-doku,OrderByHotness,Code-section Resident Set Size,4128,KB,61.0,1,
+scala-doku,OrderByCallGraph,Code-section Resident Set Size,4128,KB,61.0,1,
+scala-doku,OrderByEdges,Code-section Resident Set Size,4196,KB,62.0,1,
+scala-doku,OrderByFirstCall,Code-section Resident Set Size,4064,KB,60.0,1,
+scala-doku,WorstCaseOrder,Code-section Resident Set Size,7396,KB,109.2,1,
+scala-kmeans,BaselineOrder,Code-section Resident Set Size,6620,KB,100.0,1,
+scala-kmeans,OrderByName,Code-section Resident Set Size,6416,KB,96.9,1,
+scala-kmeans,OrderByNameAndReachability,Code-section Resident Set Size,6288,KB,95.0,1,
+scala-kmeans,OrderByHotness,Code-section Resident Set Size,4036,KB,61.0,1,
+scala-kmeans,OrderByCallGraph,Code-section Resident Set Size,4032,KB,60.9,1,
+scala-kmeans,OrderByEdges,Code-section Resident Set Size,4036,KB,61.0,1,
+scala-kmeans,OrderByFirstCall,Code-section Resident Set Size,3952,KB,59.7,1,
+scala-kmeans,WorstCaseOrder,Code-section Resident Set Size,6972,KB,105.3,1,
+scala-stm-bench7,BaselineOrder,Code-section Resident Set Size,6912,KB,100.0,1,
+scala-stm-bench7,OrderByName,Code-section Resident Set Size,6516,KB,94.3,1,
+scala-stm-bench7,OrderByNameAndReachability,Code-section Resident Set Size,6564,KB,95.0,1,
+scala-stm-bench7,OrderByHotness,Code-section Resident Set Size,4304,KB,62.3,1,
+scala-stm-bench7,OrderByCallGraph,Code-section Resident Set Size,4272,KB,61.8,1,
+scala-stm-bench7,OrderByEdges,Code-section Resident Set Size,4144,KB,60.0,1,
+scala-stm-bench7,OrderByFirstCall,Code-section Resident Set Size,4172,KB,60.4,1,
+scala-stm-bench7,WorstCaseOrder,Code-section Resident Set Size,7632,KB,110.4,1,
+finagle-http,BaselineOrder,Total Resident Set Size,84094,KB,100.0,1,
+finagle-http,OrderByName,Total Resident Set Size,82768,KB,98.4,1,
+finagle-http,OrderByNameAndReachability,Total Resident Set Size,82864,KB,98.5,1,
+finagle-http,OrderByHotness,Total Resident Set Size,76327,KB,90.8,1,
+finagle-http,OrderByCallGraph,Total Resident Set Size,76692,KB,91.2,1,
+finagle-http,OrderByEdges,Total Resident Set Size,75888,KB,90.2,1,
+finagle-http,OrderByFirstCall,Total Resident Set Size,75680,KB,90.0,1,
+finagle-http,WorstCaseOrder,Total Resident Set Size,88687,KB,105.5,1,
+fj-kmeans,BaselineOrder,Total Resident Set Size,147734,KB,100.0,1,
+fj-kmeans,OrderByName,Total Resident Set Size,147132,KB,99.6,1,
+fj-kmeans,OrderByNameAndReachability,Total Resident Set Size,146364,KB,99.1,1,
+fj-kmeans,OrderByHotness,Total Resident Set Size,143844,KB,97.4,1,
+fj-kmeans,OrderByCallGraph,Total Resident Set Size,144220,KB,97.6,1,
+fj-kmeans,OrderByEdges,Total Resident Set Size,142872,KB,96.7,1,
+fj-kmeans,OrderByFirstCall,Total Resident Set Size,143526,KB,97.2,1,
+fj-kmeans,WorstCaseOrder,Total Resident Set Size,147567,KB,99.9,1,
+mnemonics,BaselineOrder,Total Resident Set Size,112417,KB,100.0,1,
+mnemonics,OrderByName,Total Resident Set Size,110080,KB,97.9,1,
+mnemonics,OrderByNameAndReachability,Total Resident Set Size,111904,KB,99.5,1,
+mnemonics,OrderByHotness,Total Resident Set Size,110660,KB,98.4,1,
+mnemonics,OrderByCallGraph,Total Resident Set Size,109112,KB,97.1,1,
+mnemonics,OrderByEdges,Total Resident Set Size,108321,KB,96.4,1,
+mnemonics,OrderByFirstCall,Total Resident Set Size,103854,KB,92.4,1,
+mnemonics,WorstCaseOrder,Total Resident Set Size,115524,KB,102.8,1,
+par-mnemonics,BaselineOrder,Total Resident Set Size,146716,KB,100.0,1,
+par-mnemonics,OrderByName,Total Resident Set Size,143828,KB,98.0,1,
+par-mnemonics,OrderByNameAndReachability,Total Resident Set Size,145176,KB,99.0,1,
+par-mnemonics,OrderByHotness,Total Resident Set Size,141123,KB,96.2,1,
+par-mnemonics,OrderByCallGraph,Total Resident Set Size,144368,KB,98.4,1,
+par-mnemonics,OrderByEdges,Total Resident Set Size,144027,KB,98.2,1,
+par-mnemonics,OrderByFirstCall,Total Resident Set Size,144208,KB,98.3,1,
+par-mnemonics,WorstCaseOrder,Total Resident Set Size,147576,KB,100.6,1,
+rx-scrabble,BaselineOrder,Total Resident Set Size,111604,KB,100.0,1,
+rx-scrabble,OrderByName,Total Resident Set Size,111456,KB,99.9,1,
+rx-scrabble,OrderByNameAndReachability,Total Resident Set Size,110296,KB,98.8,1,
+rx-scrabble,OrderByHotness,Total Resident Set Size,107196,KB,96.1,1,
+rx-scrabble,OrderByCallGraph,Total Resident Set Size,107024,KB,95.9,1,
+rx-scrabble,OrderByEdges,Total Resident Set Size,108280,KB,97.0,1,
+rx-scrabble,OrderByFirstCall,Total Resident Set Size,108616,KB,97.3,1,
+rx-scrabble,WorstCaseOrder,Total Resident Set Size,114460,KB,102.6,1,
+scala-doku,BaselineOrder,Total Resident Set Size,85096,KB,100.0,1,
+scala-doku,OrderByName,Total Resident Set Size,84604,KB,99.4,1,
+scala-doku,OrderByNameAndReachability,Total Resident Set Size,84408,KB,99.2,1,
+scala-doku,OrderByHotness,Total Resident Set Size,81592,KB,95.9,1,
+scala-doku,OrderByCallGraph,Total Resident Set Size,81844,KB,96.2,1,
+scala-doku,OrderByEdges,Total Resident Set Size,81708,KB,96.0,1,
+scala-doku,OrderByFirstCall,Total Resident Set Size,81556,KB,95.8,1,
+scala-doku,WorstCaseOrder,Total Resident Set Size,85812,KB,100.8,1,
+scala-kmeans,BaselineOrder,Total Resident Set Size,40820,KB,100.0,1,
+scala-kmeans,OrderByName,Total Resident Set Size,40360,KB,98.9,1,
+scala-kmeans,OrderByNameAndReachability,Total Resident Set Size,40172,KB,98.4,1,
+scala-kmeans,OrderByHotness,Total Resident Set Size,37416,KB,91.7,1,
+scala-kmeans,OrderByCallGraph,Total Resident Set Size,37400,KB,91.6,1,
+scala-kmeans,OrderByEdges,Total Resident Set Size,37480,KB,91.8,1,
+scala-kmeans,OrderByFirstCall,Total Resident Set Size,37332,KB,91.5,1,
+scala-kmeans,WorstCaseOrder,Total Resident Set Size,41168,KB,100.9,1,
+scala-stm-bench7,BaselineOrder,Total Resident Set Size,787758,KB,100.0,1,
+scala-stm-bench7,OrderByName,Total Resident Set Size,787512,KB,100.0,1,
+scala-stm-bench7,OrderByNameAndReachability,Total Resident Set Size,787432,KB,100.0,1,
+scala-stm-bench7,OrderByHotness,Total Resident Set Size,784044,KB,99.5,1,
+scala-stm-bench7,OrderByCallGraph,Total Resident Set Size,777376,KB,98.7,1,
+scala-stm-bench7,OrderByEdges,Total Resident Set Size,772652,KB,98.1,1,
+scala-stm-bench7,OrderByFirstCall,Total Resident Set Size,772848,KB,98.1,1,
+scala-stm-bench7,WorstCaseOrder,Total Resident Set Size,788960,KB,100.2,1,
+finagle-http,BaselineOrder,Execution Time,5243.1,ms,100.0,100,1.0011
+finagle-http,OrderByName,Execution Time,5063.1,ms,96.6,100,1.0013
+finagle-http,OrderByNameAndReachability,Execution Time,5055.6,ms,96.4,100,1.0013
+finagle-http,OrderByHotness,Execution Time,4982.3,ms,95.0,100,1.0011
+finagle-http,OrderByCallGraph,Execution Time,4950.5,ms,94.4,100,1.0025
+finagle-http,OrderByEdges,Execution Time,4966.6,ms,94.7,100,1.0017
+finagle-http,OrderByFirstCall,Execution Time,4962.7,ms,94.7,100,1.0013
+finagle-http,WorstCaseOrder,Execution Time,5414.6,ms,103.3,100,1.0011
+fj-kmeans,BaselineOrder,Execution Time,4345.1,ms,100.0,100,1.0046
+fj-kmeans,OrderByName,Execution Time,4325.7,ms,99.6,100,1.0044
+fj-kmeans,OrderByNameAndReachability,Execution Time,4363.6,ms,100.4,100,1.0048
+fj-kmeans,OrderByHotness,Execution Time,4328.6,ms,99.6,100,1.0043
+fj-kmeans,OrderByCallGraph,Execution Time,4337.0,ms,99.8,100,1.0052
+fj-kmeans,OrderByEdges,Execution Time,4353.2,ms,100.2,100,1.0041
+fj-kmeans,OrderByFirstCall,Execution Time,4342.5,ms,99.9,100,1.0041
+fj-kmeans,WorstCaseOrder,Execution Time,4348.2,ms,100.1,100,1.0046
+mnemonics,BaselineOrder,Execution Time,3523.7,ms,100.0,100,1.0175
+mnemonics,OrderByName,Execution Time,3522.5,ms,100.0,100,1.0094
+mnemonics,OrderByNameAndReachability,Execution Time,3542.1,ms,100.5,100,1.0041
+mnemonics,OrderByHotness,Execution Time,3505.8,ms,99.5,100,1.0043
+mnemonics,OrderByCallGraph,Execution Time,3519.3,ms,99.9,100,1.0128
+mnemonics,OrderByEdges,Execution Time,3515.9,ms,99.8,100,1.0045
+mnemonics,OrderByFirstCall,Execution Time,3522.8,ms,100.0,100,1.0135
+mnemonics,WorstCaseOrder,Execution Time,3597.9,ms,102.1,100,1.0042
+par-mnemonics,BaselineOrder,Execution Time,2828.9,ms,100.0,100,1.1037
+par-mnemonics,OrderByName,Execution Time,2917.2,ms,103.1,100,1.1151
+par-mnemonics,OrderByNameAndReachability,Execution Time,2903.4,ms,102.6,100,1.1293
+par-mnemonics,OrderByHotness,Execution Time,2946.1,ms,104.1,100,1.1277
+par-mnemonics,OrderByCallGraph,Execution Time,2870.4,ms,101.5,100,1.1139
+par-mnemonics,OrderByEdges,Execution Time,2918.1,ms,103.2,100,1.1387
+par-mnemonics,OrderByFirstCall,Execution Time,2866.4,ms,101.3,100,1.1025
+par-mnemonics,WorstCaseOrder,Execution Time,2975.7,ms,105.2,100,1.0962
+rx-scrabble,BaselineOrder,Execution Time,105.4,ms,100.0,100,1.0136
+rx-scrabble,OrderByName,Execution Time,105.3,ms,99.9,100,1.0172
+rx-scrabble,OrderByNameAndReachability,Execution Time,105.2,ms,99.8,100,1.0175
+rx-scrabble,OrderByHotness,Execution Time,105.0,ms,99.6,100,1.0128
+rx-scrabble,OrderByCallGraph,Execution Time,105.2,ms,99.8,100,1.0153
+rx-scrabble,OrderByEdges,Execution Time,105.4,ms,100.0,100,1.0170
+rx-scrabble,OrderByFirstCall,Execution Time,104.7,ms,99.3,100,1.0121
+rx-scrabble,WorstCaseOrder,Execution Time,110.0,ms,104.3,100,1.0165
+scala-doku,BaselineOrder,Execution Time,1472.6,ms,100.0,100,1.0102
+scala-doku,OrderByName,Execution Time,1477.1,ms,100.3,100,1.0100
+scala-doku,OrderByNameAndReachability,Execution Time,1472.3,ms,100.0,100,1.0115
+scala-doku,OrderByHotness,Execution Time,1469.7,ms,99.8,100,1.0093
+scala-doku,OrderByCallGraph,Execution Time,1480.0,ms,100.5,100,1.0105
+scala-doku,OrderByEdges,Execution Time,1476.6,ms,100.3,100,1.0112
+scala-doku,OrderByFirstCall,Execution Time,1480.8,ms,100.6,100,1.0105
+scala-doku,WorstCaseOrder,Execution Time,1483.9,ms,100.8,100,1.0111
+scala-kmeans,BaselineOrder,Execution Time,214.2,ms,100.0,100,1.0037
+scala-kmeans,OrderByName,Execution Time,214.3,ms,100.0,100,1.0033
+scala-kmeans,OrderByNameAndReachability,Execution Time,214.9,ms,100.3,100,1.0035
+scala-kmeans,OrderByHotness,Execution Time,213.9,ms,99.8,100,1.0034
+scala-kmeans,OrderByCallGraph,Execution Time,215.3,ms,100.5,100,1.0034
+scala-kmeans,OrderByEdges,Execution Time,213.9,ms,99.8,100,1.0036
+scala-kmeans,OrderByFirstCall,Execution Time,214.0,ms,99.9,100,1.0033
+scala-kmeans,WorstCaseOrder,Execution Time,215.0,ms,100.4,100,1.0041
+scala-stm-bench7,BaselineOrder,Execution Time,1713.0,ms,100.0,100,1.0398
+scala-stm-bench7,OrderByName,Execution Time,1705.9,ms,99.6,100,1.0405
+scala-stm-bench7,OrderByNameAndReachability,Execution Time,1706.9,ms,99.6,100,1.0426
+scala-stm-bench7,OrderByHotness,Execution Time,1696.6,ms,99.0,100,1.0366
+scala-stm-bench7,OrderByCallGraph,Execution Time,1690.2,ms,98.7,100,1.0418
+scala-stm-bench7,OrderByEdges,Execution Time,1683.8,ms,98.3,100,1.0436
+scala-stm-bench7,OrderByFirstCall,Execution Time,1681.1,ms,98.1,100,1.0452
+scala-stm-bench7,WorstCaseOrder,Execution Time,1735.6,ms,101.3,100,1.0393
+finagle-http,BaselineOrder,Total Image Build Time,91.0,s,100.0,1,
+finagle-http,OrderByName,Total Image Build Time,92.0,s,101.1,1,
+finagle-http,OrderByNameAndReachability,Total Image Build Time,91.0,s,100.0,1,
+finagle-http,OrderByHotness,Total Image Build Time,92.0,s,101.1,1,
+finagle-http,OrderByCallGraph,Total Image Build Time,94.0,s,103.3,1,
+finagle-http,OrderByEdges,Total Image Build Time,92.0,s,101.1,1,
+finagle-http,OrderByFirstCall,Total Image Build Time,91.0,s,100.0,1,
+finagle-http,WorstCaseOrder,Total Image Build Time,95.0,s,104.4,1,
+fj-kmeans,BaselineOrder,Total Image Build Time,44.9,s,100.0,1,
+fj-kmeans,OrderByName,Total Image Build Time,45.4,s,101.1,1,
+fj-kmeans,OrderByNameAndReachability,Total Image Build Time,45.6,s,101.6,1,
+fj-kmeans,OrderByHotness,Total Image Build Time,44.8,s,99.8,1,
+fj-kmeans,OrderByCallGraph,Total Image Build Time,47.1,s,104.9,1,
+fj-kmeans,OrderByEdges,Total Image Build Time,45.8,s,102.0,1,
+fj-kmeans,OrderByFirstCall,Total Image Build Time,45.1,s,100.4,1,
+fj-kmeans,WorstCaseOrder,Total Image Build Time,46.6,s,103.8,1,
+mnemonics,BaselineOrder,Total Image Build Time,54.0,s,100.0,1,
+mnemonics,OrderByName,Total Image Build Time,53.9,s,99.8,1,
+mnemonics,OrderByNameAndReachability,Total Image Build Time,54.4,s,100.7,1,
+mnemonics,OrderByHotness,Total Image Build Time,53.4,s,98.9,1,
+mnemonics,OrderByCallGraph,Total Image Build Time,55.9,s,103.5,1,
+mnemonics,OrderByEdges,Total Image Build Time,55.0,s,101.9,1,
+mnemonics,OrderByFirstCall,Total Image Build Time,53.6,s,99.3,1,
+mnemonics,WorstCaseOrder,Total Image Build Time,55.4,s,102.6,1,
+par-mnemonics,BaselineOrder,Total Image Build Time,47.1,s,100.0,1,
+par-mnemonics,OrderByName,Total Image Build Time,46.9,s,99.6,1,
+par-mnemonics,OrderByNameAndReachability,Total Image Build Time,47.1,s,100.0,1,
+par-mnemonics,OrderByHotness,Total Image Build Time,47.4,s,100.6,1,
+par-mnemonics,OrderByCallGraph,Total Image Build Time,49.6,s,105.3,1,
+par-mnemonics,OrderByEdges,Total Image Build Time,48.1,s,102.1,1,
+par-mnemonics,OrderByFirstCall,Total Image Build Time,47.3,s,100.4,1,
+par-mnemonics,WorstCaseOrder,Total Image Build Time,48.7,s,103.4,1,
+rx-scrabble,BaselineOrder,Total Image Build Time,47.0,s,100.0,1,
+rx-scrabble,OrderByName,Total Image Build Time,47.0,s,100.0,1,
+rx-scrabble,OrderByNameAndReachability,Total Image Build Time,46.2,s,98.3,1,
+rx-scrabble,OrderByHotness,Total Image Build Time,45.9,s,97.7,1,
+rx-scrabble,OrderByCallGraph,Total Image Build Time,47.5,s,101.1,1,
+rx-scrabble,OrderByEdges,Total Image Build Time,47.7,s,101.5,1,
+rx-scrabble,OrderByFirstCall,Total Image Build Time,46.1,s,98.1,1,
+rx-scrabble,WorstCaseOrder,Total Image Build Time,47.4,s,100.9,1,
+scala-doku,BaselineOrder,Total Image Build Time,59.1,s,100.0,1,
+scala-doku,OrderByName,Total Image Build Time,59.8,s,101.2,1,
+scala-doku,OrderByNameAndReachability,Total Image Build Time,60.0,s,101.5,1,
+scala-doku,OrderByHotness,Total Image Build Time,59.9,s,101.4,1,
+scala-doku,OrderByCallGraph,Total Image Build Time,60.0,s,101.5,1,
+scala-doku,OrderByEdges,Total Image Build Time,58.9,s,99.7,1,
+scala-doku,OrderByFirstCall,Total Image Build Time,60.0,s,101.5,1,
+scala-doku,WorstCaseOrder,Total Image Build Time,59.8,s,101.2,1,
+scala-kmeans,BaselineOrder,Total Image Build Time,58.0,s,100.0,1,
+scala-kmeans,OrderByName,Total Image Build Time,57.2,s,98.6,1,
+scala-kmeans,OrderByNameAndReachability,Total Image Build Time,55.2,s,95.2,1,
+scala-kmeans,OrderByHotness,Total Image Build Time,56.9,s,98.1,1,
+scala-kmeans,OrderByCallGraph,Total Image Build Time,58.3,s,100.5,1,
+scala-kmeans,OrderByEdges,Total Image Build Time,57.7,s,99.5,1,
+scala-kmeans,OrderByFirstCall,Total Image Build Time,56.3,s,97.1,1,
+scala-kmeans,WorstCaseOrder,Total Image Build Time,58.0,s,100.0,1,
+scala-stm-bench7,BaselineOrder,Total Image Build Time,46.3,s,100.0,1,
+scala-stm-bench7,OrderByName,Total Image Build Time,46.2,s,99.8,1,
+scala-stm-bench7,OrderByNameAndReachability,Total Image Build Time,47.5,s,102.6,1,
+scala-stm-bench7,OrderByHotness,Total Image Build Time,47.0,s,101.5,1,
+scala-stm-bench7,OrderByCallGraph,Total Image Build Time,49.4,s,106.7,1,
+scala-stm-bench7,OrderByEdges,Total Image Build Time,46.0,s,99.4,1,
+scala-stm-bench7,OrderByFirstCall,Total Image Build Time,46.9,s,101.3,1,
+scala-stm-bench7,WorstCaseOrder,Total Image Build Time,48.8,s,105.4,1,
+finagle-http,BaselineOrder,Method laying-out time,5.200,s,100.0,1,
+finagle-http,OrderByName,Method laying-out time,4.800,s,92.3,1,
+finagle-http,OrderByNameAndReachability,Method laying-out time,4.900,s,94.2,1,
+finagle-http,OrderByHotness,Method laying-out time,4.900,s,94.2,1,
+finagle-http,OrderByCallGraph,Method laying-out time,7.800,s,150.0,1,
+finagle-http,OrderByEdges,Method laying-out time,5.900,s,113.5,1,
+finagle-http,OrderByFirstCall,Method laying-out time,4.800,s,92.3,1,
+finagle-http,WorstCaseOrder,Method laying-out time,5.300,s,101.9,1,
+fj-kmeans,BaselineOrder,Method laying-out time,1.600,s,100.0,1,
+fj-kmeans,OrderByName,Method laying-out time,1.600,s,100.0,1,
+fj-kmeans,OrderByNameAndReachability,Method laying-out time,1.600,s,100.0,1,
+fj-kmeans,OrderByHotness,Method laying-out time,1.600,s,100.0,1,
+fj-kmeans,OrderByCallGraph,Method laying-out time,3.300,s,206.2,1,
+fj-kmeans,OrderByEdges,Method laying-out time,1.700,s,106.2,1,
+fj-kmeans,OrderByFirstCall,Method laying-out time,1.700,s,106.2,1,
+fj-kmeans,WorstCaseOrder,Method laying-out time,1.700,s,106.2,1,
+mnemonics,BaselineOrder,Method laying-out time,1.700,s,100.0,1,
+mnemonics,OrderByName,Method laying-out time,1.600,s,94.1,1,
+mnemonics,OrderByNameAndReachability,Method laying-out time,1.700,s,100.0,1,
+mnemonics,OrderByHotness,Method laying-out time,1.600,s,94.1,1,
+mnemonics,OrderByCallGraph,Method laying-out time,3.100,s,182.4,1,
+mnemonics,OrderByEdges,Method laying-out time,1.800,s,105.9,1,
+mnemonics,OrderByFirstCall,Method laying-out time,1.600,s,94.1,1,
+mnemonics,WorstCaseOrder,Method laying-out time,1.600,s,94.1,1,
+par-mnemonics,BaselineOrder,Method laying-out time,1.800,s,100.0,1,
+par-mnemonics,OrderByName,Method laying-out time,2.100,s,116.7,1,
+par-mnemonics,OrderByNameAndReachability,Method laying-out time,2.100,s,116.7,1,
+par-mnemonics,OrderByHotness,Method laying-out time,2.100,s,116.7,1,
+par-mnemonics,OrderByCallGraph,Method laying-out time,3.800,s,211.1,1,
+par-mnemonics,OrderByEdges,Method laying-out time,2.200,s,122.2,1,
+par-mnemonics,OrderByFirstCall,Method laying-out time,2.200,s,122.2,1,
+par-mnemonics,WorstCaseOrder,Method laying-out time,2.100,s,116.7,1,
+rx-scrabble,BaselineOrder,Method laying-out time,1.900,s,100.0,1,
+rx-scrabble,OrderByName,Method laying-out time,1.600,s,84.2,1,
+rx-scrabble,OrderByNameAndReachability,Method laying-out time,1.800,s,94.7,1,
+rx-scrabble,OrderByHotness,Method laying-out time,1.800,s,94.7,1,
+rx-scrabble,OrderByCallGraph,Method laying-out time,3.600,s,189.5,1,
+rx-scrabble,OrderByEdges,Method laying-out time,1.900,s,100.0,1,
+rx-scrabble,OrderByFirstCall,Method laying-out time,1.800,s,94.7,1,
+rx-scrabble,WorstCaseOrder,Method laying-out time,1.700,s,89.5,1,
+scala-doku,BaselineOrder,Method laying-out time,1.700,s,100.0,1,
+scala-doku,OrderByName,Method laying-out time,1.700,s,100.0,1,
+scala-doku,OrderByNameAndReachability,Method laying-out time,1.800,s,105.9,1,
+scala-doku,OrderByHotness,Method laying-out time,1.800,s,105.9,1,
+scala-doku,OrderByCallGraph,Method laying-out time,3.600,s,211.8,1,
+scala-doku,OrderByEdges,Method laying-out time,1.800,s,105.9,1,
+scala-doku,OrderByFirstCall,Method laying-out time,1.700,s,100.0,1,
+scala-doku,WorstCaseOrder,Method laying-out time,1.700,s,100.0,1,
+scala-kmeans,BaselineOrder,Method laying-out time,1.900,s,100.0,1,
+scala-kmeans,OrderByName,Method laying-out time,1.600,s,84.2,1,
+scala-kmeans,OrderByNameAndReachability,Method laying-out time,1.600,s,84.2,1,
+scala-kmeans,OrderByHotness,Method laying-out time,1.600,s,84.2,1,
+scala-kmeans,OrderByCallGraph,Method laying-out time,3.200,s,168.4,1,
+scala-kmeans,OrderByEdges,Method laying-out time,1.700,s,89.5,1,
+scala-kmeans,OrderByFirstCall,Method laying-out time,1.800,s,94.7,1,
+scala-kmeans,WorstCaseOrder,Method laying-out time,1.700,s,89.5,1,
+scala-stm-bench7,BaselineOrder,Method laying-out time,1.900,s,100.0,1,
+scala-stm-bench7,OrderByName,Method laying-out time,1.700,s,89.5,1,
+scala-stm-bench7,OrderByNameAndReachability,Method laying-out time,1.800,s,94.7,1,
+scala-stm-bench7,OrderByHotness,Method laying-out time,1.800,s,94.7,1,
+scala-stm-bench7,OrderByCallGraph,Method laying-out time,4.000,s,210.5,1,
+scala-stm-bench7,OrderByEdges,Method laying-out time,1.900,s,100.0,1,
+scala-stm-bench7,OrderByFirstCall,Method laying-out time,1.800,s,94.7,1,
+scala-stm-bench7,WorstCaseOrder,Method laying-out time,1.800,s,94.7,1,

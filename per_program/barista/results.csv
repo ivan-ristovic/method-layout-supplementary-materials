@@ -1,0 +1,617 @@
+program,layout,metric,value,unit,baseline_percent,observations,run_gsd
+helidon-hello-world,BaselineOrder,Code-section Resident Set Size,11.05,MB,100.0,1,
+helidon-hello-world,OrderByName,Code-section Resident Set Size,8.55,MB,77.4,1,
+helidon-hello-world,OrderByNameAndReachability,Code-section Resident Set Size,8.05,MB,72.9,1,
+helidon-hello-world,OrderByHotness,Code-section Resident Set Size,5.05,MB,45.7,1,
+helidon-hello-world,OrderByCallGraph,Code-section Resident Set Size,5.24,MB,47.4,1,
+helidon-hello-world,OrderByEdges,Code-section Resident Set Size,5.11,MB,46.3,1,
+helidon-hello-world,OrderByFirstCall,Code-section Resident Set Size,5.18,MB,46.8,1,
+helidon-hello-world,WorstCaseOrder,Code-section Resident Set Size,12.40,MB,112.2,1,
+micronaut-hello-world,BaselineOrder,Code-section Resident Set Size,16.53,MB,100.0,1,
+micronaut-hello-world,OrderByName,Code-section Resident Set Size,12.78,MB,77.3,1,
+micronaut-hello-world,OrderByNameAndReachability,Code-section Resident Set Size,12.15,MB,73.5,1,
+micronaut-hello-world,OrderByHotness,Code-section Resident Set Size,7.09,MB,42.9,1,
+micronaut-hello-world,OrderByCallGraph,Code-section Resident Set Size,7.09,MB,42.9,1,
+micronaut-hello-world,OrderByEdges,Code-section Resident Set Size,7.16,MB,43.3,1,
+micronaut-hello-world,OrderByFirstCall,Code-section Resident Set Size,7.03,MB,42.5,1,
+micronaut-hello-world,WorstCaseOrder,Code-section Resident Set Size,18.78,MB,113.6,1,
+micronaut-shopcart,BaselineOrder,Code-section Resident Set Size,18.39,MB,100.0,1,
+micronaut-shopcart,OrderByName,Code-section Resident Set Size,14.51,MB,78.9,1,
+micronaut-shopcart,OrderByNameAndReachability,Code-section Resident Set Size,14.01,MB,76.2,1,
+micronaut-shopcart,OrderByHotness,Code-section Resident Set Size,7.89,MB,42.9,1,
+micronaut-shopcart,OrderByCallGraph,Code-section Resident Set Size,7.82,MB,42.6,1,
+micronaut-shopcart,OrderByEdges,Code-section Resident Set Size,7.89,MB,42.9,1,
+micronaut-shopcart,OrderByFirstCall,Code-section Resident Set Size,7.82,MB,42.6,1,
+micronaut-shopcart,WorstCaseOrder,Code-section Resident Set Size,22.01,MB,119.7,1,
+micronaut-similarity,BaselineOrder,Code-section Resident Set Size,16.18,MB,100.0,1,
+micronaut-similarity,OrderByName,Code-section Resident Set Size,12.93,MB,79.9,1,
+micronaut-similarity,OrderByNameAndReachability,Code-section Resident Set Size,12.56,MB,77.6,1,
+micronaut-similarity,OrderByHotness,Code-section Resident Set Size,7.05,MB,43.6,1,
+micronaut-similarity,OrderByCallGraph,Code-section Resident Set Size,7.00,MB,43.2,1,
+micronaut-similarity,OrderByEdges,Code-section Resident Set Size,6.99,MB,43.2,1,
+micronaut-similarity,OrderByFirstCall,Code-section Resident Set Size,6.99,MB,43.2,1,
+micronaut-similarity,WorstCaseOrder,Code-section Resident Set Size,16.96,MB,104.9,1,
+play-scala-hello-world,BaselineOrder,Code-section Resident Set Size,18.75,MB,100.0,1,
+play-scala-hello-world,OrderByName,Code-section Resident Set Size,16.68,MB,89.0,1,
+play-scala-hello-world,OrderByNameAndReachability,Code-section Resident Set Size,16.32,MB,87.0,1,
+play-scala-hello-world,OrderByHotness,Code-section Resident Set Size,8.93,MB,47.6,1,
+play-scala-hello-world,OrderByCallGraph,Code-section Resident Set Size,9.00,MB,48.0,1,
+play-scala-hello-world,OrderByEdges,Code-section Resident Set Size,9.00,MB,48.0,1,
+play-scala-hello-world,OrderByFirstCall,Code-section Resident Set Size,8.87,MB,47.3,1,
+play-scala-hello-world,WorstCaseOrder,Code-section Resident Set Size,22.41,MB,119.5,1,
+quarkus-hello-world,BaselineOrder,Code-section Resident Set Size,12.84,MB,100.0,1,
+quarkus-hello-world,OrderByName,Code-section Resident Set Size,10.65,MB,83.0,1,
+quarkus-hello-world,OrderByNameAndReachability,Code-section Resident Set Size,10.40,MB,81.0,1,
+quarkus-hello-world,OrderByHotness,Code-section Resident Set Size,6.02,MB,46.9,1,
+quarkus-hello-world,OrderByCallGraph,Code-section Resident Set Size,6.02,MB,46.9,1,
+quarkus-hello-world,OrderByEdges,Code-section Resident Set Size,6.02,MB,46.9,1,
+quarkus-hello-world,OrderByFirstCall,Code-section Resident Set Size,5.90,MB,46.0,1,
+quarkus-hello-world,WorstCaseOrder,Code-section Resident Set Size,14.79,MB,115.2,1,
+quarkus-tika,BaselineOrder,Code-section Resident Set Size,25.56,MB,100.0,1,
+quarkus-tika,OrderByName,Code-section Resident Set Size,18.44,MB,72.1,1,
+quarkus-tika,OrderByNameAndReachability,Code-section Resident Set Size,17.19,MB,67.2,1,
+quarkus-tika,OrderByHotness,Code-section Resident Set Size,9.88,MB,38.6,1,
+quarkus-tika,OrderByCallGraph,Code-section Resident Set Size,9.94,MB,38.9,1,
+quarkus-tika,OrderByEdges,Code-section Resident Set Size,9.88,MB,38.6,1,
+quarkus-tika,OrderByFirstCall,Code-section Resident Set Size,9.75,MB,38.1,1,
+quarkus-tika,WorstCaseOrder,Code-section Resident Set Size,30.78,MB,120.4,1,
+spring-hello-world,BaselineOrder,Code-section Resident Set Size,19.68,MB,100.0,1,
+spring-hello-world,OrderByName,Code-section Resident Set Size,15.12,MB,76.8,1,
+spring-hello-world,OrderByNameAndReachability,Code-section Resident Set Size,14.98,MB,76.1,1,
+spring-hello-world,OrderByHotness,Code-section Resident Set Size,7.86,MB,39.9,1,
+spring-hello-world,OrderByCallGraph,Code-section Resident Set Size,7.87,MB,40.0,1,
+spring-hello-world,OrderByEdges,Code-section Resident Set Size,7.80,MB,39.6,1,
+spring-hello-world,OrderByFirstCall,Code-section Resident Set Size,7.73,MB,39.3,1,
+spring-hello-world,WorstCaseOrder,Code-section Resident Set Size,22.82,MB,116.0,1,
+spring-petclinic,BaselineOrder,Code-section Resident Set Size,45.00,MB,100.0,1,
+spring-petclinic,OrderByName,Code-section Resident Set Size,34.14,MB,75.9,1,
+spring-petclinic,OrderByNameAndReachability,Code-section Resident Set Size,33.19,MB,73.8,1,
+spring-petclinic,OrderByHotness,Code-section Resident Set Size,17.14,MB,38.1,1,
+spring-petclinic,OrderByCallGraph,Code-section Resident Set Size,17.45,MB,38.8,1,
+spring-petclinic,OrderByEdges,Code-section Resident Set Size,17.51,MB,38.9,1,
+spring-petclinic,OrderByFirstCall,Code-section Resident Set Size,17.26,MB,38.3,1,
+spring-petclinic,WorstCaseOrder,Code-section Resident Set Size,56.64,MB,125.8,1,
+vanilla-hello-world,BaselineOrder,Code-section Resident Set Size,5.30,MB,100.0,1,
+vanilla-hello-world,OrderByName,Code-section Resident Set Size,5.05,MB,95.3,1,
+vanilla-hello-world,OrderByNameAndReachability,Code-section Resident Set Size,4.98,MB,94.1,1,
+vanilla-hello-world,OrderByHotness,Code-section Resident Set Size,3.68,MB,69.4,1,
+vanilla-hello-world,OrderByCallGraph,Code-section Resident Set Size,3.67,MB,69.3,1,
+vanilla-hello-world,OrderByEdges,Code-section Resident Set Size,3.67,MB,69.3,1,
+vanilla-hello-world,OrderByFirstCall,Code-section Resident Set Size,3.67,MB,69.3,1,
+vanilla-hello-world,WorstCaseOrder,Code-section Resident Set Size,6.43,MB,121.4,1,
+vertx-hello-world,BaselineOrder,Code-section Resident Set Size,12.41,MB,100.0,1,
+vertx-hello-world,OrderByName,Code-section Resident Set Size,8.54,MB,68.8,1,
+vertx-hello-world,OrderByNameAndReachability,Code-section Resident Set Size,8.16,MB,65.7,1,
+vertx-hello-world,OrderByHotness,Code-section Resident Set Size,5.04,MB,40.6,1,
+vertx-hello-world,OrderByCallGraph,Code-section Resident Set Size,5.03,MB,40.6,1,
+vertx-hello-world,OrderByEdges,Code-section Resident Set Size,5.03,MB,40.6,1,
+vertx-hello-world,OrderByFirstCall,Code-section Resident Set Size,5.03,MB,40.6,1,
+vertx-hello-world,WorstCaseOrder,Code-section Resident Set Size,13.66,MB,110.1,1,
+helidon-hello-world,BaselineOrder,Total Resident Set Size,45.28,MB,100.0,1,
+helidon-hello-world,OrderByName,Total Resident Set Size,41.83,MB,92.4,1,
+helidon-hello-world,OrderByNameAndReachability,Total Resident Set Size,41.39,MB,91.4,1,
+helidon-hello-world,OrderByHotness,Total Resident Set Size,37.66,MB,83.2,1,
+helidon-hello-world,OrderByCallGraph,Total Resident Set Size,37.93,MB,83.8,1,
+helidon-hello-world,OrderByEdges,Total Resident Set Size,37.75,MB,83.4,1,
+helidon-hello-world,OrderByFirstCall,Total Resident Set Size,37.54,MB,82.9,1,
+helidon-hello-world,WorstCaseOrder,Total Resident Set Size,46.05,MB,101.7,1,
+micronaut-hello-world,BaselineOrder,Total Resident Set Size,59.79,MB,100.0,1,
+micronaut-hello-world,OrderByName,Total Resident Set Size,54.83,MB,91.7,1,
+micronaut-hello-world,OrderByNameAndReachability,Total Resident Set Size,54.30,MB,90.8,1,
+micronaut-hello-world,OrderByHotness,Total Resident Set Size,47.32,MB,79.1,1,
+micronaut-hello-world,OrderByCallGraph,Total Resident Set Size,47.69,MB,79.8,1,
+micronaut-hello-world,OrderByEdges,Total Resident Set Size,47.57,MB,79.6,1,
+micronaut-hello-world,OrderByFirstCall,Total Resident Set Size,47.54,MB,79.5,1,
+micronaut-hello-world,WorstCaseOrder,Total Resident Set Size,61.44,MB,102.8,1,
+micronaut-shopcart,BaselineOrder,Total Resident Set Size,75.10,MB,100.0,1,
+micronaut-shopcart,OrderByName,Total Resident Set Size,70.00,MB,93.2,1,
+micronaut-shopcart,OrderByNameAndReachability,Total Resident Set Size,69.07,MB,92.0,1,
+micronaut-shopcart,OrderByHotness,Total Resident Set Size,61.92,MB,82.4,1,
+micronaut-shopcart,OrderByCallGraph,Total Resident Set Size,62.16,MB,82.8,1,
+micronaut-shopcart,OrderByEdges,Total Resident Set Size,62.48,MB,83.2,1,
+micronaut-shopcart,OrderByFirstCall,Total Resident Set Size,61.69,MB,82.1,1,
+micronaut-shopcart,WorstCaseOrder,Total Resident Set Size,78.21,MB,104.1,1,
+micronaut-similarity,BaselineOrder,Total Resident Set Size,69.84,MB,100.0,1,
+micronaut-similarity,OrderByName,Total Resident Set Size,65.80,MB,94.2,1,
+micronaut-similarity,OrderByNameAndReachability,Total Resident Set Size,65.32,MB,93.5,1,
+micronaut-similarity,OrderByHotness,Total Resident Set Size,57.90,MB,82.9,1,
+micronaut-similarity,OrderByCallGraph,Total Resident Set Size,58.28,MB,83.4,1,
+micronaut-similarity,OrderByEdges,Total Resident Set Size,57.94,MB,83.0,1,
+micronaut-similarity,OrderByFirstCall,Total Resident Set Size,57.71,MB,82.6,1,
+micronaut-similarity,WorstCaseOrder,Total Resident Set Size,70.93,MB,101.6,1,
+play-scala-hello-world,BaselineOrder,Total Resident Set Size,70.54,MB,100.0,1,
+play-scala-hello-world,OrderByName,Total Resident Set Size,67.30,MB,95.4,1,
+play-scala-hello-world,OrderByNameAndReachability,Total Resident Set Size,66.65,MB,94.5,1,
+play-scala-hello-world,OrderByHotness,Total Resident Set Size,57.05,MB,80.9,1,
+play-scala-hello-world,OrderByCallGraph,Total Resident Set Size,57.28,MB,81.2,1,
+play-scala-hello-world,OrderByEdges,Total Resident Set Size,57.30,MB,81.2,1,
+play-scala-hello-world,OrderByFirstCall,Total Resident Set Size,56.94,MB,80.7,1,
+play-scala-hello-world,WorstCaseOrder,Total Resident Set Size,74.07,MB,105.0,1,
+quarkus-hello-world,BaselineOrder,Total Resident Set Size,49.73,MB,100.0,1,
+quarkus-hello-world,OrderByName,Total Resident Set Size,46.59,MB,93.7,1,
+quarkus-hello-world,OrderByNameAndReachability,Total Resident Set Size,46.49,MB,93.5,1,
+quarkus-hello-world,OrderByHotness,Total Resident Set Size,41.47,MB,83.4,1,
+quarkus-hello-world,OrderByCallGraph,Total Resident Set Size,41.35,MB,83.2,1,
+quarkus-hello-world,OrderByEdges,Total Resident Set Size,41.22,MB,82.9,1,
+quarkus-hello-world,OrderByFirstCall,Total Resident Set Size,41.09,MB,82.6,1,
+quarkus-hello-world,WorstCaseOrder,Total Resident Set Size,51.36,MB,103.3,1,
+quarkus-tika,BaselineOrder,Total Resident Set Size,226.66,MB,100.0,1,
+quarkus-tika,OrderByName,Total Resident Set Size,218.52,MB,96.4,1,
+quarkus-tika,OrderByNameAndReachability,Total Resident Set Size,217.29,MB,95.9,1,
+quarkus-tika,OrderByHotness,Total Resident Set Size,208.95,MB,92.2,1,
+quarkus-tika,OrderByCallGraph,Total Resident Set Size,208.81,MB,92.1,1,
+quarkus-tika,OrderByEdges,Total Resident Set Size,208.89,MB,92.2,1,
+quarkus-tika,OrderByFirstCall,Total Resident Set Size,208.73,MB,92.1,1,
+quarkus-tika,WorstCaseOrder,Total Resident Set Size,226.84,MB,100.1,1,
+spring-hello-world,BaselineOrder,Total Resident Set Size,68.14,MB,100.0,1,
+spring-hello-world,OrderByName,Total Resident Set Size,62.12,MB,91.2,1,
+spring-hello-world,OrderByNameAndReachability,Total Resident Set Size,61.38,MB,90.1,1,
+spring-hello-world,OrderByHotness,Total Resident Set Size,52.88,MB,77.6,1,
+spring-hello-world,OrderByCallGraph,Total Resident Set Size,52.73,MB,77.4,1,
+spring-hello-world,OrderByEdges,Total Resident Set Size,52.77,MB,77.4,1,
+spring-hello-world,OrderByFirstCall,Total Resident Set Size,52.62,MB,77.2,1,
+spring-hello-world,WorstCaseOrder,Total Resident Set Size,71.00,MB,104.2,1,
+spring-petclinic,BaselineOrder,Total Resident Set Size,165.92,MB,100.0,1,
+spring-petclinic,OrderByName,Total Resident Set Size,153.38,MB,92.4,1,
+spring-petclinic,OrderByNameAndReachability,Total Resident Set Size,153.92,MB,92.8,1,
+spring-petclinic,OrderByHotness,Total Resident Set Size,130.93,MB,78.9,1,
+spring-petclinic,OrderByCallGraph,Total Resident Set Size,132.72,MB,80.0,1,
+spring-petclinic,OrderByEdges,Total Resident Set Size,131.84,MB,79.5,1,
+spring-petclinic,OrderByFirstCall,Total Resident Set Size,132.37,MB,79.8,1,
+spring-petclinic,WorstCaseOrder,Total Resident Set Size,171.95,MB,103.6,1,
+vanilla-hello-world,BaselineOrder,Total Resident Set Size,34.38,MB,100.0,1,
+vanilla-hello-world,OrderByName,Total Resident Set Size,34.00,MB,98.9,1,
+vanilla-hello-world,OrderByNameAndReachability,Total Resident Set Size,34.00,MB,98.9,1,
+vanilla-hello-world,OrderByHotness,Total Resident Set Size,32.49,MB,94.5,1,
+vanilla-hello-world,OrderByCallGraph,Total Resident Set Size,32.38,MB,94.2,1,
+vanilla-hello-world,OrderByEdges,Total Resident Set Size,32.37,MB,94.1,1,
+vanilla-hello-world,OrderByFirstCall,Total Resident Set Size,32.37,MB,94.1,1,
+vanilla-hello-world,WorstCaseOrder,Total Resident Set Size,35.50,MB,103.3,1,
+vertx-hello-world,BaselineOrder,Total Resident Set Size,62.88,MB,100.0,1,
+vertx-hello-world,OrderByName,Total Resident Set Size,58.00,MB,92.3,1,
+vertx-hello-world,OrderByNameAndReachability,Total Resident Set Size,57.72,MB,91.8,1,
+vertx-hello-world,OrderByHotness,Total Resident Set Size,53.61,MB,85.3,1,
+vertx-hello-world,OrderByCallGraph,Total Resident Set Size,53.62,MB,85.3,1,
+vertx-hello-world,OrderByEdges,Total Resident Set Size,53.62,MB,85.3,1,
+vertx-hello-world,OrderByFirstCall,Total Resident Set Size,53.63,MB,85.3,1,
+vertx-hello-world,WorstCaseOrder,Total Resident Set Size,63.62,MB,101.2,1,
+helidon-hello-world,BaselineOrder,Time to First Response,57.03,ms,100.0,100,1.0091
+helidon-hello-world,OrderByName,Time to First Response,50.18,ms,88.0,100,1.0109
+helidon-hello-world,OrderByNameAndReachability,Time to First Response,49.30,ms,86.4,100,1.0108
+helidon-hello-world,OrderByHotness,Time to First Response,42.24,ms,74.1,100,1.0106
+helidon-hello-world,OrderByCallGraph,Time to First Response,42.83,ms,75.1,100,1.0062
+helidon-hello-world,OrderByEdges,Time to First Response,42.71,ms,74.9,100,1.0083
+helidon-hello-world,OrderByFirstCall,Time to First Response,40.08,ms,70.3,100,1.0133
+helidon-hello-world,WorstCaseOrder,Time to First Response,60.08,ms,105.4,100,1.0090
+micronaut-hello-world,BaselineOrder,Time to First Response,86.64,ms,100.0,100,1.0512
+micronaut-hello-world,OrderByName,Time to First Response,77.43,ms,89.4,100,1.0680
+micronaut-hello-world,OrderByNameAndReachability,Time to First Response,74.96,ms,86.5,100,1.0504
+micronaut-hello-world,OrderByHotness,Time to First Response,61.33,ms,70.8,100,1.0529
+micronaut-hello-world,OrderByCallGraph,Time to First Response,61.70,ms,71.2,100,1.0482
+micronaut-hello-world,OrderByEdges,Time to First Response,61.36,ms,70.8,100,1.0463
+micronaut-hello-world,OrderByFirstCall,Time to First Response,58.66,ms,67.7,100,1.0502
+micronaut-hello-world,WorstCaseOrder,Time to First Response,91.69,ms,105.8,100,1.0519
+micronaut-shopcart,BaselineOrder,Time to First Response,96.77,ms,100.0,100,1.0548
+micronaut-shopcart,OrderByName,Time to First Response,85.94,ms,88.8,100,1.0468
+micronaut-shopcart,OrderByNameAndReachability,Time to First Response,86.91,ms,89.8,100,1.0634
+micronaut-shopcart,OrderByHotness,Time to First Response,71.27,ms,73.6,100,1.0485
+micronaut-shopcart,OrderByCallGraph,Time to First Response,72.15,ms,74.6,100,1.0544
+micronaut-shopcart,OrderByEdges,Time to First Response,71.13,ms,73.5,100,1.0394
+micronaut-shopcart,OrderByFirstCall,Time to First Response,67.18,ms,69.4,100,1.0440
+micronaut-shopcart,WorstCaseOrder,Time to First Response,104.68,ms,108.2,100,1.0585
+micronaut-similarity,BaselineOrder,Time to First Response,86.47,ms,100.0,100,1.0470
+micronaut-similarity,OrderByName,Time to First Response,78.51,ms,90.8,100,1.0615
+micronaut-similarity,OrderByNameAndReachability,Time to First Response,75.39,ms,87.2,100,1.0526
+micronaut-similarity,OrderByHotness,Time to First Response,65.25,ms,75.5,100,1.0619
+micronaut-similarity,OrderByCallGraph,Time to First Response,61.80,ms,71.5,100,1.0392
+micronaut-similarity,OrderByEdges,Time to First Response,62.27,ms,72.0,100,1.0427
+micronaut-similarity,OrderByFirstCall,Time to First Response,58.82,ms,68.0,100,1.0423
+micronaut-similarity,WorstCaseOrder,Time to First Response,89.60,ms,103.6,100,1.0560
+play-scala-hello-world,BaselineOrder,Time to First Response,144.26,ms,100.0,100,1.0367
+play-scala-hello-world,OrderByName,Time to First Response,134.98,ms,93.6,100,1.0359
+play-scala-hello-world,OrderByNameAndReachability,Time to First Response,131.95,ms,91.5,100,1.0380
+play-scala-hello-world,OrderByHotness,Time to First Response,114.54,ms,79.4,100,1.0344
+play-scala-hello-world,OrderByCallGraph,Time to First Response,115.79,ms,80.3,100,1.0360
+play-scala-hello-world,OrderByEdges,Time to First Response,112.80,ms,78.2,100,1.0300
+play-scala-hello-world,OrderByFirstCall,Time to First Response,106.37,ms,73.7,100,1.0306
+play-scala-hello-world,WorstCaseOrder,Time to First Response,156.57,ms,108.5,100,1.0379
+quarkus-hello-world,BaselineOrder,Time to First Response,66.24,ms,100.0,100,1.0518
+quarkus-hello-world,OrderByName,Time to First Response,61.02,ms,92.1,100,1.0483
+quarkus-hello-world,OrderByNameAndReachability,Time to First Response,60.36,ms,91.1,100,1.0470
+quarkus-hello-world,OrderByHotness,Time to First Response,50.55,ms,76.3,100,1.0347
+quarkus-hello-world,OrderByCallGraph,Time to First Response,50.00,ms,75.5,100,1.0524
+quarkus-hello-world,OrderByEdges,Time to First Response,51.45,ms,77.7,100,1.0556
+quarkus-hello-world,OrderByFirstCall,Time to First Response,47.78,ms,72.1,100,1.0437
+quarkus-hello-world,WorstCaseOrder,Time to First Response,71.70,ms,108.2,100,1.0700
+quarkus-tika,BaselineOrder,Time to First Response,124.87,ms,100.0,100,1.0477
+quarkus-tika,OrderByName,Time to First Response,98.76,ms,79.1,100,1.0517
+quarkus-tika,OrderByNameAndReachability,Time to First Response,97.02,ms,77.7,100,1.0512
+quarkus-tika,OrderByHotness,Time to First Response,88.38,ms,70.8,100,1.0449
+quarkus-tika,OrderByCallGraph,Time to First Response,87.77,ms,70.3,100,1.0518
+quarkus-tika,OrderByEdges,Time to First Response,86.96,ms,69.6,100,1.0452
+quarkus-tika,OrderByFirstCall,Time to First Response,78.86,ms,63.2,100,1.0490
+quarkus-tika,WorstCaseOrder,Time to First Response,136.39,ms,109.2,100,1.0506
+spring-hello-world,BaselineOrder,Time to First Response,124.83,ms,100.0,100,1.0304
+spring-hello-world,OrderByName,Time to First Response,114.93,ms,92.1,100,1.0439
+spring-hello-world,OrderByNameAndReachability,Time to First Response,114.26,ms,91.5,100,1.0345
+spring-hello-world,OrderByHotness,Time to First Response,101.36,ms,81.2,100,1.1505
+spring-hello-world,OrderByCallGraph,Time to First Response,96.88,ms,77.6,100,1.0292
+spring-hello-world,OrderByEdges,Time to First Response,97.83,ms,78.4,100,1.0407
+spring-hello-world,OrderByFirstCall,Time to First Response,91.06,ms,72.9,100,1.0342
+spring-hello-world,WorstCaseOrder,Time to First Response,135.72,ms,108.7,100,1.0424
+spring-petclinic,BaselineOrder,Time to First Response,467.10,ms,100.0,100,1.0227
+spring-petclinic,OrderByName,Time to First Response,431.87,ms,92.5,100,1.0252
+spring-petclinic,OrderByNameAndReachability,Time to First Response,426.00,ms,91.2,100,1.0239
+spring-petclinic,OrderByHotness,Time to First Response,384.86,ms,82.4,100,1.0187
+spring-petclinic,OrderByCallGraph,Time to First Response,384.26,ms,82.3,100,1.0200
+spring-petclinic,OrderByEdges,Time to First Response,386.81,ms,82.8,100,1.0189
+spring-petclinic,OrderByFirstCall,Time to First Response,361.68,ms,77.4,100,1.0171
+spring-petclinic,WorstCaseOrder,Time to First Response,505.81,ms,108.3,100,1.0255
+vanilla-hello-world,BaselineOrder,Time to First Response,27.26,ms,100.0,100,1.0167
+vanilla-hello-world,OrderByName,Time to First Response,25.17,ms,92.3,100,1.0223
+vanilla-hello-world,OrderByNameAndReachability,Time to First Response,24.29,ms,89.1,100,1.0047
+vanilla-hello-world,OrderByHotness,Time to First Response,22.34,ms,81.9,100,1.0154
+vanilla-hello-world,OrderByCallGraph,Time to First Response,21.91,ms,80.4,100,1.0175
+vanilla-hello-world,OrderByEdges,Time to First Response,22.90,ms,84.0,100,1.0221
+vanilla-hello-world,OrderByFirstCall,Time to First Response,21.15,ms,77.6,100,1.0184
+vanilla-hello-world,WorstCaseOrder,Time to First Response,29.76,ms,109.2,100,1.1891
+vertx-hello-world,BaselineOrder,Time to First Response,59.92,ms,100.0,100,1.0088
+vertx-hello-world,OrderByName,Time to First Response,52.01,ms,86.8,100,1.0132
+vertx-hello-world,OrderByNameAndReachability,Time to First Response,51.42,ms,85.8,100,1.0085
+vertx-hello-world,OrderByHotness,Time to First Response,43.31,ms,72.3,100,1.0131
+vertx-hello-world,OrderByCallGraph,Time to First Response,43.53,ms,72.6,100,1.0175
+vertx-hello-world,OrderByEdges,Time to First Response,44.61,ms,74.5,100,1.0105
+vertx-hello-world,OrderByFirstCall,Time to First Response,42.35,ms,70.7,100,1.0223
+vertx-hello-world,WorstCaseOrder,Time to First Response,60.66,ms,101.2,100,1.0085
+helidon-hello-world,BaselineOrder,p99 Latency,1.284,ms,100.0,100,1.0289
+helidon-hello-world,OrderByName,p99 Latency,1.276,ms,99.3,100,1.0281
+helidon-hello-world,OrderByNameAndReachability,p99 Latency,1.273,ms,99.1,100,1.0313
+helidon-hello-world,OrderByHotness,p99 Latency,1.274,ms,99.2,100,1.0290
+helidon-hello-world,OrderByCallGraph,p99 Latency,1.276,ms,99.4,100,1.0309
+helidon-hello-world,OrderByEdges,p99 Latency,1.273,ms,99.1,100,1.0316
+helidon-hello-world,OrderByFirstCall,p99 Latency,1.281,ms,99.7,100,1.0272
+helidon-hello-world,WorstCaseOrder,p99 Latency,1.274,ms,99.2,100,1.0305
+micronaut-hello-world,BaselineOrder,p99 Latency,2.032,ms,100.0,100,1.0102
+micronaut-hello-world,OrderByName,p99 Latency,1.952,ms,96.1,100,1.0475
+micronaut-hello-world,OrderByNameAndReachability,p99 Latency,1.951,ms,96.0,100,1.0248
+micronaut-hello-world,OrderByHotness,p99 Latency,1.931,ms,95.0,100,1.0478
+micronaut-hello-world,OrderByCallGraph,p99 Latency,1.971,ms,97.0,100,1.0451
+micronaut-hello-world,OrderByEdges,p99 Latency,1.871,ms,92.1,100,1.0418
+micronaut-hello-world,OrderByFirstCall,p99 Latency,1.981,ms,97.5,100,1.0249
+micronaut-hello-world,WorstCaseOrder,p99 Latency,2.022,ms,99.5,100,1.0089
+micronaut-shopcart,BaselineOrder,p99 Latency,1.307,ms,100.0,100,1.0051
+micronaut-shopcart,OrderByName,p99 Latency,1.302,ms,99.6,100,1.0046
+micronaut-shopcart,OrderByNameAndReachability,p99 Latency,1.304,ms,99.8,100,1.0050
+micronaut-shopcart,OrderByHotness,p99 Latency,1.300,ms,99.5,100,1.0054
+micronaut-shopcart,OrderByCallGraph,p99 Latency,1.299,ms,99.4,100,1.0049
+micronaut-shopcart,OrderByEdges,p99 Latency,1.299,ms,99.4,100,1.0046
+micronaut-shopcart,OrderByFirstCall,p99 Latency,1.299,ms,99.4,100,1.0050
+micronaut-shopcart,WorstCaseOrder,p99 Latency,1.306,ms,100.0,100,1.0053
+micronaut-similarity,BaselineOrder,p99 Latency,173.039,ms,100.0,100,1.0012
+micronaut-similarity,OrderByName,p99 Latency,172.947,ms,99.9,100,1.0013
+micronaut-similarity,OrderByNameAndReachability,p99 Latency,172.967,ms,100.0,100,1.0011
+micronaut-similarity,OrderByHotness,p99 Latency,173.086,ms,100.0,100,1.0013
+micronaut-similarity,OrderByCallGraph,p99 Latency,172.803,ms,99.9,100,1.0012
+micronaut-similarity,OrderByEdges,p99 Latency,173.049,ms,100.0,100,1.0012
+micronaut-similarity,OrderByFirstCall,p99 Latency,172.890,ms,99.9,100,1.0011
+micronaut-similarity,WorstCaseOrder,p99 Latency,173.079,ms,100.0,100,1.0012
+play-scala-hello-world,BaselineOrder,p99 Latency,1.496,ms,100.0,100,1.0170
+play-scala-hello-world,OrderByName,p99 Latency,1.480,ms,99.0,100,1.0169
+play-scala-hello-world,OrderByNameAndReachability,p99 Latency,1.484,ms,99.2,100,1.0179
+play-scala-hello-world,OrderByHotness,p99 Latency,1.482,ms,99.0,100,1.0179
+play-scala-hello-world,OrderByCallGraph,p99 Latency,1.483,ms,99.2,100,1.0170
+play-scala-hello-world,OrderByEdges,p99 Latency,1.482,ms,99.1,100,1.0181
+play-scala-hello-world,OrderByFirstCall,p99 Latency,1.483,ms,99.1,100,1.0179
+play-scala-hello-world,WorstCaseOrder,p99 Latency,1.494,ms,99.9,100,1.0172
+quarkus-hello-world,BaselineOrder,p99 Latency,1.170,ms,100.0,100,1.0000
+quarkus-hello-world,OrderByName,p99 Latency,1.170,ms,100.0,100,1.0000
+quarkus-hello-world,OrderByNameAndReachability,p99 Latency,1.170,ms,100.0,100,1.0000
+quarkus-hello-world,OrderByHotness,p99 Latency,1.170,ms,100.0,100,1.0000
+quarkus-hello-world,OrderByCallGraph,p99 Latency,1.170,ms,100.0,100,1.0000
+quarkus-hello-world,OrderByEdges,p99 Latency,1.170,ms,100.0,100,1.0000
+quarkus-hello-world,OrderByFirstCall,p99 Latency,1.170,ms,100.0,100,1.0000
+quarkus-hello-world,WorstCaseOrder,p99 Latency,1.170,ms,100.0,100,1.0000
+quarkus-tika,BaselineOrder,p99 Latency,5.543,ms,100.0,100,1.0384
+quarkus-tika,OrderByName,p99 Latency,5.439,ms,98.1,100,1.0327
+quarkus-tika,OrderByNameAndReachability,p99 Latency,5.408,ms,97.6,100,1.0314
+quarkus-tika,OrderByHotness,p99 Latency,5.445,ms,98.2,100,1.0370
+quarkus-tika,OrderByCallGraph,p99 Latency,5.394,ms,97.3,100,1.0264
+quarkus-tika,OrderByEdges,p99 Latency,5.411,ms,97.6,100,1.0311
+quarkus-tika,OrderByFirstCall,p99 Latency,5.374,ms,96.9,100,1.0274
+quarkus-tika,WorstCaseOrder,p99 Latency,5.705,ms,102.9,100,1.0392
+spring-hello-world,BaselineOrder,p99 Latency,1.190,ms,100.0,100,1.0000
+spring-hello-world,OrderByName,p99 Latency,1.180,ms,99.2,100,1.0019
+spring-hello-world,OrderByNameAndReachability,p99 Latency,1.180,ms,99.2,100,1.0012
+spring-hello-world,OrderByHotness,p99 Latency,1.180,ms,99.2,100,1.0000
+spring-hello-world,OrderByCallGraph,p99 Latency,1.180,ms,99.2,100,1.0000
+spring-hello-world,OrderByEdges,p99 Latency,1.180,ms,99.2,100,1.0000
+spring-hello-world,OrderByFirstCall,p99 Latency,1.180,ms,99.2,100,1.0000
+spring-hello-world,WorstCaseOrder,p99 Latency,1.190,ms,100.0,100,1.0000
+spring-petclinic,BaselineOrder,p99 Latency,4.125,ms,100.0,100,1.0112
+spring-petclinic,OrderByName,p99 Latency,4.045,ms,98.1,100,1.0102
+spring-petclinic,OrderByNameAndReachability,p99 Latency,4.012,ms,97.3,100,1.0109
+spring-petclinic,OrderByHotness,p99 Latency,4.015,ms,97.3,100,1.0122
+spring-petclinic,OrderByCallGraph,p99 Latency,3.970,ms,96.2,100,1.0093
+spring-petclinic,OrderByEdges,p99 Latency,3.958,ms,95.9,100,1.0111
+spring-petclinic,OrderByFirstCall,p99 Latency,4.021,ms,97.5,100,1.0110
+spring-petclinic,WorstCaseOrder,p99 Latency,4.378,ms,106.1,100,1.0120
+vanilla-hello-world,BaselineOrder,p99 Latency,1.285,ms,100.0,100,1.0296
+vanilla-hello-world,OrderByName,p99 Latency,1.277,ms,99.4,100,1.0332
+vanilla-hello-world,OrderByNameAndReachability,p99 Latency,1.276,ms,99.3,100,1.0302
+vanilla-hello-world,OrderByHotness,p99 Latency,1.277,ms,99.4,100,1.0314
+vanilla-hello-world,OrderByCallGraph,p99 Latency,1.274,ms,99.2,100,1.0323
+vanilla-hello-world,OrderByEdges,p99 Latency,1.282,ms,99.8,100,1.0298
+vanilla-hello-world,OrderByFirstCall,p99 Latency,1.278,ms,99.5,100,1.0318
+vanilla-hello-world,WorstCaseOrder,p99 Latency,1.285,ms,100.0,100,1.0276
+vertx-hello-world,BaselineOrder,p99 Latency,1.238,ms,100.0,100,1.0319
+vertx-hello-world,OrderByName,p99 Latency,1.244,ms,100.4,100,1.0359
+vertx-hello-world,OrderByNameAndReachability,p99 Latency,1.250,ms,101.0,100,1.0322
+vertx-hello-world,OrderByHotness,p99 Latency,1.242,ms,100.3,100,1.0371
+vertx-hello-world,OrderByCallGraph,p99 Latency,1.240,ms,100.1,100,1.0384
+vertx-hello-world,OrderByEdges,p99 Latency,1.238,ms,100.0,100,1.0352
+vertx-hello-world,OrderByFirstCall,p99 Latency,1.240,ms,100.2,100,1.0356
+vertx-hello-world,WorstCaseOrder,p99 Latency,1.243,ms,100.4,100,1.0360
+helidon-hello-world,BaselineOrder,Throughput,22420.0,op/s,100.0,100,1.0020
+helidon-hello-world,OrderByName,Throughput,23096.4,op/s,103.0,100,1.0051
+helidon-hello-world,OrderByNameAndReachability,Throughput,23197.9,op/s,103.5,100,1.0040
+helidon-hello-world,OrderByHotness,Throughput,23258.9,op/s,103.7,100,1.0069
+helidon-hello-world,OrderByCallGraph,Throughput,23324.6,op/s,104.0,100,1.0052
+helidon-hello-world,OrderByEdges,Throughput,23902.3,op/s,106.6,100,1.0032
+helidon-hello-world,OrderByFirstCall,Throughput,22972.6,op/s,102.5,100,1.0023
+helidon-hello-world,WorstCaseOrder,Throughput,21668.0,op/s,96.6,100,1.0034
+micronaut-hello-world,BaselineOrder,Throughput,21175.3,op/s,100.0,100,1.0042
+micronaut-hello-world,OrderByName,Throughput,21972.5,op/s,103.8,100,1.0043
+micronaut-hello-world,OrderByNameAndReachability,Throughput,22404.6,op/s,105.8,100,1.0050
+micronaut-hello-world,OrderByHotness,Throughput,22381.5,op/s,105.7,100,1.0043
+micronaut-hello-world,OrderByCallGraph,Throughput,22206.0,op/s,104.9,100,1.0042
+micronaut-hello-world,OrderByEdges,Throughput,21795.5,op/s,102.9,100,1.0038
+micronaut-hello-world,OrderByFirstCall,Throughput,22836.4,op/s,107.8,100,1.0036
+micronaut-hello-world,WorstCaseOrder,Throughput,21075.4,op/s,99.5,100,1.0055
+micronaut-shopcart,BaselineOrder,Throughput,126874.0,op/s,100.0,100,1.0021
+micronaut-shopcart,OrderByName,Throughput,130388.8,op/s,102.8,100,1.0023
+micronaut-shopcart,OrderByNameAndReachability,Throughput,131101.6,op/s,103.3,100,1.0023
+micronaut-shopcart,OrderByHotness,Throughput,133486.4,op/s,105.2,100,1.0026
+micronaut-shopcart,OrderByCallGraph,Throughput,134712.7,op/s,106.2,100,1.0027
+micronaut-shopcart,OrderByEdges,Throughput,134436.9,op/s,106.0,100,1.0022
+micronaut-shopcart,OrderByFirstCall,Throughput,134342.3,op/s,105.9,100,1.0027
+micronaut-shopcart,WorstCaseOrder,Throughput,128117.4,op/s,101.0,100,1.0032
+micronaut-similarity,BaselineOrder,Throughput,6.2,op/s,100.0,100,1.0015
+micronaut-similarity,OrderByName,Throughput,6.2,op/s,100.0,100,1.0016
+micronaut-similarity,OrderByNameAndReachability,Throughput,6.2,op/s,99.9,100,1.0015
+micronaut-similarity,OrderByHotness,Throughput,6.2,op/s,100.0,100,1.0013
+micronaut-similarity,OrderByCallGraph,Throughput,6.2,op/s,99.9,100,1.0015
+micronaut-similarity,OrderByEdges,Throughput,6.2,op/s,99.7,100,1.0010
+micronaut-similarity,OrderByFirstCall,Throughput,6.2,op/s,100.0,100,1.0016
+micronaut-similarity,WorstCaseOrder,Throughput,6.2,op/s,99.8,100,1.0011
+play-scala-hello-world,BaselineOrder,Throughput,6629.9,op/s,100.0,100,1.0011
+play-scala-hello-world,OrderByName,Throughput,6761.1,op/s,102.0,100,1.0012
+play-scala-hello-world,OrderByNameAndReachability,Throughput,6585.5,op/s,99.3,100,1.0011
+play-scala-hello-world,OrderByHotness,Throughput,6794.5,op/s,102.5,100,1.0013
+play-scala-hello-world,OrderByCallGraph,Throughput,6886.7,op/s,103.9,100,1.0015
+play-scala-hello-world,OrderByEdges,Throughput,6787.7,op/s,102.4,100,1.0017
+play-scala-hello-world,OrderByFirstCall,Throughput,6717.6,op/s,101.3,100,1.0017
+play-scala-hello-world,WorstCaseOrder,Throughput,6755.2,op/s,101.9,100,1.0017
+quarkus-hello-world,BaselineOrder,Throughput,14076.5,op/s,100.0,100,1.0034
+quarkus-hello-world,OrderByName,Throughput,14343.6,op/s,101.9,100,1.0039
+quarkus-hello-world,OrderByNameAndReachability,Throughput,14043.4,op/s,99.8,100,1.0029
+quarkus-hello-world,OrderByHotness,Throughput,14301.1,op/s,101.6,100,1.0036
+quarkus-hello-world,OrderByCallGraph,Throughput,14275.4,op/s,101.4,100,1.0035
+quarkus-hello-world,OrderByEdges,Throughput,14512.7,op/s,103.1,100,1.0045
+quarkus-hello-world,OrderByFirstCall,Throughput,14384.4,op/s,102.2,100,1.0039
+quarkus-hello-world,WorstCaseOrder,Throughput,13995.9,op/s,99.4,100,1.0023
+quarkus-tika,BaselineOrder,Throughput,5638.5,op/s,100.0,100,1.0015
+quarkus-tika,OrderByName,Throughput,5681.7,op/s,100.8,100,1.0016
+quarkus-tika,OrderByNameAndReachability,Throughput,5692.9,op/s,101.0,100,1.0013
+quarkus-tika,OrderByHotness,Throughput,5685.4,op/s,100.8,100,1.0013
+quarkus-tika,OrderByCallGraph,Throughput,5707.2,op/s,101.2,100,1.0013
+quarkus-tika,OrderByEdges,Throughput,5688.8,op/s,100.9,100,1.0015
+quarkus-tika,OrderByFirstCall,Throughput,5713.8,op/s,101.3,100,1.0017
+quarkus-tika,WorstCaseOrder,Throughput,5440.8,op/s,96.5,100,1.0011
+spring-hello-world,BaselineOrder,Throughput,12432.0,op/s,100.0,100,1.0272
+spring-hello-world,OrderByName,Throughput,12415.3,op/s,99.9,100,1.0232
+spring-hello-world,OrderByNameAndReachability,Throughput,12205.7,op/s,98.2,100,1.0267
+spring-hello-world,OrderByHotness,Throughput,11952.4,op/s,96.1,100,1.0151
+spring-hello-world,OrderByCallGraph,Throughput,11669.9,op/s,93.9,100,1.0036
+spring-hello-world,OrderByEdges,Throughput,11781.0,op/s,94.8,100,1.0050
+spring-hello-world,OrderByFirstCall,Throughput,11557.8,op/s,93.0,100,1.0024
+spring-hello-world,WorstCaseOrder,Throughput,12946.7,op/s,104.1,100,1.0313
+spring-petclinic,BaselineOrder,Throughput,11897.4,op/s,100.0,100,1.0067
+spring-petclinic,OrderByName,Throughput,12473.6,op/s,104.8,100,1.0046
+spring-petclinic,OrderByNameAndReachability,Throughput,12412.6,op/s,104.3,100,1.0076
+spring-petclinic,OrderByHotness,Throughput,12814.6,op/s,107.7,100,1.0042
+spring-petclinic,OrderByCallGraph,Throughput,12957.8,op/s,108.9,100,1.0049
+spring-petclinic,OrderByEdges,Throughput,13033.1,op/s,109.5,100,1.0083
+spring-petclinic,OrderByFirstCall,Throughput,13043.4,op/s,109.6,100,1.0045
+spring-petclinic,WorstCaseOrder,Throughput,10949.6,op/s,92.0,100,1.0056
+vanilla-hello-world,BaselineOrder,Throughput,21743.3,op/s,100.0,100,1.0041
+vanilla-hello-world,OrderByName,Throughput,21962.9,op/s,101.0,100,1.0084
+vanilla-hello-world,OrderByNameAndReachability,Throughput,21804.3,op/s,100.3,100,1.0088
+vanilla-hello-world,OrderByHotness,Throughput,21940.5,op/s,100.9,100,1.0056
+vanilla-hello-world,OrderByCallGraph,Throughput,22167.8,op/s,102.0,100,1.0062
+vanilla-hello-world,OrderByEdges,Throughput,22130.5,op/s,101.8,100,1.0040
+vanilla-hello-world,OrderByFirstCall,Throughput,22070.3,op/s,101.5,100,1.0087
+vanilla-hello-world,WorstCaseOrder,Throughput,21148.4,op/s,97.3,100,1.0055
+vertx-hello-world,BaselineOrder,Throughput,30549.6,op/s,100.0,100,1.0062
+vertx-hello-world,OrderByName,Throughput,29731.5,op/s,97.3,100,1.0054
+vertx-hello-world,OrderByNameAndReachability,Throughput,29532.3,op/s,96.7,100,1.0048
+vertx-hello-world,OrderByHotness,Throughput,30129.6,op/s,98.6,100,1.0057
+vertx-hello-world,OrderByCallGraph,Throughput,31510.1,op/s,103.1,100,1.0081
+vertx-hello-world,OrderByEdges,Throughput,30567.3,op/s,100.1,100,1.0050
+vertx-hello-world,OrderByFirstCall,Throughput,30877.4,op/s,101.1,100,1.0058
+vertx-hello-world,WorstCaseOrder,Throughput,29275.9,op/s,95.8,100,1.0051
+helidon-hello-world,BaselineOrder,Total Image Build Time,77.0,s,100.0,1,
+helidon-hello-world,OrderByName,Total Image Build Time,78.0,s,101.3,1,
+helidon-hello-world,OrderByNameAndReachability,Total Image Build Time,79.0,s,102.6,1,
+helidon-hello-world,OrderByHotness,Total Image Build Time,76.0,s,98.7,1,
+helidon-hello-world,OrderByCallGraph,Total Image Build Time,80.0,s,103.9,1,
+helidon-hello-world,OrderByEdges,Total Image Build Time,78.0,s,101.3,1,
+helidon-hello-world,OrderByFirstCall,Total Image Build Time,81.0,s,105.2,1,
+helidon-hello-world,WorstCaseOrder,Total Image Build Time,78.0,s,101.3,1,
+micronaut-hello-world,BaselineOrder,Total Image Build Time,102.0,s,100.0,1,
+micronaut-hello-world,OrderByName,Total Image Build Time,104.0,s,102.0,1,
+micronaut-hello-world,OrderByNameAndReachability,Total Image Build Time,103.0,s,101.0,1,
+micronaut-hello-world,OrderByHotness,Total Image Build Time,103.0,s,101.0,1,
+micronaut-hello-world,OrderByCallGraph,Total Image Build Time,104.0,s,102.0,1,
+micronaut-hello-world,OrderByEdges,Total Image Build Time,103.0,s,101.0,1,
+micronaut-hello-world,OrderByFirstCall,Total Image Build Time,102.0,s,100.0,1,
+micronaut-hello-world,WorstCaseOrder,Total Image Build Time,106.0,s,103.9,1,
+micronaut-shopcart,BaselineOrder,Total Image Build Time,94.0,s,100.0,1,
+micronaut-shopcart,OrderByName,Total Image Build Time,92.0,s,97.9,1,
+micronaut-shopcart,OrderByNameAndReachability,Total Image Build Time,92.0,s,97.9,1,
+micronaut-shopcart,OrderByHotness,Total Image Build Time,93.0,s,98.9,1,
+micronaut-shopcart,OrderByCallGraph,Total Image Build Time,97.0,s,103.2,1,
+micronaut-shopcart,OrderByEdges,Total Image Build Time,94.0,s,100.0,1,
+micronaut-shopcart,OrderByFirstCall,Total Image Build Time,93.0,s,98.9,1,
+micronaut-shopcart,WorstCaseOrder,Total Image Build Time,99.0,s,105.3,1,
+micronaut-similarity,BaselineOrder,Total Image Build Time,103.0,s,100.0,1,
+micronaut-similarity,OrderByName,Total Image Build Time,102.0,s,99.0,1,
+micronaut-similarity,OrderByNameAndReachability,Total Image Build Time,104.0,s,101.0,1,
+micronaut-similarity,OrderByHotness,Total Image Build Time,103.0,s,100.0,1,
+micronaut-similarity,OrderByCallGraph,Total Image Build Time,106.0,s,102.9,1,
+micronaut-similarity,OrderByEdges,Total Image Build Time,104.0,s,101.0,1,
+micronaut-similarity,OrderByFirstCall,Total Image Build Time,102.0,s,99.0,1,
+micronaut-similarity,WorstCaseOrder,Total Image Build Time,108.0,s,104.9,1,
+play-scala-hello-world,BaselineOrder,Total Image Build Time,122.0,s,100.0,1,
+play-scala-hello-world,OrderByName,Total Image Build Time,122.0,s,100.0,1,
+play-scala-hello-world,OrderByNameAndReachability,Total Image Build Time,123.0,s,100.8,1,
+play-scala-hello-world,OrderByHotness,Total Image Build Time,123.0,s,100.8,1,
+play-scala-hello-world,OrderByCallGraph,Total Image Build Time,124.0,s,101.6,1,
+play-scala-hello-world,OrderByEdges,Total Image Build Time,122.0,s,100.0,1,
+play-scala-hello-world,OrderByFirstCall,Total Image Build Time,121.0,s,99.2,1,
+play-scala-hello-world,WorstCaseOrder,Total Image Build Time,126.0,s,103.3,1,
+quarkus-hello-world,BaselineOrder,Total Image Build Time,88.0,s,100.0,1,
+quarkus-hello-world,OrderByName,Total Image Build Time,88.0,s,100.0,1,
+quarkus-hello-world,OrderByNameAndReachability,Total Image Build Time,88.0,s,100.0,1,
+quarkus-hello-world,OrderByHotness,Total Image Build Time,88.0,s,100.0,1,
+quarkus-hello-world,OrderByCallGraph,Total Image Build Time,91.0,s,103.4,1,
+quarkus-hello-world,OrderByEdges,Total Image Build Time,88.0,s,100.0,1,
+quarkus-hello-world,OrderByFirstCall,Total Image Build Time,86.0,s,97.7,1,
+quarkus-hello-world,WorstCaseOrder,Total Image Build Time,89.0,s,101.1,1,
+quarkus-tika,BaselineOrder,Total Image Build Time,260.0,s,100.0,1,
+quarkus-tika,OrderByName,Total Image Build Time,261.0,s,100.4,1,
+quarkus-tika,OrderByNameAndReachability,Total Image Build Time,259.0,s,99.6,1,
+quarkus-tika,OrderByHotness,Total Image Build Time,261.0,s,100.4,1,
+quarkus-tika,OrderByCallGraph,Total Image Build Time,265.0,s,101.9,1,
+quarkus-tika,OrderByEdges,Total Image Build Time,259.0,s,99.6,1,
+quarkus-tika,OrderByFirstCall,Total Image Build Time,262.0,s,100.8,1,
+quarkus-tika,WorstCaseOrder,Total Image Build Time,267.0,s,102.7,1,
+spring-hello-world,BaselineOrder,Total Image Build Time,115.0,s,100.0,1,
+spring-hello-world,OrderByName,Total Image Build Time,117.0,s,101.7,1,
+spring-hello-world,OrderByNameAndReachability,Total Image Build Time,117.0,s,101.7,1,
+spring-hello-world,OrderByHotness,Total Image Build Time,115.0,s,100.0,1,
+spring-hello-world,OrderByCallGraph,Total Image Build Time,120.0,s,104.3,1,
+spring-hello-world,OrderByEdges,Total Image Build Time,117.0,s,101.7,1,
+spring-hello-world,OrderByFirstCall,Total Image Build Time,117.0,s,101.7,1,
+spring-hello-world,WorstCaseOrder,Total Image Build Time,121.0,s,105.2,1,
+spring-petclinic,BaselineOrder,Total Image Build Time,178.0,s,100.0,1,
+spring-petclinic,OrderByName,Total Image Build Time,176.0,s,98.9,1,
+spring-petclinic,OrderByNameAndReachability,Total Image Build Time,178.0,s,100.0,1,
+spring-petclinic,OrderByHotness,Total Image Build Time,178.0,s,100.0,1,
+spring-petclinic,OrderByCallGraph,Total Image Build Time,183.0,s,102.8,1,
+spring-petclinic,OrderByEdges,Total Image Build Time,182.0,s,102.2,1,
+spring-petclinic,OrderByFirstCall,Total Image Build Time,179.0,s,100.6,1,
+spring-petclinic,WorstCaseOrder,Total Image Build Time,189.0,s,106.2,1,
+vanilla-hello-world,BaselineOrder,Total Image Build Time,44.7,s,100.0,1,
+vanilla-hello-world,OrderByName,Total Image Build Time,44.5,s,99.6,1,
+vanilla-hello-world,OrderByNameAndReachability,Total Image Build Time,43.8,s,98.0,1,
+vanilla-hello-world,OrderByHotness,Total Image Build Time,44.6,s,99.8,1,
+vanilla-hello-world,OrderByCallGraph,Total Image Build Time,45.6,s,102.0,1,
+vanilla-hello-world,OrderByEdges,Total Image Build Time,44.6,s,99.8,1,
+vanilla-hello-world,OrderByFirstCall,Total Image Build Time,44.6,s,99.8,1,
+vanilla-hello-world,WorstCaseOrder,Total Image Build Time,44.9,s,100.4,1,
+vertx-hello-world,BaselineOrder,Total Image Build Time,85.0,s,100.0,1,
+vertx-hello-world,OrderByName,Total Image Build Time,84.0,s,98.8,1,
+vertx-hello-world,OrderByNameAndReachability,Total Image Build Time,84.0,s,98.8,1,
+vertx-hello-world,OrderByHotness,Total Image Build Time,84.0,s,98.8,1,
+vertx-hello-world,OrderByCallGraph,Total Image Build Time,86.0,s,101.2,1,
+vertx-hello-world,OrderByEdges,Total Image Build Time,84.0,s,98.8,1,
+vertx-hello-world,OrderByFirstCall,Total Image Build Time,84.0,s,98.8,1,
+vertx-hello-world,WorstCaseOrder,Total Image Build Time,87.0,s,102.4,1,
+helidon-hello-world,BaselineOrder,Method laying-out time,4.100,s,100.0,1,
+helidon-hello-world,OrderByName,Method laying-out time,3.800,s,92.7,1,
+helidon-hello-world,OrderByNameAndReachability,Method laying-out time,3.900,s,95.1,1,
+helidon-hello-world,OrderByHotness,Method laying-out time,3.900,s,95.1,1,
+helidon-hello-world,OrderByCallGraph,Method laying-out time,6.500,s,158.5,1,
+helidon-hello-world,OrderByEdges,Method laying-out time,3.900,s,95.1,1,
+helidon-hello-world,OrderByFirstCall,Method laying-out time,3.900,s,95.1,1,
+helidon-hello-world,WorstCaseOrder,Method laying-out time,3.900,s,95.1,1,
+micronaut-hello-world,BaselineOrder,Method laying-out time,5.200,s,100.0,1,
+micronaut-hello-world,OrderByName,Method laying-out time,4.700,s,90.4,1,
+micronaut-hello-world,OrderByNameAndReachability,Method laying-out time,5.000,s,96.2,1,
+micronaut-hello-world,OrderByHotness,Method laying-out time,4.900,s,94.2,1,
+micronaut-hello-world,OrderByCallGraph,Method laying-out time,7.400,s,142.3,1,
+micronaut-hello-world,OrderByEdges,Method laying-out time,5.300,s,101.9,1,
+micronaut-hello-world,OrderByFirstCall,Method laying-out time,4.800,s,92.3,1,
+micronaut-hello-world,WorstCaseOrder,Method laying-out time,5.300,s,101.9,1,
+micronaut-shopcart,BaselineOrder,Method laying-out time,5.800,s,100.0,1,
+micronaut-shopcart,OrderByName,Method laying-out time,5.200,s,89.7,1,
+micronaut-shopcart,OrderByNameAndReachability,Method laying-out time,5.200,s,89.7,1,
+micronaut-shopcart,OrderByHotness,Method laying-out time,5.400,s,93.1,1,
+micronaut-shopcart,OrderByCallGraph,Method laying-out time,8.300,s,143.1,1,
+micronaut-shopcart,OrderByEdges,Method laying-out time,5.700,s,98.3,1,
+micronaut-shopcart,OrderByFirstCall,Method laying-out time,5.400,s,93.1,1,
+micronaut-shopcart,WorstCaseOrder,Method laying-out time,5.700,s,98.3,1,
+micronaut-similarity,BaselineOrder,Method laying-out time,5.100,s,100.0,1,
+micronaut-similarity,OrderByName,Method laying-out time,4.700,s,92.2,1,
+micronaut-similarity,OrderByNameAndReachability,Method laying-out time,5.000,s,98.0,1,
+micronaut-similarity,OrderByHotness,Method laying-out time,4.900,s,96.1,1,
+micronaut-similarity,OrderByCallGraph,Method laying-out time,7.600,s,149.0,1,
+micronaut-similarity,OrderByEdges,Method laying-out time,5.400,s,105.9,1,
+micronaut-similarity,OrderByFirstCall,Method laying-out time,4.900,s,96.1,1,
+micronaut-similarity,WorstCaseOrder,Method laying-out time,5.100,s,100.0,1,
+play-scala-hello-world,BaselineOrder,Method laying-out time,6.200,s,100.0,1,
+play-scala-hello-world,OrderByName,Method laying-out time,5.500,s,88.7,1,
+play-scala-hello-world,OrderByNameAndReachability,Method laying-out time,5.800,s,93.5,1,
+play-scala-hello-world,OrderByHotness,Method laying-out time,5.800,s,93.5,1,
+play-scala-hello-world,OrderByCallGraph,Method laying-out time,8.400,s,135.5,1,
+play-scala-hello-world,OrderByEdges,Method laying-out time,6.700,s,108.1,1,
+play-scala-hello-world,OrderByFirstCall,Method laying-out time,5.900,s,95.2,1,
+play-scala-hello-world,WorstCaseOrder,Method laying-out time,6.200,s,100.0,1,
+quarkus-hello-world,BaselineOrder,Method laying-out time,4.100,s,100.0,1,
+quarkus-hello-world,OrderByName,Method laying-out time,3.800,s,92.7,1,
+quarkus-hello-world,OrderByNameAndReachability,Method laying-out time,3.900,s,95.1,1,
+quarkus-hello-world,OrderByHotness,Method laying-out time,3.900,s,95.1,1,
+quarkus-hello-world,OrderByCallGraph,Method laying-out time,7.000,s,170.7,1,
+quarkus-hello-world,OrderByEdges,Method laying-out time,4.100,s,100.0,1,
+quarkus-hello-world,OrderByFirstCall,Method laying-out time,3.800,s,92.7,1,
+quarkus-hello-world,WorstCaseOrder,Method laying-out time,4.000,s,97.6,1,
+quarkus-tika,BaselineOrder,Method laying-out time,10.100,s,100.0,1,
+quarkus-tika,OrderByName,Method laying-out time,9.200,s,91.1,1,
+quarkus-tika,OrderByNameAndReachability,Method laying-out time,9.500,s,94.1,1,
+quarkus-tika,OrderByHotness,Method laying-out time,9.600,s,95.0,1,
+quarkus-tika,OrderByCallGraph,Method laying-out time,12.300,s,121.8,1,
+quarkus-tika,OrderByEdges,Method laying-out time,9.900,s,98.0,1,
+quarkus-tika,OrderByFirstCall,Method laying-out time,7.600,s,75.2,1,
+quarkus-tika,WorstCaseOrder,Method laying-out time,10.000,s,99.0,1,
+spring-hello-world,BaselineOrder,Method laying-out time,5.900,s,100.0,1,
+spring-hello-world,OrderByName,Method laying-out time,5.300,s,89.8,1,
+spring-hello-world,OrderByNameAndReachability,Method laying-out time,5.600,s,94.9,1,
+spring-hello-world,OrderByHotness,Method laying-out time,5.700,s,96.6,1,
+spring-hello-world,OrderByCallGraph,Method laying-out time,8.700,s,147.5,1,
+spring-hello-world,OrderByEdges,Method laying-out time,6.100,s,103.4,1,
+spring-hello-world,OrderByFirstCall,Method laying-out time,5.600,s,94.9,1,
+spring-hello-world,WorstCaseOrder,Method laying-out time,5.900,s,100.0,1,
+spring-petclinic,BaselineOrder,Method laying-out time,14.000,s,100.0,1,
+spring-petclinic,OrderByName,Method laying-out time,12.300,s,87.9,1,
+spring-petclinic,OrderByNameAndReachability,Method laying-out time,15.600,s,111.4,1,
+spring-petclinic,OrderByHotness,Method laying-out time,12.800,s,91.4,1,
+spring-petclinic,OrderByCallGraph,Method laying-out time,17.400,s,124.3,1,
+spring-petclinic,OrderByEdges,Method laying-out time,16.500,s,117.9,1,
+spring-petclinic,OrderByFirstCall,Method laying-out time,12.900,s,92.1,1,
+spring-petclinic,WorstCaseOrder,Method laying-out time,14.100,s,100.7,1,
+vanilla-hello-world,BaselineOrder,Method laying-out time,1.400,s,100.0,1,
+vanilla-hello-world,OrderByName,Method laying-out time,1.300,s,92.9,1,
+vanilla-hello-world,OrderByNameAndReachability,Method laying-out time,1.300,s,92.9,1,
+vanilla-hello-world,OrderByHotness,Method laying-out time,1.300,s,92.9,1,
+vanilla-hello-world,OrderByCallGraph,Method laying-out time,2.300,s,164.3,1,
+vanilla-hello-world,OrderByEdges,Method laying-out time,1.300,s,92.9,1,
+vanilla-hello-world,OrderByFirstCall,Method laying-out time,1.500,s,107.1,1,
+vanilla-hello-world,WorstCaseOrder,Method laying-out time,1.300,s,92.9,1,
+vertx-hello-world,BaselineOrder,Method laying-out time,3.800,s,100.0,1,
+vertx-hello-world,OrderByName,Method laying-out time,4.400,s,115.8,1,
+vertx-hello-world,OrderByNameAndReachability,Method laying-out time,4.500,s,118.4,1,
+vertx-hello-world,OrderByHotness,Method laying-out time,4.300,s,113.2,1,
+vertx-hello-world,OrderByCallGraph,Method laying-out time,6.900,s,181.6,1,
+vertx-hello-world,OrderByEdges,Method laying-out time,4.400,s,115.8,1,
+vertx-hello-world,OrderByFirstCall,Method laying-out time,4.400,s,115.8,1,
+vertx-hello-world,WorstCaseOrder,Method laying-out time,4.700,s,123.7,1,

@@ -1,0 +1,406 @@
+{
+    "mn": {
+        "code_rss": {
+            "baseline": {
+                "avg": 21.08,
+                "median": 21.09,
+                "stdev": 0.32,
+                "rmad": 0.9
+            },
+            "obe": {
+                "avg": 11.01,
+                "median": 11.01,
+                "stdev": 0.15,
+                "rmad": 0.82
+            },
+            "ocg": {
+                "avg": 10.99,
+                "median": 11.01,
+                "stdev": 0.16,
+                "rmad": 0.91
+            },
+            "ofc": {
+                "avg": 11.0,
+                "median": 11.02,
+                "stdev": 0.17,
+                "rmad": 1.04
+            },
+            "oh": {
+                "avg": 10.96,
+                "median": 10.96,
+                "stdev": 0.16,
+                "rmad": 0.91
+            },
+            "omn": {
+                "avg": 15.14,
+                "median": 15.12,
+                "stdev": 0.23,
+                "rmad": 0.96
+            },
+            "omns": {
+                "avg": 15.07,
+                "median": 15.11,
+                "stdev": 0.21,
+                "rmad": 0.96
+            },
+            "oropp": {
+                "avg": 25.99,
+                "median": 25.99,
+                "stdev": 0.42,
+                "rmad": 1.02
+            }
+        },
+        "latency": {
+            "baseline": {
+                "avg": 9.1,
+                "median": 9.1,
+                "stdev": 0.05,
+                "rmad": 0.44
+            },
+            "obe": {
+                "avg": 8.89,
+                "median": 8.89,
+                "stdev": 0.07,
+                "rmad": 0.56
+            },
+            "ocg": {
+                "avg": 8.97,
+                "median": 8.97,
+                "stdev": 0.07,
+                "rmad": 0.45
+            },
+            "ofc": {
+                "avg": 8.96,
+                "median": 8.96,
+                "stdev": 0.07,
+                "rmad": 0.45
+            },
+            "oh": {
+                "avg": 8.99,
+                "median": 9.0,
+                "stdev": 0.07,
+                "rmad": 0.44
+            },
+            "omn": {
+                "avg": 9.01,
+                "median": 9.0,
+                "stdev": 0.07,
+                "rmad": 0.44
+            },
+            "omns": {
+                "avg": 9.0,
+                "median": 9.0,
+                "stdev": 0.07,
+                "rmad": 0.44
+            },
+            "oropp": {
+                "avg": 9.28,
+                "median": 9.28,
+                "stdev": 0.07,
+                "rmad": 0.54
+            }
+        },
+        "total_rss": {
+            "baseline": {
+                "avg": 57.46,
+                "median": 57.45,
+                "stdev": 0.45,
+                "rmad": 0.54
+            },
+            "obe": {
+                "avg": 49.63,
+                "median": 49.6,
+                "stdev": 0.41,
+                "rmad": 0.56
+            },
+            "ocg": {
+                "avg": 49.49,
+                "median": 49.5,
+                "stdev": 0.37,
+                "rmad": 0.55
+            },
+            "ofc": {
+                "avg": 49.1,
+                "median": 49.08,
+                "stdev": 0.36,
+                "rmad": 0.55
+            },
+            "oh": {
+                "avg": 49.56,
+                "median": 49.54,
+                "stdev": 0.36,
+                "rmad": 0.48
+            },
+            "omn": {
+                "avg": 56.93,
+                "median": 56.98,
+                "stdev": 0.43,
+                "rmad": 0.47
+            },
+            "omns": {
+                "avg": 55.43,
+                "median": 55.38,
+                "stdev": 0.39,
+                "rmad": 0.47
+            },
+            "oropp": {
+                "avg": 59.68,
+                "median": 59.69,
+                "stdev": 0.4,
+                "rmad": 0.5
+            }
+        },
+        "ttfr": {
+            "baseline": {
+                "avg": 16.17,
+                "median": 16.18,
+                "stdev": 0.19,
+                "rmad": 0.62
+            },
+            "obe": {
+                "avg": 14.27,
+                "median": 14.3,
+                "stdev": 0.19,
+                "rmad": 0.8
+            },
+            "ocg": {
+                "avg": 14.1,
+                "median": 14.11,
+                "stdev": 0.17,
+                "rmad": 0.78
+            },
+            "ofc": {
+                "avg": 13.92,
+                "median": 13.91,
+                "stdev": 0.17,
+                "rmad": 0.83
+            },
+            "oh": {
+                "avg": 13.83,
+                "median": 13.82,
+                "stdev": 0.17,
+                "rmad": 0.87
+            },
+            "omn": {
+                "avg": 15.56,
+                "median": 15.57,
+                "stdev": 0.18,
+                "rmad": 0.64
+            },
+            "omns": {
+                "avg": 15.92,
+                "median": 15.92,
+                "stdev": 0.17,
+                "rmad": 0.69
+            },
+            "oropp": {
+                "avg": 16.99,
+                "median": 17.0,
+                "stdev": 0.21,
+                "rmad": 0.88
+            }
+        }
+    },
+    "nlp": {
+        "annotate": {
+            "baseline": {
+                "avg": 31.65,
+                "median": 31.64,
+                "stdev": 0.23,
+                "rmad": 0.49
+            },
+            "obe": {
+                "avg": 31.02,
+                "median": 31.02,
+                "stdev": 0.22,
+                "rmad": 0.56
+            },
+            "ocg": {
+                "avg": 31.3,
+                "median": 31.34,
+                "stdev": 0.24,
+                "rmad": 0.53
+            },
+            "ofc": {
+                "avg": 30.27,
+                "median": 30.27,
+                "stdev": 0.21,
+                "rmad": 0.53
+            },
+            "oh": {
+                "avg": 31.25,
+                "median": 31.24,
+                "stdev": 0.23,
+                "rmad": 0.45
+            },
+            "omn": {
+                "avg": 31.48,
+                "median": 31.5,
+                "stdev": 0.23,
+                "rmad": 0.52
+            },
+            "omns": {
+                "avg": 31.44,
+                "median": 31.45,
+                "stdev": 0.23,
+                "rmad": 0.54
+            },
+            "oropp": {
+                "avg": 32.91,
+                "median": 32.94,
+                "stdev": 0.21,
+                "rmad": 0.43
+            }
+        },
+        "code_rss": {
+            "baseline": {
+                "avg": 35.35,
+                "median": 35.31,
+                "stdev": 0.41,
+                "rmad": 0.78
+            },
+            "obe": {
+                "avg": 30.62,
+                "median": 30.59,
+                "stdev": 0.38,
+                "rmad": 0.88
+            },
+            "ocg": {
+                "avg": 30.4,
+                "median": 30.4,
+                "stdev": 0.36,
+                "rmad": 0.69
+            },
+            "ofc": {
+                "avg": 30.58,
+                "median": 30.58,
+                "stdev": 0.36,
+                "rmad": 0.82
+            },
+            "oh": {
+                "avg": 30.57,
+                "median": 30.52,
+                "stdev": 0.39,
+                "rmad": 0.88
+            },
+            "omn": {
+                "avg": 31.83,
+                "median": 31.82,
+                "stdev": 0.38,
+                "rmad": 0.77
+            },
+            "omns": {
+                "avg": 31.56,
+                "median": 31.54,
+                "stdev": 0.36,
+                "rmad": 0.75
+            },
+            "oropp": {
+                "avg": 43.99,
+                "median": 44.0,
+                "stdev": 0.46,
+                "rmad": 0.66
+            }
+        },
+        "execution_total": {
+            "baseline": {
+                "avg": 61.0,
+                "median": 61.03,
+                "stdev": 0.52,
+                "rmad": 0.43
+            },
+            "obe": {
+                "avg": 60.91,
+                "median": 60.85,
+                "stdev": 0.49,
+                "rmad": 0.48
+            },
+            "ocg": {
+                "avg": 60.55,
+                "median": 60.57,
+                "stdev": 0.47,
+                "rmad": 0.59
+            },
+            "ofc": {
+                "avg": 60.57,
+                "median": 60.52,
+                "stdev": 0.44,
+                "rmad": 0.47
+            },
+            "oh": {
+                "avg": 60.52,
+                "median": 60.54,
+                "stdev": 0.49,
+                "rmad": 0.49
+            },
+            "omn": {
+                "avg": 60.83,
+                "median": 60.84,
+                "stdev": 0.51,
+                "rmad": 0.5
+            },
+            "omns": {
+                "avg": 60.84,
+                "median": 60.83,
+                "stdev": 0.44,
+                "rmad": 0.48
+            },
+            "oropp": {
+                "avg": 62.85,
+                "median": 62.8,
+                "stdev": 0.49,
+                "rmad": 0.54
+            }
+        },
+        "total_rss": {
+            "baseline": {
+                "avg": 2363.31,
+                "median": 2362.88,
+                "stdev": 16.04,
+                "rmad": 0.49
+            },
+            "obe": {
+                "avg": 2341.82,
+                "median": 2340.74,
+                "stdev": 17.36,
+                "rmad": 0.5
+            },
+            "ocg": {
+                "avg": 2344.2,
+                "median": 2343.47,
+                "stdev": 16.53,
+                "rmad": 0.45
+            },
+            "ofc": {
+                "avg": 2345.59,
+                "median": 2345.72,
+                "stdev": 17.34,
+                "rmad": 0.54
+            },
+            "oh": {
+                "avg": 2360.87,
+                "median": 2360.91,
+                "stdev": 17.26,
+                "rmad": 0.45
+            },
+            "omn": {
+                "avg": 2360.36,
+                "median": 2360.17,
+                "stdev": 16.56,
+                "rmad": 0.48
+            },
+            "omns": {
+                "avg": 2359.0,
+                "median": 2359.26,
+                "stdev": 18.29,
+                "rmad": 0.48
+            },
+            "oropp": {
+                "avg": 2748.5,
+                "median": 2748.05,
+                "stdev": 20.97,
+                "rmad": 0.49
+            }
+        }
+    }
+}

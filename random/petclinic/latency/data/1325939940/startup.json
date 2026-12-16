@@ -1,0 +1,51 @@
+{
+  "startup": {
+    "id": "0f72372b",
+    "measurements": [
+      {
+        "response_time": 276.1973510023381,
+        "iteration": 0
+      },
+      {
+        "response_time": 0.6038369992893422,
+        "iteration": 1
+      },
+      {
+        "response_time": 0.5466179991344688,
+        "iteration": 2
+      },
+      {
+        "response_time": 0.5284280014166143,
+        "iteration": 3
+      },
+      {
+        "response_time": 0.5213995009398786,
+        "iteration": 4
+      },
+      {
+        "response_time": 0.4831554997508647,
+        "iteration": 5
+      },
+      {
+        "response_time": 0.47585250104020815,
+        "iteration": 6
+      },
+      {
+        "response_time": 0.47394300054293126,
+        "iteration": 7
+      },
+      {
+        "response_time": 0.4727274990727892,
+        "iteration": 8
+      },
+      {
+        "response_time": 0.4704950006271247,
+        "iteration": 9
+      }
+    ],
+    "self_reported": {
+      "framework-startup": 245.0,
+      "process-startup": 250.0
+    }
+  }
+}

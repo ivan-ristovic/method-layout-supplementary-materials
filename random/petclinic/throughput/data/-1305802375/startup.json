@@ -1,0 +1,51 @@
+{
+  "startup": {
+    "id": "ca6209a0",
+    "measurements": [
+      {
+        "response_time": 275.255277287215,
+        "iteration": 0
+      },
+      {
+        "response_time": 0.5832514725625515,
+        "iteration": 1
+      },
+      {
+        "response_time": 0.5304934456944466,
+        "iteration": 2
+      },
+      {
+        "response_time": 0.5293888971209526,
+        "iteration": 3
+      },
+      {
+        "response_time": 0.49821194261312485,
+        "iteration": 4
+      },
+      {
+        "response_time": 0.47979061491787434,
+        "iteration": 5
+      },
+      {
+        "response_time": 0.4589417949318886,
+        "iteration": 6
+      },
+      {
+        "response_time": 0.46391459181904793,
+        "iteration": 7
+      },
+      {
+        "response_time": 0.4649434704333544,
+        "iteration": 8
+      },
+      {
+        "response_time": 0.4533166065812111,
+        "iteration": 9
+      }
+    ],
+    "self_reported": {
+      "framework-startup": 249.0,
+      "process-startup": 254.0
+    }
+  }
+}

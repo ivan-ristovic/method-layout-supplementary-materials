@@ -1,0 +1,51 @@
+{
+  "startup": {
+    "id": "fc2caaf1",
+    "measurements": [
+      {
+        "response_time": 275.2811215032125,
+        "iteration": 0
+      },
+      {
+        "response_time": 0.5940019909758121,
+        "iteration": 1
+      },
+      {
+        "response_time": 0.5394775071181357,
+        "iteration": 2
+      },
+      {
+        "response_time": 0.5320354975992814,
+        "iteration": 3
+      },
+      {
+        "response_time": 0.4967085114913061,
+        "iteration": 4
+      },
+      {
+        "response_time": 0.4918005142826587,
+        "iteration": 5
+      },
+      {
+        "response_time": 0.4651919880416244,
+        "iteration": 6
+      },
+      {
+        "response_time": 0.4739559954032302,
+        "iteration": 7
+      },
+      {
+        "response_time": 0.47280800936277956,
+        "iteration": 8
+      },
+      {
+        "response_time": 0.4631490010069683,
+        "iteration": 9
+      }
+    ],
+    "self_reported": {
+      "framework-startup": 242.0,
+      "process-startup": 247.0
+    }
+  }
+}
