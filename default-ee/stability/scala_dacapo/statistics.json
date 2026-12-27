@@ -1,0 +1,244 @@
+{
+  "time": [
+    {
+      "OrderByMethodName": [
+        {
+          "scala-dacapo-native-image:apparat": {
+            "avg": 7539.36,
+            "median": 7528.5,
+            "stdev(%)": 1.3490505723886814,
+            "RMAD(%)": 1.0028558145712958
+          }
+        },
+        {
+          "scala-dacapo-native-image:factorie": {
+            "avg": 15298.92,
+            "median": 15308.0,
+            "stdev(%)": 1.573316531403694,
+            "RMAD(%)": 0.8459628952181866
+          }
+        },
+        {
+          "scala-dacapo-native-image:scalac": {
+            "avg": 1298.55,
+            "median": 1297.0,
+            "stdev(%)": 0.5102770751379722,
+            "RMAD(%)": 0.2313030069390902
+          }
+        },
+        {
+          "scala-dacapo-native-image:scaladoc": {
+            "avg": 1330.07,
+            "median": 1329.0,
+            "stdev(%)": 0.5227781048311337,
+            "RMAD(%)": 0.22573363431151242
+          }
+        },
+        {
+          "scala-dacapo-native-image:scalap": {
+            "avg": 85.51,
+            "median": 85.0,
+            "stdev(%)": 1.4632459657056454,
+            "RMAD(%)": 1.1764705882352942
+          }
+        },
+        {
+          "scala-dacapo-native-image:scalaxb": {
+            "avg": 346.32,
+            "median": 346.0,
+            "stdev(%)": 0.9375731347931675,
+            "RMAD(%)": 0.5780346820809249
+          }
+        },
+        {
+          "scala-dacapo-native-image:tmt": {
+            "avg": 4514.59,
+            "median": 4512.5,
+            "stdev(%)": 0.4384211029488648,
+            "RMAD(%)": 0.2548476454293629
+          }
+        }
+      ]
+    },
+    {
+      "OrderByMethodNameAndSemantics": [
+        {
+          "scala-dacapo-native-image:apparat": {
+            "avg": 7556.33,
+            "median": 7533.0,
+            "stdev(%)": 1.6253843965853494,
+            "RMAD(%)": 0.7765830346475507
+          }
+        },
+        {
+          "scala-dacapo-native-image:factorie": {
+            "avg": 15260.89,
+            "median": 15194.0,
+            "stdev(%)": 2.2326400502521175,
+            "RMAD(%)": 0.9674871659865737
+          }
+        },
+        {
+          "scala-dacapo-native-image:scalac": {
+            "avg": 1303.41,
+            "median": 1304.0,
+            "stdev(%)": 0.3993430435522853,
+            "RMAD(%)": 0.15337423312883436
+          }
+        },
+        {
+          "scala-dacapo-native-image:scaladoc": {
+            "avg": 1347.6,
+            "median": 1347.0,
+            "stdev(%)": 0.5530988368209632,
+            "RMAD(%)": 0.2969561989606533
+          }
+        },
+        {
+          "scala-dacapo-native-image:scalap": {
+            "avg": 85.15,
+            "median": 85.0,
+            "stdev(%)": 1.3903183227899114,
+            "RMAD(%)": 1.1764705882352942
+          }
+        },
+        {
+          "scala-dacapo-native-image:scalaxb": {
+            "avg": 347.0,
+            "median": 347.0,
+            "stdev(%)": 0.831412469507425,
+            "RMAD(%)": 0.5763688760806917
+          }
+        },
+        {
+          "scala-dacapo-native-image:tmt": {
+            "avg": 4632.42,
+            "median": 4631.0,
+            "stdev(%)": 0.4376325007952493,
+            "RMAD(%)": 0.28071690779529257
+          }
+        }
+      ]
+    },
+    {
+      "Random": [
+        {
+          "scala-dacapo-native-image:apparat": {
+            "avg": 7547.13,
+            "median": 7545.5,
+            "stdev(%)": 1.3839357556244634,
+            "RMAD(%)": 0.9475846531044994
+          }
+        },
+        {
+          "scala-dacapo-native-image:factorie": {
+            "avg": 15213.07,
+            "median": 15232.5,
+            "stdev(%)": 1.4762946494399756,
+            "RMAD(%)": 0.988019038240604
+          }
+        },
+        {
+          "scala-dacapo-native-image:scalac": {
+            "avg": 1357.29,
+            "median": 1357.0,
+            "stdev(%)": 0.3512836573580722,
+            "RMAD(%)": 0.2210759027266028
+          }
+        },
+        {
+          "scala-dacapo-native-image:scaladoc": {
+            "avg": 1357.71,
+            "median": 1356.0,
+            "stdev(%)": 0.4429479368371873,
+            "RMAD(%)": 0.2949852507374631
+          }
+        },
+        {
+          "scala-dacapo-native-image:scalap": {
+            "avg": 86.15,
+            "median": 86.0,
+            "stdev(%)": 1.4418421934300338,
+            "RMAD(%)": 1.1627906976744187
+          }
+        },
+        {
+          "scala-dacapo-native-image:scalaxb": {
+            "avg": 350.57,
+            "median": 350.0,
+            "stdev(%)": 2.1297006870643855,
+            "RMAD(%)": 0.8571428571428571
+          }
+        },
+        {
+          "scala-dacapo-native-image:tmt": {
+            "avg": 4572.1,
+            "median": 4572.0,
+            "stdev(%)": 0.34409337585181476,
+            "RMAD(%)": 0.21872265966754156
+          }
+        }
+      ]
+    },
+    {
+      "RandomOnePerPage": [
+        {
+          "scala-dacapo-native-image:apparat": {
+            "avg": 7846.14,
+            "median": 7843.0,
+            "stdev(%)": 1.6960817929851881,
+            "RMAD(%)": 0.8670151727655234
+          }
+        },
+        {
+          "scala-dacapo-native-image:factorie": {
+            "avg": 18711.42,
+            "median": 18637.0,
+            "stdev(%)": 2.3472551639339816,
+            "RMAD(%)": 0.7968020604174492
+          }
+        },
+        {
+          "scala-dacapo-native-image:scalac": {
+            "avg": 1977.48,
+            "median": 1956.0,
+            "stdev(%)": 7.201447786819042,
+            "RMAD(%)": 0.23006134969325154
+          }
+        },
+        {
+          "scala-dacapo-native-image:scaladoc": {
+            "avg": 1757.63,
+            "median": 1715.0,
+            "stdev(%)": 11.740819536250763,
+            "RMAD(%)": 0.1749271137026239
+          }
+        },
+        {
+          "scala-dacapo-native-image:scalap": {
+            "avg": 94.17,
+            "median": 94.0,
+            "stdev(%)": 1.471540818076708,
+            "RMAD(%)": 1.0638297872340425
+          }
+        },
+        {
+          "scala-dacapo-native-image:scalaxb": {
+            "avg": 369.81,
+            "median": 370.5,
+            "stdev(%)": 0.9916453901744644,
+            "RMAD(%)": 0.6747638326585695
+          }
+        },
+        {
+          "scala-dacapo-native-image:tmt": {
+            "avg": 5043.06,
+            "median": 5037.0,
+            "stdev(%)": 0.5222786495557784,
+            "RMAD(%)": 0.30772285090331547
+          }
+        }
+      ]
+    }
+  ]
+}

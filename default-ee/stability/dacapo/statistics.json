@@ -1,0 +1,212 @@
+{
+  "time": [
+    {
+      "OrderByMethodName": [
+        {
+          "dacapo-native-image:fop": {
+            "avg": 907.29,
+            "median": 907.0,
+            "stdev(%)": 0.5219999583859205,
+            "RMAD(%)": 0.2205071664829107
+          }
+        },
+        {
+          "dacapo-native-image:luindex": {
+            "avg": 7569.6,
+            "median": 7563.0,
+            "stdev(%)": 0.19722029151867235,
+            "RMAD(%)": 0.06611133148221605
+          }
+        },
+        {
+          "dacapo-native-image:lusearch": {
+            "avg": 8216.45,
+            "median": 7541.0,
+            "stdev(%)": 16.8260657884018,
+            "RMAD(%)": 0.27184723511470626
+          }
+        },
+        {
+          "dacapo-native-image:pmd": {
+            "avg": 3109.46,
+            "median": 3106.0,
+            "stdev(%)": 1.9808441127917642,
+            "RMAD(%)": 1.0624597553122987
+          }
+        },
+        {
+          "dacapo-native-image:sunflow": {
+            "avg": 10221.05,
+            "median": 10214.5,
+            "stdev(%)": 3.3188767439072344,
+            "RMAD(%)": 2.799941259973567
+          }
+        },
+        {
+          "dacapo-native-image:xalan": {
+            "avg": 1546.43,
+            "median": 1545.0,
+            "stdev(%)": 0.5583356041680245,
+            "RMAD(%)": 0.3559870550161812
+          }
+        }
+      ]
+    },
+    {
+      "OrderByMethodNameAndSemantics": [
+        {
+          "dacapo-native-image:fop": {
+            "avg": 898.05,
+            "median": 898.0,
+            "stdev(%)": 0.5095130916172546,
+            "RMAD(%)": 0.27839643652561247
+          }
+        },
+        {
+          "dacapo-native-image:luindex": {
+            "avg": 7557.86,
+            "median": 7542.0,
+            "stdev(%)": 0.810610240524849,
+            "RMAD(%)": 0.08618403606470432
+          }
+        },
+        {
+          "dacapo-native-image:lusearch": {
+            "avg": 8540.1,
+            "median": 7683.5,
+            "stdev(%)": 16.77881473378175,
+            "RMAD(%)": 0.29934274744582545
+          }
+        },
+        {
+          "dacapo-native-image:pmd": {
+            "avg": 3070.26,
+            "median": 3034.5,
+            "stdev(%)": 2.889020849261264,
+            "RMAD(%)": 1.6477179106936892
+          }
+        },
+        {
+          "dacapo-native-image:sunflow": {
+            "avg": 10225.72,
+            "median": 10271.5,
+            "stdev(%)": 3.1639827578345114,
+            "RMAD(%)": 2.385240714598647
+          }
+        },
+        {
+          "dacapo-native-image:xalan": {
+            "avg": 1547.93,
+            "median": 1548.0,
+            "stdev(%)": 0.5936732363927412,
+            "RMAD(%)": 0.4198966408268734
+          }
+        }
+      ]
+    },
+    {
+      "Random": [
+        {
+          "dacapo-native-image:fop": {
+            "avg": 936.25,
+            "median": 935.0,
+            "stdev(%)": 0.5259737143816344,
+            "RMAD(%)": 0.21390374331550802
+          }
+        },
+        {
+          "dacapo-native-image:luindex": {
+            "avg": 7572.57,
+            "median": 7556.0,
+            "stdev(%)": 0.9616780918766984,
+            "RMAD(%)": 0.09925886712546321
+          }
+        },
+        {
+          "dacapo-native-image:lusearch": {
+            "avg": 8198.91,
+            "median": 7670.5,
+            "stdev(%)": 15.013884619933275,
+            "RMAD(%)": 0.254220715729092
+          }
+        },
+        {
+          "dacapo-native-image:pmd": {
+            "avg": 3034.8,
+            "median": 3038.0,
+            "stdev(%)": 1.3068966895086138,
+            "RMAD(%)": 0.7406188281764319
+          }
+        },
+        {
+          "dacapo-native-image:sunflow": {
+            "avg": 10034.37,
+            "median": 9967.5,
+            "stdev(%)": 3.082726786288445,
+            "RMAD(%)": 2.3125156759468273
+          }
+        },
+        {
+          "dacapo-native-image:xalan": {
+            "avg": 1595.05,
+            "median": 1594.0,
+            "stdev(%)": 0.6060989272436766,
+            "RMAD(%)": 0.37641154328732745
+          }
+        }
+      ]
+    },
+    {
+      "RandomOnePerPage": [
+        {
+          "dacapo-native-image:fop": {
+            "avg": 1245.05,
+            "median": 1244.0,
+            "stdev(%)": 0.5077675180905896,
+            "RMAD(%)": 0.3215434083601286
+          }
+        },
+        {
+          "dacapo-native-image:luindex": {
+            "avg": 8493.89,
+            "median": 8483.0,
+            "stdev(%)": 0.5604347461017904,
+            "RMAD(%)": 0.05894141223623718
+          }
+        },
+        {
+          "dacapo-native-image:lusearch": {
+            "avg": 9219.45,
+            "median": 8572.0,
+            "stdev(%)": 14.42802111866828,
+            "RMAD(%)": 0.23915072328511433
+          }
+        },
+        {
+          "dacapo-native-image:pmd": {
+            "avg": 3743.5,
+            "median": 3743.0,
+            "stdev(%)": 0.930711852121728,
+            "RMAD(%)": 0.7079882447234839
+          }
+        },
+        {
+          "dacapo-native-image:sunflow": {
+            "avg": 10361.03,
+            "median": 10413.0,
+            "stdev(%)": 2.913699233746954,
+            "RMAD(%)": 2.175165658311726
+          }
+        },
+        {
+          "dacapo-native-image:xalan": {
+            "avg": 2235.7,
+            "median": 2233.5,
+            "stdev(%)": 0.5066264198643547,
+            "RMAD(%)": 0.33579583613163194
+          }
+        }
+      ]
+    }
+  ]
+}

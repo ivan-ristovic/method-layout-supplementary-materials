@@ -1,0 +1,309 @@
+program,layout,metric,value,unit,baseline_percent,observations,run_gsd
+helidon-hello-world,BaselineOrder,Code-section Resident Set Size,23.00,MB,100.0,1,
+helidon-hello-world,OrderByName,Code-section Resident Set Size,15.03,MB,65.4,1,
+helidon-hello-world,OrderByNameAndReachability,Code-section Resident Set Size,13.50,MB,58.7,1,
+helidon-hello-world,WorstCaseOrder,Code-section Resident Set Size,94.52,MB,411.0,1,
+helidon-hello-world,BaselineOrder,Total Resident Set Size,59.37,MB,100.0,1,
+helidon-hello-world,OrderByName,Total Resident Set Size,49.49,MB,83.4,1,
+helidon-hello-world,OrderByNameAndReachability,Total Resident Set Size,48.11,MB,81.0,1,
+helidon-hello-world,WorstCaseOrder,Total Resident Set Size,131.01,MB,220.7,1,
+helidon-hello-world,BaselineOrder,Time to First Response,78.63,ms,100.0,100,1.0098
+helidon-hello-world,OrderByName,Time to First Response,62.10,ms,79.0,100,1.0107
+helidon-hello-world,OrderByNameAndReachability,Time to First Response,58.18,ms,74.0,100,1.0091
+helidon-hello-world,WorstCaseOrder,Time to First Response,198.92,ms,253.0,100,1.0061
+helidon-hello-world,BaselineOrder,p99 Latency,1.276,ms,100.0,100,1.0354
+helidon-hello-world,OrderByName,p99 Latency,1.282,ms,100.5,100,1.0319
+helidon-hello-world,OrderByNameAndReachability,p99 Latency,1.282,ms,100.5,100,1.0308
+helidon-hello-world,WorstCaseOrder,p99 Latency,1.282,ms,100.5,100,1.0334
+helidon-hello-world,BaselineOrder,Throughput,18994.4,op/s,100.0,100,1.0030
+helidon-hello-world,OrderByName,Throughput,19305.0,op/s,101.6,100,1.0043
+helidon-hello-world,OrderByNameAndReachability,Throughput,19182.9,op/s,101.0,100,1.0029
+helidon-hello-world,WorstCaseOrder,Throughput,18105.6,op/s,95.3,100,1.0037
+helidon-hello-world,BaselineOrder,Total Image Build Time,110.0,s,100.0,1,
+helidon-hello-world,OrderByName,Total Image Build Time,116.0,s,105.5,1,
+helidon-hello-world,OrderByNameAndReachability,Total Image Build Time,110.0,s,100.0,1,
+helidon-hello-world,WorstCaseOrder,Total Image Build Time,113.0,s,102.7,1,
+helidon-hello-world,BaselineOrder,Method laying-out time,4.900,s,100.0,1,
+helidon-hello-world,OrderByName,Method laying-out time,4.500,s,91.8,1,
+helidon-hello-world,OrderByNameAndReachability,Method laying-out time,4.600,s,93.9,1,
+helidon-hello-world,WorstCaseOrder,Method laying-out time,5.000,s,102.0,1,
+micronaut-hello-world,BaselineOrder,Code-section Resident Set Size,36.26,MB,100.0,1,
+micronaut-hello-world,OrderByName,Code-section Resident Set Size,23.75,MB,65.5,1,
+micronaut-hello-world,OrderByNameAndReachability,Code-section Resident Set Size,21.89,MB,60.4,1,
+micronaut-hello-world,WorstCaseOrder,Code-section Resident Set Size,163.57,MB,451.1,1,
+micronaut-hello-world,BaselineOrder,Total Resident Set Size,82.57,MB,100.0,1,
+micronaut-hello-world,OrderByName,Total Resident Set Size,67.32,MB,81.5,1,
+micronaut-hello-world,OrderByNameAndReachability,Total Resident Set Size,65.32,MB,79.1,1,
+micronaut-hello-world,WorstCaseOrder,Total Resident Set Size,209.58,MB,253.8,1,
+micronaut-hello-world,BaselineOrder,Time to First Response,133.32,ms,100.0,100,1.0076
+micronaut-hello-world,OrderByName,Time to First Response,97.65,ms,73.2,100,1.0466
+micronaut-hello-world,OrderByNameAndReachability,Time to First Response,95.55,ms,71.7,100,1.0465
+micronaut-hello-world,WorstCaseOrder,Time to First Response,352.75,ms,264.6,100,1.0647
+micronaut-hello-world,BaselineOrder,p99 Latency,1.162,ms,100.0,100,1.0033
+micronaut-hello-world,OrderByName,p99 Latency,1.161,ms,99.9,100,1.0022
+micronaut-hello-world,OrderByNameAndReachability,p99 Latency,1.160,ms,99.9,100,1.0019
+micronaut-hello-world,WorstCaseOrder,p99 Latency,1.170,ms,100.7,100,1.0000
+micronaut-hello-world,BaselineOrder,Throughput,15153.1,op/s,100.0,100,1.0031
+micronaut-hello-world,OrderByName,Throughput,16126.2,op/s,106.4,100,1.0027
+micronaut-hello-world,OrderByNameAndReachability,Throughput,16096.6,op/s,106.2,100,1.0033
+micronaut-hello-world,WorstCaseOrder,Throughput,14142.8,op/s,93.3,100,1.0031
+micronaut-hello-world,BaselineOrder,Total Image Build Time,152.0,s,100.0,1,
+micronaut-hello-world,OrderByName,Total Image Build Time,152.0,s,100.0,1,
+micronaut-hello-world,OrderByNameAndReachability,Total Image Build Time,152.0,s,100.0,1,
+micronaut-hello-world,WorstCaseOrder,Total Image Build Time,158.0,s,103.9,1,
+micronaut-hello-world,BaselineOrder,Method laying-out time,7.800,s,100.0,1,
+micronaut-hello-world,OrderByName,Method laying-out time,8.400,s,107.7,1,
+micronaut-hello-world,OrderByNameAndReachability,Method laying-out time,7.400,s,94.9,1,
+micronaut-hello-world,WorstCaseOrder,Method laying-out time,7.900,s,101.3,1,
+micronaut-shopcart,BaselineOrder,Code-section Resident Set Size,39.26,MB,100.0,1,
+micronaut-shopcart,OrderByName,Code-section Resident Set Size,26.50,MB,67.5,1,
+micronaut-shopcart,OrderByNameAndReachability,Code-section Resident Set Size,25.12,MB,64.0,1,
+micronaut-shopcart,WorstCaseOrder,Code-section Resident Set Size,184.96,MB,471.1,1,
+micronaut-shopcart,BaselineOrder,Total Resident Set Size,95.87,MB,100.0,1,
+micronaut-shopcart,OrderByName,Total Resident Set Size,80.75,MB,84.2,1,
+micronaut-shopcart,OrderByNameAndReachability,Total Resident Set Size,79.36,MB,82.8,1,
+micronaut-shopcart,WorstCaseOrder,Total Resident Set Size,241.29,MB,251.7,1,
+micronaut-shopcart,BaselineOrder,Time to First Response,135.58,ms,100.0,100,1.0270
+micronaut-shopcart,OrderByName,Time to First Response,111.12,ms,82.0,100,1.0310
+micronaut-shopcart,OrderByNameAndReachability,Time to First Response,106.30,ms,78.4,100,1.0378
+micronaut-shopcart,WorstCaseOrder,Time to First Response,359.47,ms,265.1,100,1.0133
+micronaut-shopcart,BaselineOrder,p99 Latency,1.364,ms,100.0,100,1.0037
+micronaut-shopcart,OrderByName,p99 Latency,1.351,ms,99.0,100,1.0033
+micronaut-shopcart,OrderByNameAndReachability,p99 Latency,1.352,ms,99.1,100,1.0036
+micronaut-shopcart,WorstCaseOrder,p99 Latency,1.379,ms,101.1,100,1.0034
+micronaut-shopcart,BaselineOrder,Throughput,80895.9,op/s,100.0,100,1.0038
+micronaut-shopcart,OrderByName,Throughput,88794.8,op/s,109.8,100,1.0036
+micronaut-shopcart,OrderByNameAndReachability,Throughput,88476.2,op/s,109.4,100,1.0037
+micronaut-shopcart,WorstCaseOrder,Throughput,74818.8,op/s,92.5,100,1.0028
+micronaut-shopcart,BaselineOrder,Total Image Build Time,129.0,s,100.0,1,
+micronaut-shopcart,OrderByName,Total Image Build Time,129.0,s,100.0,1,
+micronaut-shopcart,OrderByNameAndReachability,Total Image Build Time,128.0,s,99.2,1,
+micronaut-shopcart,WorstCaseOrder,Total Image Build Time,137.0,s,106.2,1,
+micronaut-shopcart,BaselineOrder,Method laying-out time,8.900,s,100.0,1,
+micronaut-shopcart,OrderByName,Method laying-out time,8.300,s,93.3,1,
+micronaut-shopcart,OrderByNameAndReachability,Method laying-out time,8.600,s,96.6,1,
+micronaut-shopcart,WorstCaseOrder,Method laying-out time,8.900,s,100.0,1,
+micronaut-similarity,BaselineOrder,Code-section Resident Set Size,36.49,MB,100.0,1,
+micronaut-similarity,OrderByName,Code-section Resident Set Size,25.63,MB,70.2,1,
+micronaut-similarity,OrderByNameAndReachability,Code-section Resident Set Size,24.02,MB,65.8,1,
+micronaut-similarity,WorstCaseOrder,Code-section Resident Set Size,170.95,MB,468.5,1,
+micronaut-similarity,BaselineOrder,Total Resident Set Size,94.33,MB,100.0,1,
+micronaut-similarity,OrderByName,Total Resident Set Size,81.01,MB,85.9,1,
+micronaut-similarity,OrderByNameAndReachability,Total Resident Set Size,79.01,MB,83.8,1,
+micronaut-similarity,WorstCaseOrder,Total Resident Set Size,228.91,MB,242.7,1,
+micronaut-similarity,BaselineOrder,Time to First Response,126.37,ms,100.0,100,1.0584
+micronaut-similarity,OrderByName,Time to First Response,102.51,ms,81.1,100,1.0602
+micronaut-similarity,OrderByNameAndReachability,Time to First Response,98.68,ms,78.1,100,1.0587
+micronaut-similarity,WorstCaseOrder,Time to First Response,361.65,ms,286.2,100,1.0717
+micronaut-similarity,BaselineOrder,p99 Latency,206.217,ms,100.0,100,1.0007
+micronaut-similarity,OrderByName,p99 Latency,204.004,ms,98.9,100,1.0010
+micronaut-similarity,OrderByNameAndReachability,p99 Latency,203.297,ms,98.6,100,1.0008
+micronaut-similarity,WorstCaseOrder,p99 Latency,211.540,ms,102.6,100,1.0028
+micronaut-similarity,BaselineOrder,Throughput,5.1,op/s,100.0,100,1.0010
+micronaut-similarity,OrderByName,Throughput,5.0,op/s,99.0,100,1.0015
+micronaut-similarity,OrderByNameAndReachability,Throughput,5.0,op/s,98.9,100,1.0012
+micronaut-similarity,WorstCaseOrder,Throughput,4.8,op/s,95.3,100,1.0021
+micronaut-similarity,BaselineOrder,Total Image Build Time,152.0,s,100.0,1,
+micronaut-similarity,OrderByName,Total Image Build Time,148.0,s,97.4,1,
+micronaut-similarity,OrderByNameAndReachability,Total Image Build Time,151.0,s,99.3,1,
+micronaut-similarity,WorstCaseOrder,Total Image Build Time,160.0,s,105.3,1,
+micronaut-similarity,BaselineOrder,Method laying-out time,8.200,s,100.0,1,
+micronaut-similarity,OrderByName,Method laying-out time,7.300,s,89.0,1,
+micronaut-similarity,OrderByNameAndReachability,Method laying-out time,7.600,s,92.7,1,
+micronaut-similarity,WorstCaseOrder,Method laying-out time,7.900,s,96.3,1,
+play-scala-hello-world,BaselineOrder,Code-section Resident Set Size,40.93,MB,100.0,1,
+play-scala-hello-world,OrderByName,Code-section Resident Set Size,31.48,MB,76.9,1,
+play-scala-hello-world,OrderByNameAndReachability,Code-section Resident Set Size,30.37,MB,74.2,1,
+play-scala-hello-world,WorstCaseOrder,Code-section Resident Set Size,208.87,MB,510.3,1,
+play-scala-hello-world,BaselineOrder,Total Resident Set Size,96.96,MB,100.0,1,
+play-scala-hello-world,OrderByName,Total Resident Set Size,85.03,MB,87.7,1,
+play-scala-hello-world,OrderByNameAndReachability,Total Resident Set Size,84.03,MB,86.7,1,
+play-scala-hello-world,WorstCaseOrder,Total Resident Set Size,264.80,MB,273.1,1,
+play-scala-hello-world,BaselineOrder,Time to First Response,192.11,ms,100.0,100,1.0526
+play-scala-hello-world,OrderByName,Time to First Response,169.41,ms,88.2,100,1.0364
+play-scala-hello-world,OrderByNameAndReachability,Time to First Response,167.94,ms,87.4,100,1.0443
+play-scala-hello-world,WorstCaseOrder,Time to First Response,501.05,ms,260.8,100,1.0436
+play-scala-hello-world,BaselineOrder,p99 Latency,1.597,ms,100.0,100,1.0147
+play-scala-hello-world,OrderByName,p99 Latency,1.591,ms,99.6,100,1.0150
+play-scala-hello-world,OrderByNameAndReachability,p99 Latency,1.586,ms,99.3,100,1.0158
+play-scala-hello-world,WorstCaseOrder,p99 Latency,1.622,ms,101.6,100,1.0153
+play-scala-hello-world,BaselineOrder,Throughput,4789.5,op/s,100.0,100,1.0008
+play-scala-hello-world,OrderByName,Throughput,5093.1,op/s,106.3,100,1.0013
+play-scala-hello-world,OrderByNameAndReachability,Throughput,5121.0,op/s,106.9,100,1.0012
+play-scala-hello-world,WorstCaseOrder,Throughput,4535.6,op/s,94.7,100,1.0013
+play-scala-hello-world,BaselineOrder,Total Image Build Time,175.0,s,100.0,1,
+play-scala-hello-world,OrderByName,Total Image Build Time,177.0,s,101.1,1,
+play-scala-hello-world,OrderByNameAndReachability,Total Image Build Time,176.0,s,100.6,1,
+play-scala-hello-world,WorstCaseOrder,Total Image Build Time,185.0,s,105.7,1,
+play-scala-hello-world,BaselineOrder,Method laying-out time,9.800,s,100.0,1,
+play-scala-hello-world,OrderByName,Method laying-out time,10.400,s,106.1,1,
+play-scala-hello-world,OrderByNameAndReachability,Method laying-out time,9.400,s,95.9,1,
+play-scala-hello-world,WorstCaseOrder,Method laying-out time,9.700,s,99.0,1,
+quarkus-hello-world,BaselineOrder,Code-section Resident Set Size,27.36,MB,100.0,1,
+quarkus-hello-world,OrderByName,Code-section Resident Set Size,19.57,MB,71.5,1,
+quarkus-hello-world,OrderByNameAndReachability,Code-section Resident Set Size,18.56,MB,67.8,1,
+quarkus-hello-world,WorstCaseOrder,Code-section Resident Set Size,118.91,MB,434.6,1,
+quarkus-hello-world,BaselineOrder,Total Resident Set Size,65.63,MB,100.0,1,
+quarkus-hello-world,OrderByName,Total Resident Set Size,56.78,MB,86.5,1,
+quarkus-hello-world,OrderByNameAndReachability,Total Resident Set Size,55.64,MB,84.8,1,
+quarkus-hello-world,WorstCaseOrder,Total Resident Set Size,157.54,MB,240.0,1,
+quarkus-hello-world,BaselineOrder,Time to First Response,91.50,ms,100.0,100,1.0542
+quarkus-hello-world,OrderByName,Time to First Response,73.72,ms,80.6,100,1.0556
+quarkus-hello-world,OrderByNameAndReachability,Time to First Response,76.11,ms,83.2,100,1.1936
+quarkus-hello-world,WorstCaseOrder,Time to First Response,248.89,ms,272.0,100,1.0616
+quarkus-hello-world,BaselineOrder,p99 Latency,4828.100,ms,100.0,100,1.0266
+quarkus-hello-world,OrderByName,p99 Latency,2491.000,ms,51.6,100,1.0399
+quarkus-hello-world,OrderByNameAndReachability,p99 Latency,2666.300,ms,55.2,100,1.0266
+quarkus-hello-world,WorstCaseOrder,p99 Latency,6586.700,ms,136.4,100,1.0165
+quarkus-hello-world,BaselineOrder,Throughput,11378.4,op/s,100.0,100,1.0027
+quarkus-hello-world,OrderByName,Throughput,11426.5,op/s,100.4,100,1.0021
+quarkus-hello-world,OrderByNameAndReachability,Throughput,11483.3,op/s,100.9,100,1.0022
+quarkus-hello-world,WorstCaseOrder,Throughput,10784.6,op/s,94.8,100,1.0023
+quarkus-hello-world,BaselineOrder,Total Image Build Time,128.0,s,100.0,1,
+quarkus-hello-world,OrderByName,Total Image Build Time,126.0,s,98.4,1,
+quarkus-hello-world,OrderByNameAndReachability,Total Image Build Time,126.0,s,98.4,1,
+quarkus-hello-world,WorstCaseOrder,Total Image Build Time,132.0,s,103.1,1,
+quarkus-hello-world,BaselineOrder,Method laying-out time,6.000,s,100.0,1,
+quarkus-hello-world,OrderByName,Method laying-out time,5.700,s,95.0,1,
+quarkus-hello-world,OrderByNameAndReachability,Method laying-out time,5.800,s,96.7,1,
+quarkus-hello-world,WorstCaseOrder,Method laying-out time,6.000,s,100.0,1,
+quarkus-tika,BaselineOrder,Code-section Resident Set Size,50.64,MB,100.0,1,
+quarkus-tika,OrderByName,Code-section Resident Set Size,29.64,MB,58.5,1,
+quarkus-tika,OrderByNameAndReachability,Code-section Resident Set Size,27.13,MB,53.6,1,
+quarkus-tika,WorstCaseOrder,Code-section Resident Set Size,205.89,MB,406.6,1,
+quarkus-tika,BaselineOrder,Total Resident Set Size,219.55,MB,100.0,1,
+quarkus-tika,OrderByName,Total Resident Set Size,197.59,MB,90.0,1,
+quarkus-tika,OrderByNameAndReachability,Total Resident Set Size,196.63,MB,89.6,1,
+quarkus-tika,WorstCaseOrder,Total Resident Set Size,361.93,MB,164.8,1,
+quarkus-tika,BaselineOrder,Time to First Response,168.39,ms,100.0,100,1.0482
+quarkus-tika,OrderByName,Time to First Response,115.01,ms,68.3,100,1.0419
+quarkus-tika,OrderByNameAndReachability,Time to First Response,108.98,ms,64.7,100,1.0461
+quarkus-tika,WorstCaseOrder,Time to First Response,410.49,ms,243.8,100,1.0497
+quarkus-tika,BaselineOrder,p99 Latency,7.540,ms,100.0,100,1.0514
+quarkus-tika,OrderByName,p99 Latency,7.475,ms,99.1,100,1.0575
+quarkus-tika,OrderByNameAndReachability,p99 Latency,7.490,ms,99.3,100,1.0545
+quarkus-tika,WorstCaseOrder,p99 Latency,8.799,ms,116.7,100,1.0462
+quarkus-tika,BaselineOrder,Throughput,4022.3,op/s,100.0,100,1.0010
+quarkus-tika,OrderByName,Throughput,4104.2,op/s,102.0,100,1.0008
+quarkus-tika,OrderByNameAndReachability,Throughput,4063.3,op/s,101.0,100,1.0009
+quarkus-tika,WorstCaseOrder,Throughput,3475.1,op/s,86.4,100,1.0013
+quarkus-tika,BaselineOrder,Total Image Build Time,414.0,s,100.0,1,
+quarkus-tika,OrderByName,Total Image Build Time,418.0,s,101.0,1,
+quarkus-tika,OrderByNameAndReachability,Total Image Build Time,414.0,s,100.0,1,
+quarkus-tika,WorstCaseOrder,Total Image Build Time,428.0,s,103.4,1,
+quarkus-tika,BaselineOrder,Method laying-out time,12.000,s,100.0,1,
+quarkus-tika,OrderByName,Method laying-out time,11.200,s,93.3,1,
+quarkus-tika,OrderByNameAndReachability,Method laying-out time,11.200,s,93.3,1,
+quarkus-tika,WorstCaseOrder,Method laying-out time,12.000,s,100.0,1,
+spring-hello-world,BaselineOrder,Code-section Resident Set Size,40.26,MB,100.0,1,
+spring-hello-world,OrderByName,Code-section Resident Set Size,27.39,MB,68.0,1,
+spring-hello-world,OrderByNameAndReachability,Code-section Resident Set Size,25.84,MB,64.2,1,
+spring-hello-world,WorstCaseOrder,Code-section Resident Set Size,185.09,MB,459.7,1,
+spring-hello-world,BaselineOrder,Total Resident Set Size,93.18,MB,100.0,1,
+spring-hello-world,OrderByName,Total Resident Set Size,78.32,MB,84.1,1,
+spring-hello-world,OrderByNameAndReachability,Total Resident Set Size,76.37,MB,82.0,1,
+spring-hello-world,WorstCaseOrder,Total Resident Set Size,237.65,MB,255.0,1,
+spring-hello-world,BaselineOrder,Time to First Response,170.57,ms,100.0,100,1.0426
+spring-hello-world,OrderByName,Time to First Response,151.50,ms,88.8,100,1.2165
+spring-hello-world,OrderByNameAndReachability,Time to First Response,138.50,ms,81.2,100,1.0408
+spring-hello-world,WorstCaseOrder,Time to First Response,432.16,ms,253.4,100,1.0550
+spring-hello-world,BaselineOrder,p99 Latency,1.210,ms,100.0,100,1.0014
+spring-hello-world,OrderByName,p99 Latency,1.200,ms,99.2,100,1.0008
+spring-hello-world,OrderByNameAndReachability,p99 Latency,1.200,ms,99.1,100,1.0000
+spring-hello-world,WorstCaseOrder,p99 Latency,1.244,ms,102.8,100,1.0098
+spring-hello-world,BaselineOrder,Throughput,11994.4,op/s,100.0,100,1.0013
+spring-hello-world,OrderByName,Throughput,12860.5,op/s,107.2,100,1.0175
+spring-hello-world,OrderByNameAndReachability,Throughput,13109.9,op/s,109.3,100,1.0185
+spring-hello-world,WorstCaseOrder,Throughput,10746.3,op/s,89.6,100,1.0023
+spring-hello-world,BaselineOrder,Total Image Build Time,171.0,s,100.0,1,
+spring-hello-world,OrderByName,Total Image Build Time,171.0,s,100.0,1,
+spring-hello-world,OrderByNameAndReachability,Total Image Build Time,170.0,s,99.4,1,
+spring-hello-world,WorstCaseOrder,Total Image Build Time,182.0,s,106.4,1,
+spring-hello-world,BaselineOrder,Method laying-out time,9.900,s,100.0,1,
+spring-hello-world,OrderByName,Method laying-out time,9.500,s,96.0,1,
+spring-hello-world,OrderByNameAndReachability,Method laying-out time,9.200,s,92.9,1,
+spring-hello-world,WorstCaseOrder,Method laying-out time,9.700,s,98.0,1,
+spring-petclinic,BaselineOrder,Code-section Resident Set Size,93.21,MB,100.0,1,
+spring-petclinic,OrderByName,Code-section Resident Set Size,60.16,MB,64.5,1,
+spring-petclinic,OrderByNameAndReachability,Code-section Resident Set Size,57.21,MB,61.4,1,
+spring-petclinic,WorstCaseOrder,Code-section Resident Set Size,453.77,MB,486.8,1,
+spring-petclinic,BaselineOrder,Total Resident Set Size,215.85,MB,100.0,1,
+spring-petclinic,OrderByName,Total Resident Set Size,179.45,MB,83.1,1,
+spring-petclinic,OrderByNameAndReachability,Total Resident Set Size,175.29,MB,81.2,1,
+spring-petclinic,WorstCaseOrder,Total Resident Set Size,566.25,MB,262.3,1,
+spring-petclinic,BaselineOrder,Time to First Response,646.24,ms,100.0,100,1.0295
+spring-petclinic,OrderByName,Time to First Response,564.61,ms,87.4,100,1.0375
+spring-petclinic,OrderByNameAndReachability,Time to First Response,556.82,ms,86.2,100,1.0220
+spring-petclinic,WorstCaseOrder,Time to First Response,1387.39,ms,214.7,100,1.0327
+spring-petclinic,BaselineOrder,p99 Latency,5.027,ms,100.0,100,1.0172
+spring-petclinic,OrderByName,p99 Latency,4.823,ms,95.9,100,1.0109
+spring-petclinic,OrderByNameAndReachability,p99 Latency,4.689,ms,93.3,100,1.0114
+spring-petclinic,WorstCaseOrder,p99 Latency,5.795,ms,115.3,100,1.0318
+spring-petclinic,BaselineOrder,Throughput,8414.9,op/s,100.0,100,1.0024
+spring-petclinic,OrderByName,Throughput,9456.8,op/s,112.4,100,1.0022
+spring-petclinic,OrderByNameAndReachability,Throughput,9531.2,op/s,113.3,100,1.0023
+spring-petclinic,WorstCaseOrder,Throughput,6221.0,op/s,73.9,100,1.0024
+spring-petclinic,BaselineOrder,Total Image Build Time,260.0,s,100.0,1,
+spring-petclinic,OrderByName,Total Image Build Time,255.0,s,98.1,1,
+spring-petclinic,OrderByNameAndReachability,Total Image Build Time,258.0,s,99.2,1,
+spring-petclinic,WorstCaseOrder,Total Image Build Time,278.0,s,106.9,1,
+spring-petclinic,BaselineOrder,Method laying-out time,23.200,s,100.0,1,
+spring-petclinic,OrderByName,Method laying-out time,21.000,s,90.5,1,
+spring-petclinic,OrderByNameAndReachability,Method laying-out time,20.000,s,86.2,1,
+spring-petclinic,WorstCaseOrder,Method laying-out time,24.000,s,103.4,1,
+vanilla-hello-world,BaselineOrder,Code-section Resident Set Size,8.71,MB,100.0,1,
+vanilla-hello-world,OrderByName,Code-section Resident Set Size,7.44,MB,85.5,1,
+vanilla-hello-world,OrderByNameAndReachability,Code-section Resident Set Size,7.33,MB,84.2,1,
+vanilla-hello-world,WorstCaseOrder,Code-section Resident Set Size,38.59,MB,443.2,1,
+vanilla-hello-world,BaselineOrder,Total Resident Set Size,37.92,MB,100.0,1,
+vanilla-hello-world,OrderByName,Total Resident Set Size,36.66,MB,96.7,1,
+vanilla-hello-world,OrderByNameAndReachability,Total Resident Set Size,36.54,MB,96.4,1,
+vanilla-hello-world,WorstCaseOrder,Total Resident Set Size,67.79,MB,178.8,1,
+vanilla-hello-world,BaselineOrder,Time to First Response,30.12,ms,100.0,100,1.0151
+vanilla-hello-world,OrderByName,Time to First Response,27.55,ms,91.5,100,1.0181
+vanilla-hello-world,OrderByNameAndReachability,Time to First Response,27.20,ms,90.3,100,1.0150
+vanilla-hello-world,WorstCaseOrder,Time to First Response,74.20,ms,246.4,100,1.0119
+vanilla-hello-world,BaselineOrder,p99 Latency,1.278,ms,100.0,100,1.0372
+vanilla-hello-world,OrderByName,p99 Latency,1.286,ms,100.6,100,1.0324
+vanilla-hello-world,OrderByNameAndReachability,p99 Latency,1.292,ms,101.1,100,1.0261
+vanilla-hello-world,WorstCaseOrder,p99 Latency,1.291,ms,101.0,100,1.0376
+vanilla-hello-world,BaselineOrder,Throughput,18829.6,op/s,100.0,100,1.0035
+vanilla-hello-world,OrderByName,Throughput,19215.3,op/s,102.0,100,1.0038
+vanilla-hello-world,OrderByNameAndReachability,Throughput,19161.9,op/s,101.8,100,1.0026
+vanilla-hello-world,WorstCaseOrder,Throughput,18044.7,op/s,95.8,100,1.0024
+vanilla-hello-world,BaselineOrder,Total Image Build Time,57.5,s,100.0,1,
+vanilla-hello-world,OrderByName,Total Image Build Time,56.5,s,98.3,1,
+vanilla-hello-world,OrderByNameAndReachability,Total Image Build Time,56.5,s,98.3,1,
+vanilla-hello-world,WorstCaseOrder,Total Image Build Time,58.1,s,101.0,1,
+vanilla-hello-world,BaselineOrder,Method laying-out time,1.900,s,100.0,1,
+vanilla-hello-world,OrderByName,Method laying-out time,1.700,s,89.5,1,
+vanilla-hello-world,OrderByNameAndReachability,Method laying-out time,1.700,s,89.5,1,
+vanilla-hello-world,WorstCaseOrder,Method laying-out time,1.700,s,89.5,1,
+vertx-hello-world,BaselineOrder,Code-section Resident Set Size,26.94,MB,100.0,1,
+vertx-hello-world,OrderByName,Code-section Resident Set Size,14.64,MB,54.4,1,
+vertx-hello-world,OrderByNameAndReachability,Code-section Resident Set Size,13.84,MB,51.4,1,
+vertx-hello-world,WorstCaseOrder,Code-section Resident Set Size,95.16,MB,353.3,1,
+vertx-hello-world,BaselineOrder,Total Resident Set Size,78.70,MB,100.0,1,
+vertx-hello-world,OrderByName,Total Resident Set Size,64.58,MB,82.1,1,
+vertx-hello-world,OrderByNameAndReachability,Total Resident Set Size,63.83,MB,81.1,1,
+vertx-hello-world,WorstCaseOrder,Total Resident Set Size,147.45,MB,187.4,1,
+vertx-hello-world,BaselineOrder,Time to First Response,83.10,ms,100.0,100,1.0081
+vertx-hello-world,OrderByName,Time to First Response,60.80,ms,73.2,100,1.0099
+vertx-hello-world,OrderByNameAndReachability,Time to First Response,59.48,ms,71.6,100,1.0113
+vertx-hello-world,WorstCaseOrder,Time to First Response,197.79,ms,238.0,100,1.0056
+vertx-hello-world,BaselineOrder,p99 Latency,1.261,ms,100.0,100,1.0272
+vertx-hello-world,OrderByName,p99 Latency,1.256,ms,99.7,100,1.0285
+vertx-hello-world,OrderByNameAndReachability,p99 Latency,1.246,ms,98.8,100,1.0292
+vertx-hello-world,WorstCaseOrder,p99 Latency,1.274,ms,101.0,100,1.0348
+vertx-hello-world,BaselineOrder,Throughput,23486.1,op/s,100.0,100,1.0039
+vertx-hello-world,OrderByName,Throughput,24647.1,op/s,104.9,100,1.0045
+vertx-hello-world,OrderByNameAndReachability,Throughput,24529.6,op/s,104.4,100,1.0041
+vertx-hello-world,WorstCaseOrder,Throughput,21577.8,op/s,91.9,100,1.0046
+vertx-hello-world,BaselineOrder,Total Image Build Time,131.0,s,100.0,1,
+vertx-hello-world,OrderByName,Total Image Build Time,125.0,s,95.4,1,
+vertx-hello-world,OrderByNameAndReachability,Total Image Build Time,132.0,s,100.8,1,
+vertx-hello-world,WorstCaseOrder,Total Image Build Time,129.0,s,98.5,1,
+vertx-hello-world,BaselineOrder,Method laying-out time,6.000,s,100.0,1,
+vertx-hello-world,OrderByName,Method laying-out time,5.600,s,93.3,1,
+vertx-hello-world,OrderByNameAndReachability,Method laying-out time,5.500,s,91.7,1,
+vertx-hello-world,WorstCaseOrder,Method laying-out time,5.700,s,95.0,1,

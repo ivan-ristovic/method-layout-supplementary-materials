@@ -1,0 +1,23 @@
+{
+  "avg": {
+    "differ": 6,
+    "do not differ": 0,
+    "differ pairs": {
+      "OrderByMethodName vs OrderByMethodNameAndSemantics": 0.03125,
+      "OrderByMethodName vs Random": 0.03125,
+      "OrderByMethodName vs RandomOnePerPage": 0.03125,
+      "OrderByMethodNameAndSemantics vs Random": 0.03125,
+      "OrderByMethodNameAndSemantics vs RandomOnePerPage": 0.03125,
+      "Random vs RandomOnePerPage": 0.03125
+    },
+    "do not differ pairs": {},
+    "p-values": {
+      "OrderByMethodName vs OrderByMethodNameAndSemantics": 0.03125,
+      "OrderByMethodName vs Random": 0.03125,
+      "OrderByMethodName vs RandomOnePerPage": 0.03125,
+      "OrderByMethodNameAndSemantics vs Random": 0.03125,
+      "OrderByMethodNameAndSemantics vs RandomOnePerPage": 0.03125,
+      "Random vs RandomOnePerPage": 0.03125
+    }
+  }
+}

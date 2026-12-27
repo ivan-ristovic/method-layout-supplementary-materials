@@ -1,0 +1,141 @@
+program,layout,metric,value,unit,baseline_percent,observations,run_gsd
+apparat,BaselineOrder,Code-section Resident Set Size,17196,KB,100.0,1,
+apparat,OrderByName,Code-section Resident Set Size,13316,KB,77.4,1,
+apparat,OrderByNameAndReachability,Code-section Resident Set Size,12628,KB,73.4,1,
+apparat,WorstCaseOrder,Code-section Resident Set Size,79964,KB,465.0,1,
+apparat,BaselineOrder,Total Resident Set Size,113536,KB,100.0,1,
+apparat,OrderByName,Total Resident Set Size,116388,KB,102.5,1,
+apparat,OrderByNameAndReachability,Total Resident Set Size,112176,KB,98.8,1,
+apparat,WorstCaseOrder,Total Resident Set Size,174030,KB,153.3,1,
+apparat,BaselineOrder,Execution Time,7547.1,ms,100.0,100,1.0140
+apparat,OrderByName,Execution Time,7539.4,ms,99.9,100,1.0136
+apparat,OrderByNameAndReachability,Execution Time,7556.3,ms,100.1,100,1.0163
+apparat,WorstCaseOrder,Execution Time,7846.1,ms,104.0,100,1.0171
+apparat,BaselineOrder,Total Image Build Time,83.0,s,100.0,1,
+apparat,OrderByName,Total Image Build Time,83.0,s,100.0,1,
+apparat,OrderByNameAndReachability,Total Image Build Time,82.0,s,98.8,1,
+apparat,WorstCaseOrder,Total Image Build Time,88.0,s,106.0,1,
+apparat,BaselineOrder,Method laying-out time,3.600,s,100.0,1,
+apparat,OrderByName,Method laying-out time,3.300,s,91.7,1,
+apparat,OrderByNameAndReachability,Method laying-out time,3.300,s,91.7,1,
+apparat,WorstCaseOrder,Method laying-out time,3.400,s,94.4,1,
+factorie,BaselineOrder,Code-section Resident Set Size,13132,KB,100.0,1,
+factorie,OrderByName,Code-section Resident Set Size,9620,KB,73.3,1,
+factorie,OrderByNameAndReachability,Code-section Resident Set Size,8992,KB,68.5,1,
+factorie,WorstCaseOrder,Code-section Resident Set Size,53776,KB,409.5,1,
+factorie,BaselineOrder,Total Resident Set Size,167816,KB,100.0,1,
+factorie,OrderByName,Total Resident Set Size,163611,KB,97.5,1,
+factorie,OrderByNameAndReachability,Total Resident Set Size,163296,KB,97.3,1,
+factorie,WorstCaseOrder,Total Resident Set Size,201116,KB,119.8,1,
+factorie,BaselineOrder,Execution Time,15213.1,ms,100.0,100,1.0149
+factorie,OrderByName,Execution Time,15298.9,ms,100.6,100,1.0158
+factorie,OrderByNameAndReachability,Execution Time,15260.9,ms,100.3,100,1.0220
+factorie,WorstCaseOrder,Execution Time,18711.4,ms,123.0,100,1.0228
+factorie,BaselineOrder,Total Image Build Time,83.0,s,100.0,1,
+factorie,OrderByName,Total Image Build Time,83.0,s,100.0,1,
+factorie,OrderByNameAndReachability,Total Image Build Time,84.0,s,101.2,1,
+factorie,WorstCaseOrder,Total Image Build Time,87.0,s,104.8,1,
+factorie,BaselineOrder,Method laying-out time,2.600,s,100.0,1,
+factorie,OrderByName,Method laying-out time,2.600,s,100.0,1,
+factorie,OrderByNameAndReachability,Method laying-out time,2.600,s,100.0,1,
+factorie,WorstCaseOrder,Method laying-out time,2.600,s,100.0,1,
+scalac,BaselineOrder,Code-section Resident Set Size,43800,KB,100.0,1,
+scalac,OrderByName,Code-section Resident Set Size,25360,KB,57.9,1,
+scalac,OrderByNameAndReachability,Code-section Resident Set Size,23924,KB,54.6,1,
+scalac,WorstCaseOrder,Code-section Resident Set Size,189740,KB,433.2,1,
+scalac,BaselineOrder,Total Resident Set Size,181072,KB,100.0,1,
+scalac,OrderByName,Total Resident Set Size,160528,KB,88.7,1,
+scalac,OrderByNameAndReachability,Total Resident Set Size,158988,KB,87.8,1,
+scalac,WorstCaseOrder,Total Resident Set Size,326896,KB,180.5,1,
+scalac,BaselineOrder,Execution Time,1357.3,ms,100.0,100,1.0035
+scalac,OrderByName,Execution Time,1298.5,ms,95.7,100,1.0051
+scalac,OrderByNameAndReachability,Execution Time,1303.4,ms,96.0,100,1.0040
+scalac,WorstCaseOrder,Execution Time,1977.5,ms,145.7,100,1.0603
+scalac,BaselineOrder,Total Image Build Time,180.0,s,100.0,1,
+scalac,OrderByName,Total Image Build Time,177.0,s,98.3,1,
+scalac,OrderByNameAndReachability,Total Image Build Time,178.0,s,98.9,1,
+scalac,WorstCaseOrder,Total Image Build Time,186.0,s,103.3,1,
+scalac,BaselineOrder,Method laying-out time,9.000,s,100.0,1,
+scalac,OrderByName,Method laying-out time,8.500,s,94.4,1,
+scalac,OrderByNameAndReachability,Method laying-out time,8.600,s,95.6,1,
+scalac,WorstCaseOrder,Method laying-out time,9.200,s,102.2,1,
+scaladoc,BaselineOrder,Code-section Resident Set Size,39384,KB,100.0,1,
+scaladoc,OrderByName,Code-section Resident Set Size,21208,KB,53.8,1,
+scaladoc,OrderByNameAndReachability,Code-section Resident Set Size,19788,KB,50.2,1,
+scaladoc,WorstCaseOrder,Code-section Resident Set Size,168348,KB,427.5,1,
+scaladoc,BaselineOrder,Total Resident Set Size,169473,KB,100.0,1,
+scaladoc,OrderByName,Total Resident Set Size,149860,KB,88.4,1,
+scaladoc,OrderByNameAndReachability,Total Resident Set Size,144812,KB,85.4,1,
+scaladoc,WorstCaseOrder,Total Resident Set Size,297484,KB,175.5,1,
+scaladoc,BaselineOrder,Execution Time,1357.7,ms,100.0,100,1.0044
+scaladoc,OrderByName,Execution Time,1330.1,ms,98.0,100,1.0052
+scaladoc,OrderByNameAndReachability,Execution Time,1347.6,ms,99.3,100,1.0055
+scaladoc,WorstCaseOrder,Execution Time,1757.6,ms,129.5,100,1.0959
+scaladoc,BaselineOrder,Total Image Build Time,165.0,s,100.0,1,
+scaladoc,OrderByName,Total Image Build Time,163.0,s,98.8,1,
+scaladoc,OrderByNameAndReachability,Total Image Build Time,164.0,s,99.4,1,
+scaladoc,WorstCaseOrder,Total Image Build Time,171.0,s,103.6,1,
+scaladoc,BaselineOrder,Method laying-out time,8.100,s,100.0,1,
+scaladoc,OrderByName,Method laying-out time,7.400,s,91.4,1,
+scaladoc,OrderByNameAndReachability,Method laying-out time,7.800,s,96.3,1,
+scaladoc,WorstCaseOrder,Method laying-out time,8.000,s,98.8,1,
+scalap,BaselineOrder,Code-section Resident Set Size,14228,KB,100.0,1,
+scalap,OrderByName,Code-section Resident Set Size,11012,KB,77.4,1,
+scalap,OrderByNameAndReachability,Code-section Resident Set Size,10344,KB,72.7,1,
+scalap,WorstCaseOrder,Code-section Resident Set Size,60528,KB,425.4,1,
+scalap,BaselineOrder,Total Resident Set Size,76468,KB,100.0,1,
+scalap,OrderByName,Total Resident Set Size,72772,KB,95.2,1,
+scalap,OrderByNameAndReachability,Total Resident Set Size,72092,KB,94.3,1,
+scalap,WorstCaseOrder,Total Resident Set Size,123544,KB,161.6,1,
+scalap,BaselineOrder,Execution Time,86.2,ms,100.0,100,1.0145
+scalap,OrderByName,Execution Time,85.5,ms,99.3,100,1.0147
+scalap,OrderByNameAndReachability,Execution Time,85.2,ms,98.8,100,1.0140
+scalap,WorstCaseOrder,Execution Time,94.2,ms,109.3,100,1.0148
+scalap,BaselineOrder,Total Image Build Time,87.0,s,100.0,1,
+scalap,OrderByName,Total Image Build Time,88.0,s,101.1,1,
+scalap,OrderByNameAndReachability,Total Image Build Time,88.0,s,101.1,1,
+scalap,WorstCaseOrder,Total Image Build Time,89.0,s,102.3,1,
+scalap,BaselineOrder,Method laying-out time,3.000,s,100.0,1,
+scalap,OrderByName,Method laying-out time,2.700,s,90.0,1,
+scalap,OrderByNameAndReachability,Method laying-out time,2.700,s,90.0,1,
+scalap,WorstCaseOrder,Method laying-out time,2.900,s,96.7,1,
+scalaxb,BaselineOrder,Code-section Resident Set Size,17140,KB,100.0,1,
+scalaxb,OrderByName,Code-section Resident Set Size,12476,KB,72.8,1,
+scalaxb,OrderByNameAndReachability,Code-section Resident Set Size,11680,KB,68.1,1,
+scalaxb,WorstCaseOrder,Code-section Resident Set Size,72416,KB,422.5,1,
+scalaxb,BaselineOrder,Total Resident Set Size,82332,KB,100.0,1,
+scalaxb,OrderByName,Total Resident Set Size,77800,KB,94.5,1,
+scalaxb,OrderByNameAndReachability,Total Resident Set Size,76191,KB,92.5,1,
+scalaxb,WorstCaseOrder,Total Resident Set Size,137876,KB,167.5,1,
+scalaxb,BaselineOrder,Execution Time,350.6,ms,100.0,100,1.0209
+scalaxb,OrderByName,Execution Time,346.3,ms,98.8,100,1.0094
+scalaxb,OrderByNameAndReachability,Execution Time,347.0,ms,99.0,100,1.0083
+scalaxb,WorstCaseOrder,Execution Time,369.8,ms,105.5,100,1.0100
+scalaxb,BaselineOrder,Total Image Build Time,94.0,s,100.0,1,
+scalaxb,OrderByName,Total Image Build Time,95.0,s,101.1,1,
+scalaxb,OrderByNameAndReachability,Total Image Build Time,95.0,s,101.1,1,
+scalaxb,WorstCaseOrder,Total Image Build Time,100.0,s,106.4,1,
+scalaxb,BaselineOrder,Method laying-out time,3.500,s,100.0,1,
+scalaxb,OrderByName,Method laying-out time,3.300,s,94.3,1,
+scalaxb,OrderByNameAndReachability,Method laying-out time,3.400,s,97.1,1,
+scalaxb,WorstCaseOrder,Method laying-out time,3.400,s,97.1,1,
+tmt,BaselineOrder,Code-section Resident Set Size,15616,KB,100.0,1,
+tmt,OrderByName,Code-section Resident Set Size,11576,KB,74.1,1,
+tmt,OrderByNameAndReachability,Code-section Resident Set Size,10980,KB,70.3,1,
+tmt,WorstCaseOrder,Code-section Resident Set Size,66384,KB,425.1,1,
+tmt,BaselineOrder,Total Resident Set Size,154744,KB,100.0,1,
+tmt,OrderByName,Total Resident Set Size,150356,KB,97.2,1,
+tmt,OrderByNameAndReachability,Total Resident Set Size,149832,KB,96.8,1,
+tmt,WorstCaseOrder,Total Resident Set Size,205604,KB,132.9,1,
+tmt,BaselineOrder,Execution Time,4572.1,ms,100.0,100,1.0034
+tmt,OrderByName,Execution Time,4514.6,ms,98.7,100,1.0044
+tmt,OrderByNameAndReachability,Execution Time,4632.4,ms,101.3,100,1.0044
+tmt,WorstCaseOrder,Execution Time,5043.1,ms,110.3,100,1.0052
+tmt,BaselineOrder,Total Image Build Time,75.0,s,100.0,1,
+tmt,OrderByName,Total Image Build Time,75.0,s,100.0,1,
+tmt,OrderByNameAndReachability,Total Image Build Time,75.0,s,100.0,1,
+tmt,WorstCaseOrder,Total Image Build Time,77.0,s,102.7,1,
+tmt,BaselineOrder,Method laying-out time,3.300,s,100.0,1,
+tmt,OrderByName,Method laying-out time,3.100,s,93.9,1,
+tmt,OrderByNameAndReachability,Method laying-out time,3.100,s,93.9,1,
+tmt,WorstCaseOrder,Method laying-out time,3.200,s,97.0,1,

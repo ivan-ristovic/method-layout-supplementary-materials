@@ -1,0 +1,742 @@
+{
+  "latency": [
+    {
+      "OrderByMethodName": [
+        {
+          "barista-native-image:helidon-hello-world": {
+            "avg": 1.2817,
+            "median": 1.295,
+            "stdev(%)": 3.1051621273025574,
+            "RMAD(%)": 1.9305019305019409
+          }
+        },
+        {
+          "barista-native-image:micronaut-hello-world": {
+            "avg": 1.1606999999999998,
+            "median": 1.16,
+            "stdev(%)": 0.22092909449146467,
+            "RMAD(%)": 0.0
+          }
+        },
+        {
+          "barista-native-image:micronaut-shopcart": {
+            "avg": 1.3513000000000002,
+            "median": 1.35,
+            "stdev(%)": 0.3268298862746163,
+            "RMAD(%)": 0.0
+          }
+        },
+        {
+          "barista-native-image:micronaut-similarity": {
+            "avg": 204.0044,
+            "median": 204.03,
+            "stdev(%)": 0.10017341410234473,
+            "RMAD(%)": 0.0637161201784029
+          }
+        },
+        {
+          "barista-native-image:play-scala-hello-world": {
+            "avg": 1.5908,
+            "median": 1.6,
+            "stdev(%)": 1.483489402659088,
+            "RMAD(%)": 1.250000000000001
+          }
+        },
+        {
+          "barista-native-image:quarkus-hello-world": {
+            "avg": 2491.0,
+            "median": 2500.0,
+            "stdev(%)": 3.8952911946987423,
+            "RMAD(%)": 2.4
+          }
+        },
+        {
+          "barista-native-image:quarkus-tika": {
+            "avg": 7.4751,
+            "median": 7.535,
+            "stdev(%)": 5.58355544661348,
+            "RMAD(%)": 3.9150630391506294
+          }
+        },
+        {
+          "barista-native-image:spring-hello-world": {
+            "avg": 1.2001,
+            "median": 1.2,
+            "stdev(%)": 0.08332638946754445,
+            "RMAD(%)": 0.0
+          }
+        },
+        {
+          "barista-native-image:spring-petclinic": {
+            "avg": 4.8229,
+            "median": 4.82,
+            "stdev(%)": 1.08133250912693,
+            "RMAD(%)": 0.6224066390041361
+          }
+        },
+        {
+          "barista-native-image:vanilla-hello-world": {
+            "avg": 1.2864,
+            "median": 1.3,
+            "stdev(%)": 3.1397712817685592,
+            "RMAD(%)": 1.5384615384615399
+          }
+        },
+        {
+          "barista-native-image:vertx-hello-world": {
+            "avg": 1.2564,
+            "median": 1.26,
+            "stdev(%)": 2.78836589847238,
+            "RMAD(%)": 1.5873015873015888
+          }
+        }
+      ]
+    },
+    {
+      "OrderByMethodNameAndSemantics": [
+        {
+          "barista-native-image:helidon-hello-world": {
+            "avg": 1.2821,
+            "median": 1.29,
+            "stdev(%)": 2.9979321695568766,
+            "RMAD(%)": 2.325581395348839
+          }
+        },
+        {
+          "barista-native-image:micronaut-hello-world": {
+            "avg": 1.1604999999999999,
+            "median": 1.16,
+            "stdev(%)": 0.18874874067866482,
+            "RMAD(%)": 0.0
+          }
+        },
+        {
+          "barista-native-image:micronaut-shopcart": {
+            "avg": 1.3518000000000001,
+            "median": 1.35,
+            "stdev(%)": 0.35469583552019973,
+            "RMAD(%)": 0.0
+          }
+        },
+        {
+          "barista-native-image:micronaut-similarity": {
+            "avg": 203.2967,
+            "median": 203.26,
+            "stdev(%)": 0.07800103686363868,
+            "RMAD(%)": 0.0639574928662774
+          }
+        },
+        {
+          "barista-native-image:play-scala-hello-world": {
+            "avg": 1.5855000000000001,
+            "median": 1.6,
+            "stdev(%)": 1.563996019643397,
+            "RMAD(%)": 0.6250000000000006
+          }
+        },
+        {
+          "barista-native-image:quarkus-hello-world": {
+            "avg": 2666.3,
+            "median": 2670.0,
+            "stdev(%)": 2.6346289137822305,
+            "RMAD(%)": 1.8726591760299625
+          }
+        },
+        {
+          "barista-native-image:quarkus-tika": {
+            "avg": 7.4898,
+            "median": 7.495,
+            "stdev(%)": 5.320767834200252,
+            "RMAD(%)": 3.8025350233489013
+          }
+        },
+        {
+          "barista-native-image:spring-hello-world": {
+            "avg": 1.2,
+            "median": 1.2,
+            "stdev(%)": 0.0,
+            "RMAD(%)": 0.0
+          }
+        },
+        {
+          "barista-native-image:spring-petclinic": {
+            "avg": 4.6891,
+            "median": 4.68,
+            "stdev(%)": 1.1305409576020875,
+            "RMAD(%)": 0.8547008547008556
+          }
+        },
+        {
+          "barista-native-image:vanilla-hello-world": {
+            "avg": 1.2916,
+            "median": 1.3,
+            "stdev(%)": 2.5327513142150058,
+            "RMAD(%)": 1.5384615384615399
+          }
+        },
+        {
+          "barista-native-image:vertx-hello-world": {
+            "avg": 1.246,
+            "median": 1.25,
+            "stdev(%)": 2.8631864687507074,
+            "RMAD(%)": 2.400000000000002
+          }
+        }
+      ]
+    },
+    {
+      "Random": [
+        {
+          "barista-native-image:helidon-hello-world": {
+            "avg": 1.2757,
+            "median": 1.28,
+            "stdev(%)": 3.434542752211618,
+            "RMAD(%)": 2.343750000000002
+          }
+        },
+        {
+          "barista-native-image:micronaut-hello-world": {
+            "avg": 1.1618,
+            "median": 1.16,
+            "stdev(%)": 0.3323488721512906,
+            "RMAD(%)": 0.0
+          }
+        },
+        {
+          "barista-native-image:micronaut-shopcart": {
+            "avg": 1.3643,
+            "median": 1.36,
+            "stdev(%)": 0.36470706732847863,
+            "RMAD(%)": 0.0
+          }
+        },
+        {
+          "barista-native-image:micronaut-similarity": {
+            "avg": 206.21710000000002,
+            "median": 206.21,
+            "stdev(%)": 0.07369201665988998,
+            "RMAD(%)": 0.06304252946025675
+          }
+        },
+        {
+          "barista-native-image:play-scala-hello-world": {
+            "avg": 1.5967,
+            "median": 1.61,
+            "stdev(%)": 1.460140371094177,
+            "RMAD(%)": 0.6211180124223608
+          }
+        },
+        {
+          "barista-native-image:quarkus-hello-world": {
+            "avg": 4828.1,
+            "median": 4850.0,
+            "stdev(%)": 2.6029181114221127,
+            "RMAD(%)": 1.8556701030927836
+          }
+        },
+        {
+          "barista-native-image:quarkus-tika": {
+            "avg": 7.5402,
+            "median": 7.53,
+            "stdev(%)": 5.001364011184148,
+            "RMAD(%)": 2.855245683930941
+          }
+        },
+        {
+          "barista-native-image:spring-hello-world": {
+            "avg": 1.2103,
+            "median": 1.21,
+            "stdev(%)": 0.14165629017414313,
+            "RMAD(%)": 0.0
+          }
+        },
+        {
+          "barista-native-image:spring-petclinic": {
+            "avg": 5.0268,
+            "median": 5.03,
+            "stdev(%)": 1.7025995236299274,
+            "RMAD(%)": 0.9940357852882667
+          }
+        },
+        {
+          "barista-native-image:vanilla-hello-world": {
+            "avg": 1.2781,
+            "median": 1.29,
+            "stdev(%)": 3.611569770670997,
+            "RMAD(%)": 2.325581395348839
+          }
+        },
+        {
+          "barista-native-image:vertx-hello-world": {
+            "avg": 1.2606,
+            "median": 1.27,
+            "stdev(%)": 2.660587281845741,
+            "RMAD(%)": 1.5748031496063006
+          }
+        }
+      ]
+    },
+    {
+      "RandomOnePerPage": [
+        {
+          "barista-native-image:helidon-hello-world": {
+            "avg": 1.2815,
+            "median": 1.29,
+            "stdev(%)": 3.2457179720512572,
+            "RMAD(%)": 2.325581395348839
+          }
+        },
+        {
+          "barista-native-image:micronaut-hello-world": {
+            "avg": 1.17,
+            "median": 1.17,
+            "stdev(%)": 0.0,
+            "RMAD(%)": 0.0
+          }
+        },
+        {
+          "barista-native-image:micronaut-shopcart": {
+            "avg": 1.3787,
+            "median": 1.38,
+            "stdev(%)": 0.3365149415003496,
+            "RMAD(%)": 0.0
+          }
+        },
+        {
+          "barista-native-image:micronaut-similarity": {
+            "avg": 211.5396,
+            "median": 211.33,
+            "stdev(%)": 0.2816477809574871,
+            "RMAD(%)": 0.11829839587375195
+          }
+        },
+        {
+          "barista-native-image:play-scala-hello-world": {
+            "avg": 1.6218,
+            "median": 1.62,
+            "stdev(%)": 1.5214487184396632,
+            "RMAD(%)": 1.234567901234569
+          }
+        },
+        {
+          "barista-native-image:quarkus-hello-world": {
+            "avg": 6586.7,
+            "median": 6580.0,
+            "stdev(%)": 1.63630974398923,
+            "RMAD(%)": 1.0638297872340425
+          }
+        },
+        {
+          "barista-native-image:quarkus-tika": {
+            "avg": 8.7986,
+            "median": 8.75,
+            "stdev(%)": 4.593034614940896,
+            "RMAD(%)": 2.6285714285714334
+          }
+        },
+        {
+          "barista-native-image:spring-hello-world": {
+            "avg": 1.2436,
+            "median": 1.24,
+            "stdev(%)": 0.9799850182189415,
+            "RMAD(%)": 0.8064516129032265
+          }
+        },
+        {
+          "barista-native-image:spring-petclinic": {
+            "avg": 5.7947,
+            "median": 5.725,
+            "stdev(%)": 3.3124441182887003,
+            "RMAD(%)": 1.0480349344978175
+          }
+        },
+        {
+          "barista-native-image:vanilla-hello-world": {
+            "avg": 1.2907,
+            "median": 1.31,
+            "stdev(%)": 3.621063617279944,
+            "RMAD(%)": 1.5267175572519096
+          }
+        },
+        {
+          "barista-native-image:vertx-hello-world": {
+            "avg": 1.2735,
+            "median": 1.3,
+            "stdev(%)": 3.369356827711764,
+            "RMAD(%)": 0.7692307692307699
+          }
+        }
+      ]
+    }
+  ],
+  "throughput": [
+    {
+      "OrderByMethodName": [
+        {
+          "barista-native-image:helidon-hello-world": {
+            "avg": 19305.0406,
+            "median": 19304.9,
+            "stdev(%)": 0.42515845202173125,
+            "RMAD(%)": 0.29476972167687393
+          }
+        },
+        {
+          "barista-native-image:micronaut-hello-world": {
+            "avg": 16126.1504,
+            "median": 16129.015,
+            "stdev(%)": 0.26988811180810834,
+            "RMAD(%)": 0.19065020399571828
+          }
+        },
+        {
+          "barista-native-image:micronaut-shopcart": {
+            "avg": 88794.8185,
+            "median": 88895.385,
+            "stdev(%)": 0.354398957488957,
+            "RMAD(%)": 0.0756225984059868
+          }
+        },
+        {
+          "barista-native-image:micronaut-similarity": {
+            "avg": 5.0055,
+            "median": 5.01,
+            "stdev(%)": 0.14856858899825776,
+            "RMAD(%)": 0.0
+          }
+        },
+        {
+          "barista-native-image:play-scala-hello-world": {
+            "avg": 5093.1063,
+            "median": 5092.32,
+            "stdev(%)": 0.132867354821943,
+            "RMAD(%)": 0.11330788324377744
+          }
+        },
+        {
+          "barista-native-image:quarkus-hello-world": {
+            "avg": 11426.4804,
+            "median": 11429.425,
+            "stdev(%)": 0.20680139608329734,
+            "RMAD(%)": 0.12975280908707865
+          }
+        },
+        {
+          "barista-native-image:quarkus-tika": {
+            "avg": 4104.2317,
+            "median": 4104.42,
+            "stdev(%)": 0.08140660723856431,
+            "RMAD(%)": 0.05104253463339034
+          }
+        },
+        {
+          "barista-native-image:spring-hello-world": {
+            "avg": 12860.4596,
+            "median": 12962.16,
+            "stdev(%)": 1.710830793802396,
+            "RMAD(%)": 0.2023582489338163
+          }
+        },
+        {
+          "barista-native-image:spring-petclinic": {
+            "avg": 9456.751,
+            "median": 9458.775000000001,
+            "stdev(%)": 0.22192376303043906,
+            "RMAD(%)": 0.14584340995529718
+          }
+        },
+        {
+          "barista-native-image:vanilla-hello-world": {
+            "avg": 19215.2878,
+            "median": 19215.275,
+            "stdev(%)": 0.38233538198891986,
+            "RMAD(%)": 0.3016090063764276
+          }
+        },
+        {
+          "barista-native-image:vertx-hello-world": {
+            "avg": 24647.0988,
+            "median": 24653.525,
+            "stdev(%)": 0.44572860307915235,
+            "RMAD(%)": 0.2823734131326039
+          }
+        }
+      ]
+    },
+    {
+      "OrderByMethodNameAndSemantics": [
+        {
+          "barista-native-image:helidon-hello-world": {
+            "avg": 19182.898,
+            "median": 19175.875,
+            "stdev(%)": 0.2857977331644719,
+            "RMAD(%)": 0.1651815106220764
+          }
+        },
+        {
+          "barista-native-image:micronaut-hello-world": {
+            "avg": 16096.5969,
+            "median": 16098.96,
+            "stdev(%)": 0.32481929459495235,
+            "RMAD(%)": 0.1693898239389404
+          }
+        },
+        {
+          "barista-native-image:micronaut-shopcart": {
+            "avg": 88476.1683,
+            "median": 88576.78,
+            "stdev(%)": 0.36407098367930113,
+            "RMAD(%)": 0.0767243966195194
+          }
+        },
+        {
+          "barista-native-image:micronaut-similarity": {
+            "avg": 5.0028,
+            "median": 5.0,
+            "stdev(%)": 0.1208046002099929,
+            "RMAD(%)": 0.0
+          }
+        },
+        {
+          "barista-native-image:play-scala-hello-world": {
+            "avg": 5121.0427,
+            "median": 5120.49,
+            "stdev(%)": 0.12338492997024358,
+            "RMAD(%)": 0.09686572964696809
+          }
+        },
+        {
+          "barista-native-image:quarkus-hello-world": {
+            "avg": 11483.3362,
+            "median": 11482.369999999999,
+            "stdev(%)": 0.2194679849582536,
+            "RMAD(%)": 0.16220518934680656
+          }
+        },
+        {
+          "barista-native-image:quarkus-tika": {
+            "avg": 4063.3242,
+            "median": 4063.835,
+            "stdev(%)": 0.09180511579194188,
+            "RMAD(%)": 0.062256464644848346
+          }
+        },
+        {
+          "barista-native-image:spring-hello-world": {
+            "avg": 13109.9309,
+            "median": 13227.015,
+            "stdev(%)": 1.8142362783757067,
+            "RMAD(%)": 0.1580099516028412
+          }
+        },
+        {
+          "barista-native-image:spring-petclinic": {
+            "avg": 9531.1967,
+            "median": 9536.415,
+            "stdev(%)": 0.22884381473265786,
+            "RMAD(%)": 0.16389806861383557
+          }
+        },
+        {
+          "barista-native-image:vanilla-hello-world": {
+            "avg": 19161.8877,
+            "median": 19161.86,
+            "stdev(%)": 0.25925656416414317,
+            "RMAD(%)": 0.17553097663796843
+          }
+        },
+        {
+          "barista-native-image:vertx-hello-world": {
+            "avg": 24529.6383,
+            "median": 24533.4,
+            "stdev(%)": 0.40728026110411886,
+            "RMAD(%)": 0.29983614174962014
+          }
+        }
+      ]
+    },
+    {
+      "Random": [
+        {
+          "barista-native-image:helidon-hello-world": {
+            "avg": 18994.3565,
+            "median": 19002.64,
+            "stdev(%)": 0.298615021060984,
+            "RMAD(%)": 0.18881586979492956
+          }
+        },
+        {
+          "barista-native-image:micronaut-hello-world": {
+            "avg": 15153.0708,
+            "median": 15157.865000000002,
+            "stdev(%)": 0.3073869290108655,
+            "RMAD(%)": 0.23195878839137207
+          }
+        },
+        {
+          "barista-native-image:micronaut-shopcart": {
+            "avg": 80895.9001,
+            "median": 81005.33,
+            "stdev(%)": 0.37464512072708045,
+            "RMAD(%)": 0.0694275302625123
+          }
+        },
+        {
+          "barista-native-image:micronaut-similarity": {
+            "avg": 5.056699999999999,
+            "median": 5.06,
+            "stdev(%)": 0.1015590546641608,
+            "RMAD(%)": 0.0
+          }
+        },
+        {
+          "barista-native-image:play-scala-hello-world": {
+            "avg": 4789.5064,
+            "median": 4789.139999999999,
+            "stdev(%)": 0.08081069177128125,
+            "RMAD(%)": 0.052305841967453644
+          }
+        },
+        {
+          "barista-native-image:quarkus-hello-world": {
+            "avg": 11378.4105,
+            "median": 11377.080000000002,
+            "stdev(%)": 0.26498698920512764,
+            "RMAD(%)": 0.20879698481510128
+          }
+        },
+        {
+          "barista-native-image:quarkus-tika": {
+            "avg": 4022.3247,
+            "median": 4023.17,
+            "stdev(%)": 0.10034987722065883,
+            "RMAD(%)": 0.04909064245358533
+          }
+        },
+        {
+          "barista-native-image:spring-hello-world": {
+            "avg": 11994.4172,
+            "median": 11996.064999999999,
+            "stdev(%)": 0.12904975797359755,
+            "RMAD(%)": 0.08336066868594752
+          }
+        },
+        {
+          "barista-native-image:spring-petclinic": {
+            "avg": 8414.9194,
+            "median": 8415.535,
+            "stdev(%)": 0.24350067179844997,
+            "RMAD(%)": 0.20384919081198932
+          }
+        },
+        {
+          "barista-native-image:vanilla-hello-world": {
+            "avg": 18829.6353,
+            "median": 18814.055,
+            "stdev(%)": 0.3506032600293323,
+            "RMAD(%)": 0.2593539776512829
+          }
+        },
+        {
+          "barista-native-image:vertx-hello-world": {
+            "avg": 23486.1474,
+            "median": 23484.144999999997,
+            "stdev(%)": 0.3881031199183759,
+            "RMAD(%)": 0.2645188913626654
+          }
+        }
+      ]
+    },
+    {
+      "RandomOnePerPage": [
+        {
+          "barista-native-image:helidon-hello-world": {
+            "avg": 18105.5701,
+            "median": 18100.745,
+            "stdev(%)": 0.36812743649066165,
+            "RMAD(%)": 0.20355515753632986
+          }
+        },
+        {
+          "barista-native-image:micronaut-hello-world": {
+            "avg": 14142.8403,
+            "median": 14151.5,
+            "stdev(%)": 0.3114056081093253,
+            "RMAD(%)": 0.19747023283750634
+          }
+        },
+        {
+          "barista-native-image:micronaut-shopcart": {
+            "avg": 74818.7594,
+            "median": 74876.78,
+            "stdev(%)": 0.28366952572270526,
+            "RMAD(%)": 0.07351411211860107
+          }
+        },
+        {
+          "barista-native-image:micronaut-similarity": {
+            "avg": 4.819,
+            "median": 4.81,
+            "stdev(%)": 0.20751193193609113,
+            "RMAD(%)": 0.0
+          }
+        },
+        {
+          "barista-native-image:play-scala-hello-world": {
+            "avg": 4535.595,
+            "median": 4535.1,
+            "stdev(%)": 0.13158594197915127,
+            "RMAD(%)": 0.0980132742387194
+          }
+        },
+        {
+          "barista-native-image:quarkus-hello-world": {
+            "avg": 10784.5728,
+            "median": 10785.565,
+            "stdev(%)": 0.2270404215369651,
+            "RMAD(%)": 0.14663116860359665
+          }
+        },
+        {
+          "barista-native-image:quarkus-tika": {
+            "avg": 3475.0893,
+            "median": 3475.14,
+            "stdev(%)": 0.12958216532559902,
+            "RMAD(%)": 0.0909315883676587
+          }
+        },
+        {
+          "barista-native-image:spring-hello-world": {
+            "avg": 10746.279,
+            "median": 10746.935,
+            "stdev(%)": 0.23179440072814272,
+            "RMAD(%)": 0.16316279944002504
+          }
+        },
+        {
+          "barista-native-image:spring-petclinic": {
+            "avg": 6220.9991,
+            "median": 6223.635,
+            "stdev(%)": 0.23693600952792354,
+            "RMAD(%)": 0.1908048913536937
+          }
+        },
+        {
+          "barista-native-image:vanilla-hello-world": {
+            "avg": 18044.683,
+            "median": 18040.58,
+            "stdev(%)": 0.237351656478963,
+            "RMAD(%)": 0.20129618892519258
+          }
+        },
+        {
+          "barista-native-image:vertx-hello-world": {
+            "avg": 21577.7691,
+            "median": 21564.145,
+            "stdev(%)": 0.46429730560804044,
+            "RMAD(%)": 0.31927999000192386
+          }
+        }
+      ]
+    }
+  ]
+}

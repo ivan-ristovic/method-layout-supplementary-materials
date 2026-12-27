@@ -1,0 +1,276 @@
+{
+  "time": [
+    {
+      "OrderByMethodName": [
+        {
+          "renaissance-native-image:finagle-http": {
+            "avg": 7204.71031,
+            "median": 7204.174000000001,
+            "stdev(%)": 0.1715495337265982,
+            "RMAD(%)": 0.0747344525548663
+          }
+        },
+        {
+          "renaissance-native-image:fj-kmeans": {
+            "avg": 4849.30218,
+            "median": 4849.709,
+            "stdev(%)": 0.45795810714750895,
+            "RMAD(%)": 0.32255543580037543
+          }
+        },
+        {
+          "renaissance-native-image:mnemonics": {
+            "avg": 6434.83016,
+            "median": 6455.6865,
+            "stdev(%)": 1.5091266789855673,
+            "RMAD(%)": 0.755922704734813
+          }
+        },
+        {
+          "renaissance-native-image:par-mnemonics": {
+            "avg": 5297.42258,
+            "median": 5303.6965,
+            "stdev(%)": 2.389970007773405,
+            "RMAD(%)": 1.3005080513185456
+          }
+        },
+        {
+          "renaissance-native-image:rx-scrabble": {
+            "avg": 158.23,
+            "median": 157.571,
+            "stdev(%)": 1.668955454990154,
+            "RMAD(%)": 0.4344073465295009
+          }
+        },
+        {
+          "renaissance-native-image:scala-doku": {
+            "avg": 3026.53664,
+            "median": 3030.3140000000003,
+            "stdev(%)": 0.4301464745205167,
+            "RMAD(%)": 0.1951777934563906
+          }
+        },
+        {
+          "renaissance-native-image:scala-kmeans": {
+            "avg": 295.42524,
+            "median": 296.2795,
+            "stdev(%)": 1.1993373635091136,
+            "RMAD(%)": 0.37751515039009165
+          }
+        },
+        {
+          "renaissance-native-image:scala-stm-bench7": {
+            "avg": 2024.78474,
+            "median": 2009.0529999999999,
+            "stdev(%)": 4.1804956494890915,
+            "RMAD(%)": 0.53637211163668
+          }
+        }
+      ]
+    },
+    {
+      "OrderByMethodNameAndSemantics": [
+        {
+          "renaissance-native-image:finagle-http": {
+            "avg": 7167.35844,
+            "median": 7168.4275,
+            "stdev(%)": 0.16725255146339527,
+            "RMAD(%)": 0.07012695601650493
+          }
+        },
+        {
+          "renaissance-native-image:fj-kmeans": {
+            "avg": 4839.28457,
+            "median": 4839.9405,
+            "stdev(%)": 0.4909614745391273,
+            "RMAD(%)": 0.29503461871069786
+          }
+        },
+        {
+          "renaissance-native-image:mnemonics": {
+            "avg": 6631.60603,
+            "median": 6631.4645,
+            "stdev(%)": 1.0294864901904952,
+            "RMAD(%)": 0.5773913137889876
+          }
+        },
+        {
+          "renaissance-native-image:par-mnemonics": {
+            "avg": 5293.4103,
+            "median": 5296.3355,
+            "stdev(%)": 2.227252956261523,
+            "RMAD(%)": 1.1813639827008686
+          }
+        },
+        {
+          "renaissance-native-image:rx-scrabble": {
+            "avg": 141.37062,
+            "median": 140.7825,
+            "stdev(%)": 1.6678849109830574,
+            "RMAD(%)": 0.45424679914052696
+          }
+        },
+        {
+          "renaissance-native-image:scala-doku": {
+            "avg": 3026.90958,
+            "median": 3028.8215,
+            "stdev(%)": 0.5191529321276691,
+            "RMAD(%)": 0.33813481580211513
+          }
+        },
+        {
+          "renaissance-native-image:scala-kmeans": {
+            "avg": 297.07585,
+            "median": 297.687,
+            "stdev(%)": 1.288363149911146,
+            "RMAD(%)": 0.4420750654210639
+          }
+        },
+        {
+          "renaissance-native-image:scala-stm-bench7": {
+            "avg": 2038.14154,
+            "median": 2023.6485,
+            "stdev(%)": 3.808268511632909,
+            "RMAD(%)": 0.6294077256994028
+          }
+        }
+      ]
+    },
+    {
+      "Random": [
+        {
+          "renaissance-native-image:finagle-http": {
+            "avg": 8028.23852,
+            "median": 8031.09,
+            "stdev(%)": 0.2552413737658258,
+            "RMAD(%)": 0.0756933367699799
+          }
+        },
+        {
+          "renaissance-native-image:fj-kmeans": {
+            "avg": 4849.88771,
+            "median": 4852.021500000001,
+            "stdev(%)": 0.5237531201817721,
+            "RMAD(%)": 0.30825296219319487
+          }
+        },
+        {
+          "renaissance-native-image:mnemonics": {
+            "avg": 6463.59549,
+            "median": 6456.6035,
+            "stdev(%)": 1.7609108368483,
+            "RMAD(%)": 0.7987713664003058
+          }
+        },
+        {
+          "renaissance-native-image:par-mnemonics": {
+            "avg": 5280.09394,
+            "median": 5280.1965,
+            "stdev(%)": 2.26163017249767,
+            "RMAD(%)": 1.186840300356238
+          }
+        },
+        {
+          "renaissance-native-image:rx-scrabble": {
+            "avg": 145.92779,
+            "median": 145.2905,
+            "stdev(%)": 1.4180348459999161,
+            "RMAD(%)": 0.312821554058944
+          }
+        },
+        {
+          "renaissance-native-image:scala-doku": {
+            "avg": 3078.47632,
+            "median": 3084.167,
+            "stdev(%)": 0.4488798718948296,
+            "RMAD(%)": 0.20845174726271593
+          }
+        },
+        {
+          "renaissance-native-image:scala-kmeans": {
+            "avg": 294.52979,
+            "median": 295.1005,
+            "stdev(%)": 1.2757351776875752,
+            "RMAD(%)": 0.3861396371744535
+          }
+        },
+        {
+          "renaissance-native-image:scala-stm-bench7": {
+            "avg": 2023.34457,
+            "median": 2006.7075,
+            "stdev(%)": 4.250806754191433,
+            "RMAD(%)": 0.6051704097383404
+          }
+        }
+      ]
+    },
+    {
+      "RandomOnePerPage": [
+        {
+          "renaissance-native-image:finagle-http": {
+            "avg": 9198.11075,
+            "median": 9200.087500000001,
+            "stdev(%)": 0.24209243299772037,
+            "RMAD(%)": 0.11395543792382819
+          }
+        },
+        {
+          "renaissance-native-image:fj-kmeans": {
+            "avg": 4764.46745,
+            "median": 4768.987499999999,
+            "stdev(%)": 1.3920384782887545,
+            "RMAD(%)": 0.8928310254535105
+          }
+        },
+        {
+          "renaissance-native-image:mnemonics": {
+            "avg": 9084.07502,
+            "median": 9089.616,
+            "stdev(%)": 0.4331773374217293,
+            "RMAD(%)": 0.03140396690025597
+          }
+        },
+        {
+          "renaissance-native-image:par-mnemonics": {
+            "avg": 6732.315,
+            "median": 6740.621999999999,
+            "stdev(%)": 1.4130557341378165,
+            "RMAD(%)": 0.876721762472367
+          }
+        },
+        {
+          "renaissance-native-image:rx-scrabble": {
+            "avg": 259.88692,
+            "median": 259.7925,
+            "stdev(%)": 2.014342680260445,
+            "RMAD(%)": 1.5922322622862524
+          }
+        },
+        {
+          "renaissance-native-image:scala-doku": {
+            "avg": 3439.94172,
+            "median": 3442.8109999999997,
+            "stdev(%)": 0.339777628936583,
+            "RMAD(%)": 0.18897348707205575
+          }
+        },
+        {
+          "renaissance-native-image:scala-kmeans": {
+            "avg": 296.13616,
+            "median": 296.8565,
+            "stdev(%)": 1.1626030588498373,
+            "RMAD(%)": 0.39379296057187213
+          }
+        },
+        {
+          "renaissance-native-image:scala-stm-bench7": {
+            "avg": 2783.97436,
+            "median": 2783.9515,
+            "stdev(%)": 2.8957529320483677,
+            "RMAD(%)": 2.3054460539273087
+          }
+        }
+      ]
+    }
+  ]
+}
